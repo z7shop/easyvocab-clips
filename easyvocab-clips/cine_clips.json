@@ -1,0 +1,136 @@
+[
+    {
+        "id":  "pack_movies",
+        "titleFa":  "سکانس‌های فیلم و انیمیشن",
+        "titleEn":  "Movies \u0026 Animation Clips",
+        "descFa":  "دیالوگ‌های واقعی از Pixar و Friends — پخش مستقیم MP4 بدون VPN",
+        "level":  "A2–B1",
+        "icon":  "🎬",
+        "clips":  [
+                      {
+                          "id":  "cine_cars_gas",
+                          "videoUrl":  "clips/cine_cars_gas.mp4",
+                          "posterUrl":  "clips/cine_cars_gas.jpg",
+                          "movie":  "Pixar: Cars",
+                          "level":  "A2",
+                          "startSec":  0,
+                          "endSec":  7,
+                          "focusWord":  "out of gas",
+                          "focusMeaningFa":  "بنزین تمام کردن (gas در آمریکایی = بنزین)",
+                          "text":  "We are completely out of gas right now.",
+                          "fa":  "همین الان بنزینمون کاملاً تموم شده.",
+                          "blankPhrase":  "out of gas",
+                          "distractors":  [
+                                              "into",
+                                              "oil",
+                                              "water"
+                                          ]
+                      },
+                      {
+                          "id":  "cine_insideout_head",
+                          "videoUrl":  "clips/cine_insideout_head.mp4",
+                          "posterUrl":  "clips/cine_insideout_head.jpg",
+                          "movie":  "Pixar: Inside Out",
+                          "level":  "A2",
+                          "startSec":  0,
+                          "endSec":  8,
+                          "focusWord":  "going on",
+                          "focusMeaningFa":  "در حال رخ دادن بودن / چه خبر بودن",
+                          "text":  "Do you ever look at someone and wonder what is going on inside their head?",
+                          "fa":  "تا حالا شده به کسی نگاه کنی و بگی تو سرش چه خبره؟",
+                          "blankPhrase":  "going on inside",
+                          "distractors":  [
+                                              "coming",
+                                              "out",
+                                              "under"
+                                          ]
+                      },
+                      {
+                          "id":  "cine_friends_break",
+                          "videoUrl":  "clips/cine_friends_break.mp4",
+                          "posterUrl":  "clips/cine_friends_break.jpg",
+                          "movie":  "Friends (TBS)",
+                          "level":  "B1",
+                          "startSec":  0,
+                          "endSec":  7,
+                          "focusWord":  "on a break",
+                          "focusMeaningFa":  "در وقفه و استراحت موقت",
+                          "text":  "We were on a break!",
+                          "fa":  "ما توی وقفه (قهر موقت) بودیم!",
+                          "blankPhrase":  "on a break",
+                          "distractors":  [
+                                              "in",
+                                              "the",
+                                              "rest"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "pack_ted",
+        "titleFa":  "سخنرانی‌های الهام‌بخش TED",
+        "titleEn":  "TED Talks Power Phrases",
+        "descFa":  "عبارات طلایی مکالمه و ارائه انگلیسی — پخش مستقیم MP4 بدون VPN",
+        "level":  "B1–B2",
+        "icon":  "🎤",
+        "clips":  [
+                      {
+                          "id":  "cine_ted_leaders",
+                          "videoUrl":  "clips/cine_ted_leaders.mp4",
+                          "posterUrl":  "clips/cine_ted_leaders.jpg",
+                          "movie":  "TED: Simon Sinek",
+                          "level":  "B1",
+                          "startSec":  0,
+                          "endSec":  8,
+                          "focusWord":  "why you do it",
+                          "focusMeaningFa":  "چرایی و هدف پشت کاری که انجام می‌دهی",
+                          "text":  "People don\u0027t buy what you do, they buy why you do it.",
+                          "fa":  "مردم چیزی که انجام می‌دهی را نمی‌خرند، چراییِ انجام دادنش را می‌خرند.",
+                          "blankPhrase":  "why you do it",
+                          "distractors":  [
+                                              "what",
+                                              "how",
+                                              "them"
+                                          ]
+                      },
+                      {
+                          "id":  "cine_ted_calm",
+                          "videoUrl":  "clips/cine_ted_calm.mp4",
+                          "posterUrl":  "clips/cine_ted_calm.jpg",
+                          "movie":  "TED: Daniel Levitin",
+                          "level":  "B2",
+                          "startSec":  0,
+                          "endSec":  8,
+                          "focusWord":  "under stress",
+                          "focusMeaningFa":  "تحت فشار و استرس",
+                          "text":  "When we are under stress, our brain releases cortisol.",
+                          "fa":  "وقتی تحت استرس هستیم، مغز ما کورتیزول ترشح می‌کند.",
+                          "blankPhrase":  "are under stress",
+                          "distractors":  [
+                                              "in",
+                                              "over",
+                                              "feel"
+                                          ]
+                      },
+                      {
+                          "id":  "cine_ted_procrastinator",
+                          "videoUrl":  "clips/cine_ted_procrastinator.mp4",
+                          "posterUrl":  "clips/cine_ted_procrastinator.jpg",
+                          "movie":  "TED: Tim Urban",
+                          "level":  "B1",
+                          "startSec":  0,
+                          "endSec":  8,
+                          "focusWord":  "until the last minute",
+                          "focusMeaningFa":  "تا دقیقه نود",
+                          "text":  "I always wait until the last minute to start.",
+                          "fa":  "همیشه تا دقیقه نود صبر می‌کنم تا شروع کنم.",
+                          "blankPhrase":  "until the last minute",
+                          "distractors":  [
+                                              "before",
+                                              "first",
+                                              "hour"
+                                          ]
+                      }
+                  ]
+    }
+]

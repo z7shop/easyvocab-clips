@@ -1,96 +1,254 @@
 [
     {
-        "id":  "pack_movies",
-        "titleFa":  "سکانس‌های فیلم و انیمیشن",
-        "titleEn":  "Movies \u0026 Animation Clips",
-        "descFa":  "دیالوگ‌های واقعی و سینک‌شده با زیرنویس — پخش مستقیم MP4 بدون VPN",
+        "id":  "pack_animation",
+        "titleFa":  "انیمیشن‌های محبوب",
+        "titleEn":  "Popular Animations",
+        "descFa":  "دیالوگ‌های کوتاه و جذاب انیمیشن‌ها — سینک‌شده کلمه‌به‌کلمه",
         "level":  "A2–B1",
-        "icon":  "🎬",
+        "icon":  "🎨",
         "clips":  [
                       {
-                          "id":  "cine_insideout_head",
-                          "videoUrl":  "clips/cine_insideout_head.mp4",
-                          "posterUrl":  "clips/cine_insideout_head.jpg",
-                          "movie":  "Pixar: Inside Out",
+                          "id":  "ani_frozen_olaf",
+                          "videoUrl":  "clips/ani_frozen_olaf.mp4",
+                          "posterUrl":  "clips/ani_frozen_olaf.jpg",
+                          "movie":  "Frozen",
                           "level":  "A2",
                           "startSec":  0,
-                          "endSec":  8.01,
-                          "focusWord":  "going on",
-                          "focusMeaningFa":  "در حال رخ دادن بودن / چه خبر بودن",
-                          "text":  "Do you ever look at someone and wonder what is going on inside their head?",
-                          "fa":  "تا حالا شده به کسی نگاه کنی و بگی تو سرش چه خبره؟",
-                          "blankPhrase":  "going on inside",
+                          "endSec":  5.79,
+                          "focusWord":  "step of the way",
+                          "focusMeaningFa":  "در تمام طول مسیر",
+                          "text":  "The spirits will challenge you every step of the way.",
+                          "fa":  "ارواح در تمام طول مسیر تو را به چالش می‌کشند.",
+                          "blankPhrase":  "step of the way",
                           "distractors":  [
-                                              "coming",
-                                              "out",
-                                              "under"
+                                              "part",
+                                              "end",
+                                              "side"
+                                          ],
+                          "wordTimings":  [
+                                              {
+                                                  "w":  "The",
+                                                  "s":  0.0,
+                                                  "e":  0.42
+                                              },
+                                              {
+                                                  "w":  "spirits",
+                                                  "s":  0.42,
+                                                  "e":  0.72
+                                              },
+                                              {
+                                                  "w":  "will",
+                                                  "s":  0.72,
+                                                  "e":  1.12
+                                              },
+                                              {
+                                                  "w":  "challenge",
+                                                  "s":  1.12,
+                                                  "e":  1.52
+                                              },
+                                              {
+                                                  "w":  "you",
+                                                  "s":  1.52,
+                                                  "e":  1.9
+                                              },
+                                              {
+                                                  "w":  "every",
+                                                  "s":  1.9,
+                                                  "e":  2.34
+                                              },
+                                              {
+                                                  "w":  "step",
+                                                  "s":  2.34,
+                                                  "e":  2.74
+                                              },
+                                              {
+                                                  "w":  "of",
+                                                  "s":  2.74,
+                                                  "e":  3.04
+                                              },
+                                              {
+                                                  "w":  "the",
+                                                  "s":  3.04,
+                                                  "e":  3.2
+                                              },
+                                              {
+                                                  "w":  "way.",
+                                                  "s":  3.2,
+                                                  "e":  3.88
+                                              }
+                                          ]
+                      },
+                      {
+                          "id":  "ani_kungfu_panda",
+                          "videoUrl":  "clips/ani_kungfu_panda.mp4",
+                          "posterUrl":  "clips/ani_kungfu_panda.jpg",
+                          "movie":  "Kung Fu Panda",
+                          "level":  "B1",
+                          "startSec":  0,
+                          "endSec":  3.63,
+                          "focusWord":  "going to use",
+                          "focusMeaningFa":  "قصد استفاده داشتن",
+                          "text":  "Now, I\u0027m going to use this.",
+                          "fa":  "حالا می‌خوام از این استفاده کنم.",
+                          "blankPhrase":  "going to use",
+                          "distractors":  [
+                                              "try",
+                                              "make",
+                                              "give"
+                                          ],
+                          "wordTimings":  [
+                                              {
+                                                  "w":  "Now,",
+                                                  "s":  0.0,
+                                                  "e":  1.14
+                                              },
+                                              {
+                                                  "w":  "I\u0027m",
+                                                  "s":  1.7,
+                                                  "e":  1.82
+                                              },
+                                              {
+                                                  "w":  "going",
+                                                  "s":  1.82,
+                                                  "e":  2.02
+                                              },
+                                              {
+                                                  "w":  "to",
+                                                  "s":  2.02,
+                                                  "e":  2.28
+                                              },
+                                              {
+                                                  "w":  "use",
+                                                  "s":  2.28,
+                                                  "e":  2.66
+                                              },
+                                              {
+                                                  "w":  "this.",
+                                                  "s":  2.66,
+                                                  "e":  3.1
+                                              }
+                                          ]
+                      },
+                      {
+                          "id":  "ani_toystory_buzz",
+                          "videoUrl":  "clips/ani_toystory_buzz.mp4",
+                          "posterUrl":  "clips/ani_toystory_buzz.jpg",
+                          "movie":  "Toy Story",
+                          "level":  "A2",
+                          "startSec":  0,
+                          "endSec":  3.0,
+                          "focusWord":  "check out",
+                          "focusMeaningFa":  "نگاه کردن / امتحان کردن",
+                          "text":  "Hey Woody, check out what I can do.",
+                          "fa":  "هی وودی، ببین چه کاری می‌تونم بکنم.",
+                          "blankPhrase":  "check out",
+                          "distractors":  [
+                                              "look",
+                                              "find",
+                                              "take"
+                                          ],
+                          "wordTimings":  [
+                                              {
+                                                  "w":  "Hey",
+                                                  "s":  0.0,
+                                                  "e":  0.62
+                                              },
+                                              {
+                                                  "w":  "Woody,",
+                                                  "s":  0.62,
+                                                  "e":  0.96
+                                              },
+                                              {
+                                                  "w":  "check",
+                                                  "s":  1.32,
+                                                  "e":  1.38
+                                              },
+                                              {
+                                                  "w":  "out",
+                                                  "s":  1.38,
+                                                  "e":  1.54
+                                              },
+                                              {
+                                                  "w":  "what",
+                                                  "s":  1.54,
+                                                  "e":  1.66
+                                              },
+                                              {
+                                                  "w":  "I",
+                                                  "s":  1.66,
+                                                  "e":  1.78
+                                              },
+                                              {
+                                                  "w":  "can",
+                                                  "s":  1.78,
+                                                  "e":  1.92
+                                              },
+                                              {
+                                                  "w":  "do.",
+                                                  "s":  1.92,
+                                                  "e":  2.32
+                                              }
                                           ]
                       }
                   ]
     },
     {
-        "id":  "pack_ted",
-        "titleFa":  "سخنرانی‌های الهام‌بخش TED",
-        "titleEn":  "TED Talks Power Phrases",
-        "descFa":  "عبارات طلایی مکالمه و ارائه انگلیسی — سینک‌شده با زیرنویس",
-        "level":  "B1–B2",
-        "icon":  "🎤",
+        "id":  "pack_movies",
+        "titleFa":  "فیلم‌های سینمایی معروف",
+        "titleEn":  "Famous Movies",
+        "descFa":  "دیالوگ‌های ماندگار و کاربردی سینمای جهان",
+        "level":  "A2–B2",
+        "icon":  "🎬",
         "clips":  [
                       {
-                          "id":  "cine_ted_leaders",
-                          "videoUrl":  "clips/cine_ted_leaders.mp4",
-                          "posterUrl":  "clips/cine_ted_leaders.jpg",
-                          "movie":  "TED: Simon Sinek",
-                          "level":  "B1",
+                          "id":  "mov_forrest_gump",
+                          "videoUrl":  "clips/mov_forrest_gump.mp4",
+                          "posterUrl":  "clips/mov_forrest_gump.jpg",
+                          "movie":  "Forrest Gump",
+                          "level":  "A2",
                           "startSec":  0,
-                          "endSec":  9.43,
-                          "focusWord":  "why you do it",
-                          "focusMeaningFa":  "چرایی و هدف پشت کاری که انجام می‌دهی",
-                          "text":  "People don\u0027t buy what you do, they buy why you do it.",
-                          "fa":  "مردم چیزی که انجام می‌دهی را نمی‌خرند، چراییِ انجام دادنش را می‌خرند.",
-                          "blankPhrase":  "why you do it",
+                          "endSec":  3.24,
+                          "focusWord":  "apologize",
+                          "focusMeaningFa":  "عذرخواهی کردن",
+                          "text":  "You can\u0027t apologize, too, you know.",
+                          "fa":  "می‌دونی که، تو هم نمی‌تونی عذرخواهی کنی.",
+                          "blankPhrase":  "apologize",
                           "distractors":  [
-                                              "what",
-                                              "how",
-                                              "them"
-                                          ]
-                      },
-                      {
-                          "id":  "cine_ted_calm",
-                          "videoUrl":  "clips/cine_ted_calm.mp4",
-                          "posterUrl":  "clips/cine_ted_calm.jpg",
-                          "movie":  "TED: Daniel Levitin",
-                          "level":  "B2",
-                          "startSec":  0,
-                          "endSec":  7.2,
-                          "focusWord":  "under stress",
-                          "focusMeaningFa":  "تحت فشار و استرس",
-                          "text":  "Now, I\u0027m a neuroscientist by training and I know a little bit about how the brain performs under stress.",
-                          "fa":  "من به‌لحاظ تحصیلی عصب‌شناس هستم و کمی درباره نحوه عملکرد مغز تحت استرس می‌دانم.",
-                          "blankPhrase":  "performs under stress",
-                          "distractors":  [
-                                              "works",
-                                              "over",
-                                              "calm"
-                                          ]
-                      },
-                      {
-                          "id":  "cine_ted_introverts",
-                          "videoUrl":  "clips/cine_ted_introverts.mp4",
-                          "posterUrl":  "clips/cine_ted_introverts.jpg",
-                          "movie":  "TED: Susan Cain",
-                          "level":  "B2",
-                          "startSec":  0,
-                          "endSec":  5.04,
-                          "focusWord":  "for the first time",
-                          "focusMeaningFa":  "برای اولین بار",
-                          "text":  "When I was nine years old, I went off to summer camp for the first time.",
-                          "fa":  "وقتی نه سالم بود، برای اولین بار به اردوی تابستانی رفتم.",
-                          "blankPhrase":  "for the first time",
-                          "distractors":  [
-                                              "at",
-                                              "last",
-                                              "once"
+                                              "explain",
+                                              "forget",
+                                              "decide"
+                                          ],
+                          "wordTimings":  [
+                                              {
+                                                  "w":  "You",
+                                                  "s":  0.0,
+                                                  "e":  0.8
+                                              },
+                                              {
+                                                  "w":  "can\u0027t",
+                                                  "s":  0.8,
+                                                  "e":  1.26
+                                              },
+                                              {
+                                                  "w":  "apologize,",
+                                                  "s":  1.26,
+                                                  "e":  1.46
+                                              },
+                                              {
+                                                  "w":  "too,",
+                                                  "s":  1.86,
+                                                  "e":  2.22
+                                              },
+                                              {
+                                                  "w":  "you",
+                                                  "s":  2.32,
+                                                  "e":  2.36
+                                              },
+                                              {
+                                                  "w":  "know.",
+                                                  "s":  2.36,
+                                                  "e":  2.6
+                                              }
                                           ]
                       }
                   ]

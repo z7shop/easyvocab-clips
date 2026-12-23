@@ -431,6 +431,97 @@
                                                   "e":  5.88
                                               }
                                           ]
+                      },
+                      {
+                          "id":  "ani_iceage_1",
+                          "videoUrl":  "clips/ani_iceage_1.mp4",
+                          "posterUrl":  "clips/ani_iceage_1.jpg",
+                          "movie":  "Ice Age",
+                          "level":  "A2",
+                          "startSec":  0,
+                          "endSec":  5.64,
+                          "focusWord":  "everything",
+                          "focusMeaningFa":  "عبارت کلیدی",
+                          "text":  "But I want to share everything with you. You\u0027re the wind beneath my sleeve.",
+                          "fa":  "But I want to share everything with you. You\u0027re the wind beneath my sleeve.",
+                          "blankPhrase":  "everything",
+                          "distractors":  [
+                                              "really",
+                                              "always",
+                                              "never"
+                                          ],
+                          "wordTimings":  [
+                                              {
+                                                  "w":  "But",
+                                                  "s":  0.66,
+                                                  "e":  1.08
+                                              },
+                                              {
+                                                  "w":  "I",
+                                                  "s":  1.08,
+                                                  "e":  1.16
+                                              },
+                                              {
+                                                  "w":  "want",
+                                                  "s":  1.16,
+                                                  "e":  1.26
+                                              },
+                                              {
+                                                  "w":  "to",
+                                                  "s":  1.26,
+                                                  "e":  1.36
+                                              },
+                                              {
+                                                  "w":  "share",
+                                                  "s":  1.36,
+                                                  "e":  1.58
+                                              },
+                                              {
+                                                  "w":  "everything",
+                                                  "s":  1.58,
+                                                  "e":  2.22
+                                              },
+                                              {
+                                                  "w":  "with",
+                                                  "s":  2.22,
+                                                  "e":  2.72
+                                              },
+                                              {
+                                                  "w":  "you.",
+                                                  "s":  2.72,
+                                                  "e":  3.08
+                                              },
+                                              {
+                                                  "w":  "You\u0027re",
+                                                  "s":  3.6,
+                                                  "e":  3.84
+                                              },
+                                              {
+                                                  "w":  "the",
+                                                  "s":  3.84,
+                                                  "e":  3.92
+                                              },
+                                              {
+                                                  "w":  "wind",
+                                                  "s":  3.92,
+                                                  "e":  4.14
+                                              },
+                                              {
+                                                  "w":  "beneath",
+                                                  "s":  4.14,
+                                                  "e":  4.52
+                                              },
+                                              {
+                                                  "w":  "my",
+                                                  "s":  4.52,
+                                                  "e":  4.82
+                                              },
+                                              {
+                                                  "w":  "sleeve.",
+                                                  "s":  4.82,
+                                                  "e":  5.16
+                                              }
+                                          ]
                       }
                   ]
     },
@@ -727,6 +818,748 @@
                                                   "w":  "parents?",
                                                   "s":  6.33,
                                                   "e":  6.73
+                                              }
+                                          ]
+                      },
+                      {
+                          "id":  "sit_modern_1",
+                          "videoUrl":  "clips/sit_modern_1.mp4",
+                          "posterUrl":  "clips/sit_modern_1.jpg",
+                          "movie":  "Modern Family",
+                          "level":  "B1",
+                          "startSec":  0,
+                          "endSec":  5.17,
+                          "focusWord":  "Abitha",
+                          "focusMeaningFa":  "عبارت کلیدی",
+                          "text":  "It\u0027s pronounced Abitha, not Abiza. Oh, thanks, honey. That reminds me of this weekend.",
+                          "fa":  "It\u0027s pronounced Abitha, not Abiza. Oh, thanks, honey. That reminds me of this weekend.",
+                          "blankPhrase":  "Abitha",
+                          "distractors":  [
+                                              "really",
+                                              "always",
+                                              "never"
+                                          ],
+                          "wordTimings":  [
+                                              {
+                                                  "w":  "It\u0027s",
+                                                  "s":  0.0,
+                                                  "e":  0.24
+                                              },
+                                              {
+                                                  "w":  "pronounced",
+                                                  "s":  0.24,
+                                                  "e":  0.44
+                                              },
+                                              {
+                                                  "w":  "Abitha,",
+                                                  "s":  0.44,
+                                                  "e":  1.34
+                                              },
+                                              {
+                                                  "w":  "not",
+                                                  "s":  1.44,
+                                                  "e":  1.64
+                                              },
+                                              {
+                                                  "w":  "Abiza.",
+                                                  "s":  1.64,
+                                                  "e":  2.1
+                                              },
+                                              {
+                                                  "w":  "Oh,",
+                                                  "s":  2.4,
+                                                  "e":  2.66
+                                              },
+                                              {
+                                                  "w":  "thanks,",
+                                                  "s":  2.94,
+                                                  "e":  3.32
+                                              },
+                                              {
+                                                  "w":  "honey.",
+                                                  "s":  3.46,
+                                                  "e":  3.56
+                                              },
+                                              {
+                                                  "w":  "That",
+                                                  "s":  3.98,
+                                                  "e":  4.16
+                                              },
+                                              {
+                                                  "w":  "reminds",
+                                                  "s":  4.16,
+                                                  "e":  4.36
+                                              },
+                                              {
+                                                  "w":  "me",
+                                                  "s":  4.36,
+                                                  "e":  4.6
+                                              },
+                                              {
+                                                  "w":  "of",
+                                                  "s":  4.6,
+                                                  "e":  4.64
+                                              },
+                                              {
+                                                  "w":  "this",
+                                                  "s":  4.64,
+                                                  "e":  4.76
+                                              },
+                                              {
+                                                  "w":  "weekend.",
+                                                  "s":  4.76,
+                                                  "e":  4.94
+                                              }
+                                          ]
+                      },
+                      {
+                          "id":  "sit_b99_1",
+                          "videoUrl":  "clips/sit_b99_1.mp4",
+                          "posterUrl":  "clips/sit_b99_1.jpg",
+                          "movie":  "Brooklyn Nine-Nine",
+                          "level":  "B1",
+                          "startSec":  0,
+                          "endSec":  4.84,
+                          "focusWord":  "always",
+                          "focusMeaningFa":  "عبارت کلیدی",
+                          "text":  "He\u0027s a tough cop who always gets his man. It\u0027s like you\u0027re not even trying to confess.",
+                          "fa":  "He\u0027s a tough cop who always gets his man. It\u0027s like you\u0027re not even trying to confess.",
+                          "blankPhrase":  "always",
+                          "distractors":  [
+                                              "really",
+                                              "always",
+                                              "never"
+                                          ],
+                          "wordTimings":  [
+                                              {
+                                                  "w":  "He\u0027s",
+                                                  "s":  0.0,
+                                                  "e":  0.3
+                                              },
+                                              {
+                                                  "w":  "a",
+                                                  "s":  0.3,
+                                                  "e":  0.38
+                                              },
+                                              {
+                                                  "w":  "tough",
+                                                  "s":  0.38,
+                                                  "e":  0.6
+                                              },
+                                              {
+                                                  "w":  "cop",
+                                                  "s":  0.6,
+                                                  "e":  0.94
+                                              },
+                                              {
+                                                  "w":  "who",
+                                                  "s":  0.94,
+                                                  "e":  1.64
+                                              },
+                                              {
+                                                  "w":  "always",
+                                                  "s":  1.64,
+                                                  "e":  1.98
+                                              },
+                                              {
+                                                  "w":  "gets",
+                                                  "s":  1.98,
+                                                  "e":  2.36
+                                              },
+                                              {
+                                                  "w":  "his",
+                                                  "s":  2.36,
+                                                  "e":  2.52
+                                              },
+                                              {
+                                                  "w":  "man.",
+                                                  "s":  2.52,
+                                                  "e":  2.78
+                                              },
+                                              {
+                                                  "w":  "It\u0027s",
+                                                  "s":  3.14,
+                                                  "e":  3.28
+                                              },
+                                              {
+                                                  "w":  "like",
+                                                  "s":  3.28,
+                                                  "e":  3.36
+                                              },
+                                              {
+                                                  "w":  "you\u0027re",
+                                                  "s":  3.36,
+                                                  "e":  3.52
+                                              },
+                                              {
+                                                  "w":  "not",
+                                                  "s":  3.52,
+                                                  "e":  3.62
+                                              },
+                                              {
+                                                  "w":  "even",
+                                                  "s":  3.62,
+                                                  "e":  3.78
+                                              },
+                                              {
+                                                  "w":  "trying",
+                                                  "s":  3.78,
+                                                  "e":  4.08
+                                              },
+                                              {
+                                                  "w":  "to",
+                                                  "s":  4.08,
+                                                  "e":  4.32
+                                              },
+                                              {
+                                                  "w":  "confess.",
+                                                  "s":  4.32,
+                                                  "e":  4.56
+                                              }
+                                          ]
+                      },
+                      {
+                          "id":  "sit_bbt_2",
+                          "videoUrl":  "clips/sit_bbt_2.mp4",
+                          "posterUrl":  "clips/sit_bbt_2.jpg",
+                          "movie":  "The Big Bang Theory",
+                          "level":  "B1",
+                          "startSec":  0,
+                          "endSec":  4.9,
+                          "focusWord":  "enthusiasm",
+                          "focusMeaningFa":  "عبارت کلیدی",
+                          "text":  "I appreciate your enthusiasm. This is not the sort of thing we can figure out in a night.",
+                          "fa":  "I appreciate your enthusiasm. This is not the sort of thing we can figure out in a night.",
+                          "blankPhrase":  "enthusiasm",
+                          "distractors":  [
+                                              "really",
+                                              "always",
+                                              "never"
+                                          ],
+                          "wordTimings":  [
+                                              {
+                                                  "w":  "I",
+                                                  "s":  0.0,
+                                                  "e":  0.48
+                                              },
+                                              {
+                                                  "w":  "appreciate",
+                                                  "s":  0.48,
+                                                  "e":  0.96
+                                              },
+                                              {
+                                                  "w":  "your",
+                                                  "s":  0.96,
+                                                  "e":  1.42
+                                              },
+                                              {
+                                                  "w":  "enthusiasm.",
+                                                  "s":  1.42,
+                                                  "e":  2.06
+                                              },
+                                              {
+                                                  "w":  "This",
+                                                  "s":  2.42,
+                                                  "e":  2.58
+                                              },
+                                              {
+                                                  "w":  "is",
+                                                  "s":  2.58,
+                                                  "e":  2.72
+                                              },
+                                              {
+                                                  "w":  "not",
+                                                  "s":  2.72,
+                                                  "e":  3.04
+                                              },
+                                              {
+                                                  "w":  "the",
+                                                  "s":  3.04,
+                                                  "e":  3.24
+                                              },
+                                              {
+                                                  "w":  "sort",
+                                                  "s":  3.24,
+                                                  "e":  3.42
+                                              },
+                                              {
+                                                  "w":  "of",
+                                                  "s":  3.42,
+                                                  "e":  3.54
+                                              },
+                                              {
+                                                  "w":  "thing",
+                                                  "s":  3.54,
+                                                  "e":  3.66
+                                              },
+                                              {
+                                                  "w":  "we",
+                                                  "s":  3.66,
+                                                  "e":  3.78
+                                              },
+                                              {
+                                                  "w":  "can",
+                                                  "s":  3.78,
+                                                  "e":  3.86
+                                              },
+                                              {
+                                                  "w":  "figure",
+                                                  "s":  3.86,
+                                                  "e":  4.02
+                                              },
+                                              {
+                                                  "w":  "out",
+                                                  "s":  4.02,
+                                                  "e":  4.24
+                                              },
+                                              {
+                                                  "w":  "in",
+                                                  "s":  4.24,
+                                                  "e":  4.38
+                                              },
+                                              {
+                                                  "w":  "a",
+                                                  "s":  4.38,
+                                                  "e":  4.46
+                                              },
+                                              {
+                                                  "w":  "night.",
+                                                  "s":  4.46,
+                                                  "e":  4.68
+                                              }
+                                          ]
+                      },
+                      {
+                          "id":  "sit_parks_1",
+                          "videoUrl":  "clips/sit_parks_1.mp4",
+                          "posterUrl":  "clips/sit_parks_1.jpg",
+                          "movie":  "Parks and Recreation",
+                          "level":  "B1",
+                          "startSec":  0,
+                          "endSec":  8.17,
+                          "focusWord":  "practicing",
+                          "focusMeaningFa":  "عبارت کلیدی",
+                          "text":  "Ew, no. When you travel, are you practicing social distancing? I\u0027ve been practicing social distancing since I was four years old.",
+                          "fa":  "Ew, no. When you travel, are you practicing social distancing? I\u0027ve been practicing social distancing since I was four years old.",
+                          "blankPhrase":  "practicing",
+                          "distractors":  [
+                                              "really",
+                                              "always",
+                                              "never"
+                                          ],
+                          "wordTimings":  [
+                                              {
+                                                  "w":  "Ew,",
+                                                  "s":  0.0,
+                                                  "e":  0.36
+                                              },
+                                              {
+                                                  "w":  "no.",
+                                                  "s":  0.62,
+                                                  "e":  0.7
+                                              },
+                                              {
+                                                  "w":  "When",
+                                                  "s":  1.52,
+                                                  "e":  1.74
+                                              },
+                                              {
+                                                  "w":  "you",
+                                                  "s":  1.74,
+                                                  "e":  1.9
+                                              },
+                                              {
+                                                  "w":  "travel,",
+                                                  "s":  1.9,
+                                                  "e":  2.24
+                                              },
+                                              {
+                                                  "w":  "are",
+                                                  "s":  2.42,
+                                                  "e":  2.58
+                                              },
+                                              {
+                                                  "w":  "you",
+                                                  "s":  2.58,
+                                                  "e":  2.78
+                                              },
+                                              {
+                                                  "w":  "practicing",
+                                                  "s":  2.78,
+                                                  "e":  3.32
+                                              },
+                                              {
+                                                  "w":  "social",
+                                                  "s":  3.32,
+                                                  "e":  3.76
+                                              },
+                                              {
+                                                  "w":  "distancing?",
+                                                  "s":  3.76,
+                                                  "e":  4.48
+                                              },
+                                              {
+                                                  "w":  "I\u0027ve",
+                                                  "s":  4.72,
+                                                  "e":  5.0
+                                              },
+                                              {
+                                                  "w":  "been",
+                                                  "s":  5.0,
+                                                  "e":  5.1
+                                              },
+                                              {
+                                                  "w":  "practicing",
+                                                  "s":  5.1,
+                                                  "e":  5.44
+                                              },
+                                              {
+                                                  "w":  "social",
+                                                  "s":  5.44,
+                                                  "e":  5.92
+                                              },
+                                              {
+                                                  "w":  "distancing",
+                                                  "s":  5.92,
+                                                  "e":  6.56
+                                              },
+                                              {
+                                                  "w":  "since",
+                                                  "s":  6.56,
+                                                  "e":  6.88
+                                              },
+                                              {
+                                                  "w":  "I",
+                                                  "s":  6.88,
+                                                  "e":  7.02
+                                              },
+                                              {
+                                                  "w":  "was",
+                                                  "s":  7.02,
+                                                  "e":  7.16
+                                              },
+                                              {
+                                                  "w":  "four",
+                                                  "s":  7.16,
+                                                  "e":  7.38
+                                              },
+                                              {
+                                                  "w":  "years",
+                                                  "s":  7.38,
+                                                  "e":  7.66
+                                              },
+                                              {
+                                                  "w":  "old.",
+                                                  "s":  7.66,
+                                                  "e":  7.94
+                                              }
+                                          ]
+                      },
+                      {
+                          "id":  "sit_parks_2",
+                          "videoUrl":  "clips/sit_parks_2.mp4",
+                          "posterUrl":  "clips/sit_parks_2.jpg",
+                          "movie":  "Parks and Recreation",
+                          "level":  "B1",
+                          "startSec":  0,
+                          "endSec":  6.22,
+                          "focusWord":  "state",
+                          "focusMeaningFa":  "عبارت کلیدی",
+                          "text":  "By the power vested in me by the state of Indiana, I now pronounce you husband and wife.",
+                          "fa":  "By the power vested in me by the state of Indiana, I now pronounce you husband and wife.",
+                          "blankPhrase":  "state",
+                          "distractors":  [
+                                              "really",
+                                              "always",
+                                              "never"
+                                          ],
+                          "wordTimings":  [
+                                              {
+                                                  "w":  "By",
+                                                  "s":  0.0,
+                                                  "e":  0.32
+                                              },
+                                              {
+                                                  "w":  "the",
+                                                  "s":  0.32,
+                                                  "e":  0.44
+                                              },
+                                              {
+                                                  "w":  "power",
+                                                  "s":  0.44,
+                                                  "e":  0.7
+                                              },
+                                              {
+                                                  "w":  "vested",
+                                                  "s":  0.7,
+                                                  "e":  1.02
+                                              },
+                                              {
+                                                  "w":  "in",
+                                                  "s":  1.02,
+                                                  "e":  1.5
+                                              },
+                                              {
+                                                  "w":  "me",
+                                                  "s":  1.5,
+                                                  "e":  1.64
+                                              },
+                                              {
+                                                  "w":  "by",
+                                                  "s":  1.64,
+                                                  "e":  1.84
+                                              },
+                                              {
+                                                  "w":  "the",
+                                                  "s":  1.84,
+                                                  "e":  1.98
+                                              },
+                                              {
+                                                  "w":  "state",
+                                                  "s":  1.98,
+                                                  "e":  2.28
+                                              },
+                                              {
+                                                  "w":  "of",
+                                                  "s":  2.28,
+                                                  "e":  2.58
+                                              },
+                                              {
+                                                  "w":  "Indiana,",
+                                                  "s":  2.58,
+                                                  "e":  2.94
+                                              },
+                                              {
+                                                  "w":  "I",
+                                                  "s":  3.68,
+                                                  "e":  3.74
+                                              },
+                                              {
+                                                  "w":  "now",
+                                                  "s":  3.74,
+                                                  "e":  3.98
+                                              },
+                                              {
+                                                  "w":  "pronounce",
+                                                  "s":  3.98,
+                                                  "e":  4.28
+                                              },
+                                              {
+                                                  "w":  "you",
+                                                  "s":  4.28,
+                                                  "e":  4.6
+                                              },
+                                              {
+                                                  "w":  "husband",
+                                                  "s":  4.6,
+                                                  "e":  5.02
+                                              },
+                                              {
+                                                  "w":  "and",
+                                                  "s":  5.02,
+                                                  "e":  5.68
+                                              },
+                                              {
+                                                  "w":  "wife.",
+                                                  "s":  5.68,
+                                                  "e":  6.02
+                                              }
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "pack_movies",
+        "titleFa":  "فیلم‌های سینمایی معروف",
+        "titleEn":  "Famous Movies",
+        "descFa":  "دیالوگ‌های ماندگار و کاربردی سینمای جهان",
+        "level":  "A2–B2",
+        "icon":  "🎬",
+        "clips":  [
+                      {
+                          "id":  "mov_knivesout_1",
+                          "videoUrl":  "clips/mov_knivesout_1.mp4",
+                          "posterUrl":  "clips/mov_knivesout_1.jpg",
+                          "movie":  "Knives Out",
+                          "level":  "B2",
+                          "startSec":  0,
+                          "endSec":  7.92,
+                          "focusWord":  "questions",
+                          "focusMeaningFa":  "عبارت کلیدی",
+                          "text":  "I just want to ask a few questions. Excuse me. Sir.",
+                          "fa":  "I just want to ask a few questions. Excuse me. Sir.",
+                          "blankPhrase":  "questions",
+                          "distractors":  [
+                                              "really",
+                                              "always",
+                                              "never"
+                                          ],
+                          "wordTimings":  [
+                                              {
+                                                  "w":  "I",
+                                                  "s":  0.0,
+                                                  "e":  0.14
+                                              },
+                                              {
+                                                  "w":  "just",
+                                                  "s":  0.14,
+                                                  "e":  0.32
+                                              },
+                                              {
+                                                  "w":  "want",
+                                                  "s":  0.32,
+                                                  "e":  0.44
+                                              },
+                                              {
+                                                  "w":  "to",
+                                                  "s":  0.44,
+                                                  "e":  0.54
+                                              },
+                                              {
+                                                  "w":  "ask",
+                                                  "s":  0.54,
+                                                  "e":  0.68
+                                              },
+                                              {
+                                                  "w":  "a",
+                                                  "s":  0.68,
+                                                  "e":  0.8
+                                              },
+                                              {
+                                                  "w":  "few",
+                                                  "s":  0.8,
+                                                  "e":  0.9
+                                              },
+                                              {
+                                                  "w":  "questions.",
+                                                  "s":  0.9,
+                                                  "e":  1.24
+                                              },
+                                              {
+                                                  "w":  "Excuse",
+                                                  "s":  5.3,
+                                                  "e":  5.64
+                                              },
+                                              {
+                                                  "w":  "me.",
+                                                  "s":  5.64,
+                                                  "e":  5.88
+                                              },
+                                              {
+                                                  "w":  "Sir.",
+                                                  "s":  7.2,
+                                                  "e":  7.62
+                                              }
+                                          ]
+                      },
+                      {
+                          "id":  "mov_inception_1",
+                          "videoUrl":  "clips/mov_inception_1.mp4",
+                          "posterUrl":  "clips/mov_inception_1.jpg",
+                          "movie":  "Inception",
+                          "level":  "B2",
+                          "startSec":  0,
+                          "endSec":  8.87,
+                          "focusWord":  "waited",
+                          "focusMeaningFa":  "عبارت کلیدی",
+                          "text":  "Son, he should have waited for the experts to get here. Who are the experts? What\u0027s the sitch?",
+                          "fa":  "Son, he should have waited for the experts to get here. Who are the experts? What\u0027s the sitch?",
+                          "blankPhrase":  "waited",
+                          "distractors":  [
+                                              "really",
+                                              "always",
+                                              "never"
+                                          ],
+                          "wordTimings":  [
+                                              {
+                                                  "w":  "Son,",
+                                                  "s":  0.0,
+                                                  "e":  0.08
+                                              },
+                                              {
+                                                  "w":  "he",
+                                                  "s":  0.46,
+                                                  "e":  0.62
+                                              },
+                                              {
+                                                  "w":  "should",
+                                                  "s":  0.62,
+                                                  "e":  0.74
+                                              },
+                                              {
+                                                  "w":  "have",
+                                                  "s":  0.74,
+                                                  "e":  0.84
+                                              },
+                                              {
+                                                  "w":  "waited",
+                                                  "s":  0.84,
+                                                  "e":  1.02
+                                              },
+                                              {
+                                                  "w":  "for",
+                                                  "s":  1.02,
+                                                  "e":  1.26
+                                              },
+                                              {
+                                                  "w":  "the",
+                                                  "s":  1.26,
+                                                  "e":  1.36
+                                              },
+                                              {
+                                                  "w":  "experts",
+                                                  "s":  1.36,
+                                                  "e":  1.58
+                                              },
+                                              {
+                                                  "w":  "to",
+                                                  "s":  1.58,
+                                                  "e":  1.92
+                                              },
+                                              {
+                                                  "w":  "get",
+                                                  "s":  1.92,
+                                                  "e":  2.08
+                                              },
+                                              {
+                                                  "w":  "here.",
+                                                  "s":  2.08,
+                                                  "e":  2.34
+                                              },
+                                              {
+                                                  "w":  "Who",
+                                                  "s":  2.66,
+                                                  "e":  2.88
+                                              },
+                                              {
+                                                  "w":  "are",
+                                                  "s":  2.88,
+                                                  "e":  2.98
+                                              },
+                                              {
+                                                  "w":  "the",
+                                                  "s":  2.98,
+                                                  "e":  3.1
+                                              },
+                                              {
+                                                  "w":  "experts?",
+                                                  "s":  3.1,
+                                                  "e":  3.44
+                                              },
+                                              {
+                                                  "w":  "What\u0027s",
+                                                  "s":  7.8,
+                                                  "e":  8.24
+                                              },
+                                              {
+                                                  "w":  "the",
+                                                  "s":  8.24,
+                                                  "e":  8.34
+                                              },
+                                              {
+                                                  "w":  "sitch?",
+                                                  "s":  8.34,
+                                                  "e":  8.6
                                               }
                                           ]
                       }

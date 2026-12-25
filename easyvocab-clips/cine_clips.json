@@ -1864,6 +1864,4291 @@
           }
         ],
         "topic": "drama"
+      },
+      {
+        "id": "v17_shrek_x7zh71k_1",
+        "videoUrl": "clips/v17_shrek_x7zh71k_1.mp4",
+        "posterUrl": "clips/v17_shrek_x7zh71k_1.jpg",
+        "movie": "Shrek",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 9.48,
+        "focusWord": "princess",
+        "focusMeaningFa": "پرنسس",
+        "text": "I wish I had a step right here right here and now I step all over it Well, at least we know where the princess is",
+        "fa": "ای کاش همین‌جا یک پله داشتم، همین‌جا، و حالا روی تمام آن پا می‌گذارم. خب، حداقل می‌دانیم که شاهزاده خانم کجاست.",
+        "blankPhrase": "princess",
+        "distractors": [
+          "wrong",
+          "sorry",
+          "lose"
+        ],
+        "wordTimings": [
+          {
+            "w": "I",
+            "s": 0.15,
+            "e": 0.67
+          },
+          {
+            "w": "wish",
+            "s": 0.67,
+            "e": 0.77
+          },
+          {
+            "w": "I",
+            "s": 0.77,
+            "e": 0.85
+          },
+          {
+            "w": "had",
+            "s": 0.85,
+            "e": 0.89
+          },
+          {
+            "w": "a",
+            "s": 0.89,
+            "e": 0.97
+          },
+          {
+            "w": "step",
+            "s": 0.97,
+            "e": 1.11
+          },
+          {
+            "w": "right",
+            "s": 1.11,
+            "e": 1.29
+          },
+          {
+            "w": "here",
+            "s": 1.29,
+            "e": 1.47
+          },
+          {
+            "w": "right",
+            "s": 1.47,
+            "e": 1.67
+          },
+          {
+            "w": "here",
+            "s": 1.67,
+            "e": 1.87
+          },
+          {
+            "w": "and",
+            "s": 1.87,
+            "e": 1.95
+          },
+          {
+            "w": "now",
+            "s": 1.95,
+            "e": 2.13
+          },
+          {
+            "w": "I",
+            "s": 2.13,
+            "e": 2.23
+          },
+          {
+            "w": "step",
+            "s": 2.23,
+            "e": 2.45
+          },
+          {
+            "w": "all",
+            "s": 2.45,
+            "e": 2.67
+          },
+          {
+            "w": "over",
+            "s": 2.67,
+            "e": 2.95
+          },
+          {
+            "w": "it",
+            "s": 2.95,
+            "e": 3.19
+          },
+          {
+            "w": "Well,",
+            "s": 6.93,
+            "e": 7.29
+          },
+          {
+            "w": "at",
+            "s": 7.75,
+            "e": 7.93
+          },
+          {
+            "w": "least",
+            "s": 7.93,
+            "e": 8.03
+          },
+          {
+            "w": "we",
+            "s": 8.03,
+            "e": 8.13
+          },
+          {
+            "w": "know",
+            "s": 8.13,
+            "e": 8.25
+          },
+          {
+            "w": "where",
+            "s": 8.25,
+            "e": 8.37
+          },
+          {
+            "w": "the",
+            "s": 8.37,
+            "e": 8.45
+          },
+          {
+            "w": "princess",
+            "s": 8.45,
+            "e": 8.77
+          },
+          {
+            "w": "is",
+            "s": 8.77,
+            "e": 9.23
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 3.19,
+            "text": "I wish I had a step right here right here and now I step all over it",
+            "fa": "ای کاش همین‌جا یک پله داشتم، همین‌جا، و حالا روی آن پا می‌گذاشتم"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.93,
+            "e": 9.23,
+            "text": "Well, at least we know where the princess is",
+            "fa": "خب، حداقل می‌دانیم که شاهزاده خانم کجاست"
+          }
+        ]
+      },
+      {
+        "id": "v17_despicable_me_x2smfs5_0",
+        "videoUrl": "clips/v17_despicable_me_x2smfs5_0.mp4",
+        "posterUrl": "clips/v17_despicable_me_x2smfs5_0.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 11.06,
+        "focusWord": "accidentally",
+        "focusMeaningFa": "به طور اتفاقی",
+        "text": "Oh no, sorry that that book was accidentally destroyed maliciously Tonight we are going to read a new book. This one is called",
+        "fa": "اوه نه، متأسفم که آن کتاب به طور تصادفی و به عمد از بین رفت. امشب می‌خواهیم کتاب جدیدی بخوانیم. اسم این کتاب",
+        "blankPhrase": "accidentally",
+        "distractors": [
+          "take",
+          "right",
+          "quiet"
+        ],
+        "wordTimings": [
+          {
+            "w": "Oh",
+            "s": 0.15,
+            "e": 0.79
+          },
+          {
+            "w": "no,",
+            "s": 0.79,
+            "e": 0.99
+          },
+          {
+            "w": "sorry",
+            "s": 1.17,
+            "e": 1.39
+          },
+          {
+            "w": "that",
+            "s": 1.39,
+            "e": 1.71
+          },
+          {
+            "w": "that",
+            "s": 1.71,
+            "e": 1.89
+          },
+          {
+            "w": "book",
+            "s": 1.89,
+            "e": 2.49
+          },
+          {
+            "w": "was",
+            "s": 2.49,
+            "e": 2.71
+          },
+          {
+            "w": "accidentally",
+            "s": 2.71,
+            "e": 3.11
+          },
+          {
+            "w": "destroyed",
+            "s": 3.11,
+            "e": 3.75
+          },
+          {
+            "w": "maliciously",
+            "s": 3.75,
+            "e": 4.87
+          },
+          {
+            "w": "Tonight",
+            "s": 4.87,
+            "e": 5.81
+          },
+          {
+            "w": "we",
+            "s": 5.81,
+            "e": 7.39
+          },
+          {
+            "w": "are",
+            "s": 7.39,
+            "e": 7.53
+          },
+          {
+            "w": "going",
+            "s": 7.53,
+            "e": 7.77
+          },
+          {
+            "w": "to",
+            "s": 7.77,
+            "e": 7.97
+          },
+          {
+            "w": "read",
+            "s": 7.97,
+            "e": 8.19
+          },
+          {
+            "w": "a",
+            "s": 8.19,
+            "e": 8.39
+          },
+          {
+            "w": "new",
+            "s": 8.39,
+            "e": 8.53
+          },
+          {
+            "w": "book.",
+            "s": 8.53,
+            "e": 8.91
+          },
+          {
+            "w": "This",
+            "s": 9.25,
+            "e": 9.69
+          },
+          {
+            "w": "one",
+            "s": 9.69,
+            "e": 10.03
+          },
+          {
+            "w": "is",
+            "s": 10.03,
+            "e": 10.49
+          },
+          {
+            "w": "called",
+            "s": 10.49,
+            "e": 10.81
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 4.87,
+            "text": "Oh no, sorry that that book was accidentally destroyed maliciously",
+            "fa": "اوه نه، متأسفم که آن کتاب به طور تصادفی و عمدی نابود شد"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 4.92,
+            "e": 10.81,
+            "text": "Tonight we are going to read a new book. This one is called",
+            "fa": "امشب می‌خواهیم یک کتاب جدید بخوانیم. اسم این کتاب"
+          }
+        ]
+      },
+      {
+        "id": "v17_despicable_me_x2smfs5_3",
+        "videoUrl": "clips/v17_despicable_me_x2smfs5_3.mp4",
+        "posterUrl": "clips/v17_despicable_me_x2smfs5_3.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 4.24,
+        "focusWord": "that's",
+        "focusMeaningFa": "این",
+        "text": "Here was just That's the horn",
+        "fa": "اینجا فقط... این صدای بوق است",
+        "blankPhrase": "That's",
+        "distractors": [
+          "keep",
+          "make",
+          "care"
+        ],
+        "wordTimings": [
+          {
+            "w": "Here",
+            "s": 0.15,
+            "e": 0.65
+          },
+          {
+            "w": "was",
+            "s": 0.65,
+            "e": 0.85
+          },
+          {
+            "w": "just",
+            "s": 0.85,
+            "e": 2.15
+          },
+          {
+            "w": "That's",
+            "s": 3.07,
+            "e": 3.65
+          },
+          {
+            "w": "the",
+            "s": 3.65,
+            "e": 3.75
+          },
+          {
+            "w": "horn",
+            "s": 3.75,
+            "e": 3.99
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 2.15,
+            "text": "Here was just",
+            "fa": "اینجا فقط"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 3.07,
+            "e": 3.99,
+            "text": "That's the horn",
+            "fa": "این صدای بوق است"
+          }
+        ]
+      },
+      {
+        "id": "v17_despicable_me_x2smfs5_6",
+        "videoUrl": "clips/v17_despicable_me_x2smfs5_6.mp4",
+        "posterUrl": "clips/v17_despicable_me_x2smfs5_6.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 11.12,
+        "focusWord": "kittens",
+        "focusMeaningFa": "بچه‌های گربه",
+        "text": "One big unicorn strong and free thought he was happy as he could be then three little kittens came around and",
+        "fa": "یک تک‌شاخ بزرگ، قوی و آزاد فکر می‌کرد که تا حد ممکن خوشحال است، سپس سه بچه گربه کوچک آمدند و",
+        "blankPhrase": "kittens",
+        "distractors": [
+          "small",
+          "smart",
+          "never"
+        ],
+        "wordTimings": [
+          {
+            "w": "One",
+            "s": 0.15,
+            "e": 0.97
+          },
+          {
+            "w": "big",
+            "s": 0.97,
+            "e": 1.29
+          },
+          {
+            "w": "unicorn",
+            "s": 1.29,
+            "e": 1.67
+          },
+          {
+            "w": "strong",
+            "s": 1.67,
+            "e": 2.47
+          },
+          {
+            "w": "and",
+            "s": 2.47,
+            "e": 2.91
+          },
+          {
+            "w": "free",
+            "s": 2.91,
+            "e": 3.25
+          },
+          {
+            "w": "thought",
+            "s": 3.25,
+            "e": 3.95
+          },
+          {
+            "w": "he",
+            "s": 3.95,
+            "e": 4.25
+          },
+          {
+            "w": "was",
+            "s": 4.25,
+            "e": 4.47
+          },
+          {
+            "w": "happy",
+            "s": 4.47,
+            "e": 4.97
+          },
+          {
+            "w": "as",
+            "s": 4.97,
+            "e": 5.37
+          },
+          {
+            "w": "he",
+            "s": 5.37,
+            "e": 5.53
+          },
+          {
+            "w": "could",
+            "s": 5.53,
+            "e": 5.79
+          },
+          {
+            "w": "be",
+            "s": 5.79,
+            "e": 6.09
+          },
+          {
+            "w": "then",
+            "s": 6.99,
+            "e": 7.79
+          },
+          {
+            "w": "three",
+            "s": 7.79,
+            "e": 8.23
+          },
+          {
+            "w": "little",
+            "s": 8.23,
+            "e": 8.95
+          },
+          {
+            "w": "kittens",
+            "s": 8.95,
+            "e": 9.41
+          },
+          {
+            "w": "came",
+            "s": 9.41,
+            "e": 10.01
+          },
+          {
+            "w": "around",
+            "s": 10.01,
+            "e": 10.41
+          },
+          {
+            "w": "and",
+            "s": 10.41,
+            "e": 10.87
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 6.09,
+            "text": "One big unicorn strong and free thought he was happy as he could be",
+            "fa": "یک تک‌شاخ بزرگ، قوی و آزاد فکر می‌کرد که تا حد ممکن خوشحال است"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.99,
+            "e": 10.87,
+            "text": "then three little kittens came around and",
+            "fa": "سپس سه بچه گربه کوچک آمدند و"
+          }
+        ]
+      },
+      {
+        "id": "v17_despicable_me_x8beyyj_0",
+        "videoUrl": "clips/v17_despicable_me_x8beyyj_0.mp4",
+        "posterUrl": "clips/v17_despicable_me_x8beyyj_0.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 10.49,
+        "focusWord": "annoying",
+        "focusMeaningFa": "رنجش آور.",
+        "text": "Does this count as annoying? This piece counts as annoying.",
+        "fa": "آیا این مزاحمت محسوب می‌شود؟ این قطعه مزاحم محسوب می‌شود.",
+        "blankPhrase": "annoying",
+        "distractors": [
+          "stop",
+          "look",
+          "wait"
+        ],
+        "wordTimings": [
+          {
+            "w": "Does",
+            "s": 0.0,
+            "e": 0.24
+          },
+          {
+            "w": "this",
+            "s": 0.24,
+            "e": 0.38
+          },
+          {
+            "w": "count",
+            "s": 0.38,
+            "e": 0.64
+          },
+          {
+            "w": "as",
+            "s": 0.64,
+            "e": 1.0
+          },
+          {
+            "w": "annoying?",
+            "s": 1.0,
+            "e": 1.22
+          },
+          {
+            "w": "This",
+            "s": 7.58,
+            "e": 7.7
+          },
+          {
+            "w": "piece",
+            "s": 7.7,
+            "e": 8.06
+          },
+          {
+            "w": "counts",
+            "s": 8.06,
+            "e": 8.62
+          },
+          {
+            "w": "as",
+            "s": 8.62,
+            "e": 9.4
+          },
+          {
+            "w": "annoying.",
+            "s": 9.4,
+            "e": 10.24
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.0,
+            "e": 1.22,
+            "text": "Does this count as annoying?",
+            "fa": "آیا این مزاحمت محسوب می‌شود؟"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 7.58,
+            "e": 10.24,
+            "text": "This piece counts as annoying.",
+            "fa": "این قطعه آزاردهنده محسوب می‌شود."
+          }
+        ]
+      },
+      {
+        "id": "v17_despicable_me_x9girns_0",
+        "videoUrl": "clips/v17_despicable_me_x9girns_0.mp4",
+        "posterUrl": "clips/v17_despicable_me_x9girns_0.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 5.51,
+        "focusWord": "adorable",
+        "focusMeaningFa": "شایان ستایش.",
+        "text": "Aww, you guys look adorable! Ooh, ooh, ooh! I'm gonna break a brick with my head!",
+        "fa": "اوه، شماها خیلی بامزه به نظر می‌رسید! اوه، اوه، اوه! می‌خوام با سرم یه آجر رو بشکنم!",
+        "blankPhrase": "adorable",
+        "distractors": [
+          "idea",
+          "smart",
+          "wait"
+        ],
+        "wordTimings": [
+          {
+            "w": "Aww,",
+            "s": 0.0,
+            "e": 0.7
+          },
+          {
+            "w": "you",
+            "s": 0.8,
+            "e": 0.94
+          },
+          {
+            "w": "guys",
+            "s": 0.94,
+            "e": 1.1
+          },
+          {
+            "w": "look",
+            "s": 1.1,
+            "e": 1.28
+          },
+          {
+            "w": "adorable!",
+            "s": 1.28,
+            "e": 1.62
+          },
+          {
+            "w": "Ooh,",
+            "s": 2.42,
+            "e": 2.82
+          },
+          {
+            "w": "ooh,",
+            "s": 2.86,
+            "e": 2.92
+          },
+          {
+            "w": "ooh!",
+            "s": 3.08,
+            "e": 3.3
+          },
+          {
+            "w": "I'm",
+            "s": 3.6,
+            "e": 3.78
+          },
+          {
+            "w": "gonna",
+            "s": 3.78,
+            "e": 3.88
+          },
+          {
+            "w": "break",
+            "s": 3.88,
+            "e": 4.16
+          },
+          {
+            "w": "a",
+            "s": 4.16,
+            "e": 4.22
+          },
+          {
+            "w": "brick",
+            "s": 4.22,
+            "e": 4.56
+          },
+          {
+            "w": "with",
+            "s": 4.56,
+            "e": 4.7
+          },
+          {
+            "w": "my",
+            "s": 4.7,
+            "e": 4.84
+          },
+          {
+            "w": "head!",
+            "s": 4.84,
+            "e": 5.26
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.0,
+            "e": 1.62,
+            "text": "Aww, you guys look adorable!",
+            "fa": "اوه، شماها خیلی دوست‌داشتنی به نظر می‌رسید!"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 2.42,
+            "e": 5.26,
+            "text": "Ooh, ooh, ooh! I'm gonna break a brick with my head!",
+            "fa": "اوه، اوه، اوه! می‌خوام با سرم یه آجر رو بشکنم!"
+          }
+        ]
+      },
+      {
+        "id": "v17_despicable_me_x9girns_3",
+        "videoUrl": "clips/v17_despicable_me_x9girns_3.mp4",
+        "posterUrl": "clips/v17_despicable_me_x9girns_3.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 8.07,
+        "focusWord": "coincidence",
+        "focusMeaningFa": "اقتران.",
+        "text": "It was the night of the big show. Maybe it was just a coincidence.",
+        "fa": "شب اجرای بزرگ بود. شاید فقط یک اتفاق بود.",
+        "blankPhrase": "coincidence",
+        "distractors": [
+          "tell",
+          "right",
+          "plan"
+        ],
+        "wordTimings": [
+          {
+            "w": "It",
+            "s": 0.15,
+            "e": 0.49
+          },
+          {
+            "w": "was",
+            "s": 4.08,
+            "e": 4.62
+          },
+          {
+            "w": "the",
+            "s": 4.62,
+            "e": 4.78
+          },
+          {
+            "w": "night",
+            "s": 4.78,
+            "e": 4.96
+          },
+          {
+            "w": "of",
+            "s": 4.96,
+            "e": 5.14
+          },
+          {
+            "w": "the",
+            "s": 5.14,
+            "e": 5.28
+          },
+          {
+            "w": "big",
+            "s": 5.28,
+            "e": 5.42
+          },
+          {
+            "w": "show.",
+            "s": 5.42,
+            "e": 5.66
+          },
+          {
+            "w": "Maybe",
+            "s": 6.38,
+            "e": 6.64
+          },
+          {
+            "w": "it",
+            "s": 6.64,
+            "e": 6.86
+          },
+          {
+            "w": "was",
+            "s": 6.86,
+            "e": 6.98
+          },
+          {
+            "w": "just",
+            "s": 6.98,
+            "e": 7.24
+          },
+          {
+            "w": "a",
+            "s": 7.24,
+            "e": 7.44
+          },
+          {
+            "w": "coincidence.",
+            "s": 7.44,
+            "e": 7.82
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 5.66,
+            "text": "It was the night of the big show.",
+            "fa": "شب اجرای بزرگ بود."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.38,
+            "e": 7.82,
+            "text": "Maybe it was just a coincidence.",
+            "fa": "شاید یک تصادف باشه."
+          }
+        ]
+      },
+      {
+        "id": "v17_despicable_me_x9girns_6",
+        "videoUrl": "clips/v17_despicable_me_x9girns_6.mp4",
+        "posterUrl": "clips/v17_despicable_me_x9girns_6.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 8.03,
+        "focusWord": "paying",
+        "focusMeaningFa": "پرداخت.”",
+        "text": "He did it all by best! I'm not paying for that just so you know.",
+        "fa": "او همه کارها را به بهترین شکل انجام داد! فقط برای اینکه بدونید، من بابت این کار پولی پرداخت نمی‌کنم.",
+        "blankPhrase": "paying",
+        "distractors": [
+          "move",
+          "face",
+          "care"
+        ],
+        "wordTimings": [
+          {
+            "w": "He",
+            "s": 0.15,
+            "e": 0.35
+          },
+          {
+            "w": "did",
+            "s": 0.35,
+            "e": 0.61
+          },
+          {
+            "w": "it",
+            "s": 0.61,
+            "e": 0.73
+          },
+          {
+            "w": "all",
+            "s": 0.73,
+            "e": 0.87
+          },
+          {
+            "w": "by",
+            "s": 0.87,
+            "e": 1.05
+          },
+          {
+            "w": "best!",
+            "s": 1.05,
+            "e": 1.23
+          },
+          {
+            "w": "I'm",
+            "s": 5.92,
+            "e": 6.36
+          },
+          {
+            "w": "not",
+            "s": 6.36,
+            "e": 6.48
+          },
+          {
+            "w": "paying",
+            "s": 6.48,
+            "e": 6.7
+          },
+          {
+            "w": "for",
+            "s": 6.7,
+            "e": 6.94
+          },
+          {
+            "w": "that",
+            "s": 6.94,
+            "e": 7.08
+          },
+          {
+            "w": "just",
+            "s": 7.08,
+            "e": 7.28
+          },
+          {
+            "w": "so",
+            "s": 7.28,
+            "e": 7.46
+          },
+          {
+            "w": "you",
+            "s": 7.46,
+            "e": 7.58
+          },
+          {
+            "w": "know.",
+            "s": 7.58,
+            "e": 7.78
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.23,
+            "text": "He did it all by best!",
+            "fa": "او همه کارها را به بهترین شکل انجام داد!"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 5.92,
+            "e": 7.78,
+            "text": "I'm not paying for that just so you know.",
+            "fa": "فقط برای اینکه بدانی، من بابت این کار پولی نمی‌دهم."
+          }
+        ]
+      },
+      {
+        "id": "v17_zootopia_x59fxo7_0",
+        "videoUrl": "clips/v17_zootopia_x59fxo7_0.mp4",
+        "posterUrl": "clips/v17_zootopia_x59fxo7_0.jpg",
+        "movie": "Zootopia",
+        "level": "B1",
+        "topic": "work",
+        "startSec": 0.0,
+        "endSec": 6.08,
+        "focusWord": "after",
+        "focusMeaningFa": "بعد از",
+        "text": "And, and after we're done, you can hate me.",
+        "fa": "و بعد از اینکه کارمان تمام شد، می‌توانید از من متنفر باشید.",
+        "blankPhrase": "after",
+        "distractors": [
+          "hand",
+          "help",
+          "turn"
+        ],
+        "wordTimings": [
+          {
+            "w": "And,",
+            "s": 0.15,
+            "e": 0.69
+          },
+          {
+            "w": "and",
+            "s": 0.87,
+            "e": 2.33
+          },
+          {
+            "w": "after",
+            "s": 2.33,
+            "e": 2.75
+          },
+          {
+            "w": "we're",
+            "s": 2.75,
+            "e": 2.99
+          },
+          {
+            "w": "done,",
+            "s": 2.99,
+            "e": 3.17
+          },
+          {
+            "w": "you",
+            "s": 3.45,
+            "e": 5.05
+          },
+          {
+            "w": "can",
+            "s": 5.05,
+            "e": 5.25
+          },
+          {
+            "w": "hate",
+            "s": 5.25,
+            "e": 5.57
+          },
+          {
+            "w": "me.",
+            "s": 5.57,
+            "e": 5.83
+          }
+        ]
+      },
+      {
+        "id": "v17_zootopia_x59fxo7_2",
+        "videoUrl": "clips/v17_zootopia_x59fxo7_2.mp4",
+        "posterUrl": "clips/v17_zootopia_x59fxo7_2.jpg",
+        "movie": "Zootopia",
+        "level": "B1",
+        "topic": "work",
+        "startSec": 0.0,
+        "endSec": 10.1,
+        "focusWord": "knowing",
+        "focusMeaningFa": "زیرکانه.",
+        "text": "and you, and you can walk away knowing that you were right all along. I really am just a dumb bunny.",
+        "fa": "و شما، و می‌توانید با این دانستن که همیشه حق با شما بوده است، دور شوید. من واقعاً فقط یک خرگوش احمق هستم.",
+        "blankPhrase": "knowing",
+        "distractors": [
+          "never",
+          "smart",
+          "lucky"
+        ],
+        "wordTimings": [
+          {
+            "w": "and",
+            "s": 0.15,
+            "e": 0.47
+          },
+          {
+            "w": "you,",
+            "s": 0.47,
+            "e": 0.71
+          },
+          {
+            "w": "and",
+            "s": 0.89,
+            "e": 1.23
+          },
+          {
+            "w": "you",
+            "s": 1.23,
+            "e": 1.45
+          },
+          {
+            "w": "can",
+            "s": 1.45,
+            "e": 1.65
+          },
+          {
+            "w": "walk",
+            "s": 1.65,
+            "e": 1.99
+          },
+          {
+            "w": "away",
+            "s": 1.99,
+            "e": 2.33
+          },
+          {
+            "w": "knowing",
+            "s": 2.33,
+            "e": 2.77
+          },
+          {
+            "w": "that",
+            "s": 2.77,
+            "e": 3.49
+          },
+          {
+            "w": "you",
+            "s": 3.49,
+            "e": 3.77
+          },
+          {
+            "w": "were",
+            "s": 3.77,
+            "e": 3.97
+          },
+          {
+            "w": "right",
+            "s": 3.97,
+            "e": 4.43
+          },
+          {
+            "w": "all",
+            "s": 4.43,
+            "e": 5.39
+          },
+          {
+            "w": "along.",
+            "s": 5.39,
+            "e": 5.77
+          },
+          {
+            "w": "I",
+            "s": 6.61,
+            "e": 7.29
+          },
+          {
+            "w": "really",
+            "s": 7.29,
+            "e": 7.63
+          },
+          {
+            "w": "am",
+            "s": 7.63,
+            "e": 8.19
+          },
+          {
+            "w": "just",
+            "s": 8.19,
+            "e": 8.73
+          },
+          {
+            "w": "a",
+            "s": 8.73,
+            "e": 8.95
+          },
+          {
+            "w": "dumb",
+            "s": 8.95,
+            "e": 9.35
+          },
+          {
+            "w": "bunny.",
+            "s": 9.35,
+            "e": 9.85
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 5.77,
+            "text": "and you, and you can walk away knowing that you were right all along.",
+            "fa": "و شما، و می‌توانید بروید و بدانید که همیشه حق با شما بوده است."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.61,
+            "e": 9.85,
+            "text": "I really am just a dumb bunny.",
+            "fa": "من واقعاً فقط یک خرگوش احمق هستم."
+          }
+        ]
+      },
+      {
+        "id": "v17_zootopia_x59fxo7_5",
+        "videoUrl": "clips/v17_zootopia_x59fxo7_5.mp4",
+        "posterUrl": "clips/v17_zootopia_x59fxo7_5.jpg",
+        "movie": "Zootopia",
+        "level": "B1",
+        "topic": "work",
+        "startSec": 0.0,
+        "endSec": 7.03,
+        "focusWord": "bunnies",
+        "focusMeaningFa": "خرگوش‌ها",
+        "text": "All right. Get in here. Okay. Oh, you bunnies.",
+        "fa": "خیلی خب. بیاین اینجا. باشه. اوه، خرگوش‌های من.",
+        "blankPhrase": "bunnies",
+        "distractors": [
+          "right",
+          "ready",
+          "small"
+        ],
+        "wordTimings": [
+          {
+            "w": "All",
+            "s": 0.15,
+            "e": 0.57
+          },
+          {
+            "w": "right.",
+            "s": 0.57,
+            "e": 0.87
+          },
+          {
+            "w": "Get",
+            "s": 1.13,
+            "e": 1.19
+          },
+          {
+            "w": "in",
+            "s": 1.19,
+            "e": 1.53
+          },
+          {
+            "w": "here.",
+            "s": 1.53,
+            "e": 1.77
+          },
+          {
+            "w": "Okay.",
+            "s": 5.06,
+            "e": 5.48
+          },
+          {
+            "w": "Oh,",
+            "s": 5.86,
+            "e": 5.96
+          },
+          {
+            "w": "you",
+            "s": 6.2,
+            "e": 6.24
+          },
+          {
+            "w": "bunnies.",
+            "s": 6.24,
+            "e": 6.78
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.77,
+            "text": "All right. Get in here.",
+            "fa": "خیلی خب. بیا اینجا."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 5.06,
+            "e": 6.78,
+            "text": "Okay. Oh, you bunnies.",
+            "fa": "باشه. اوه، خرگوش‌های کوچولو."
+          }
+        ]
+      },
+      {
+        "id": "v17_zootopia_x9ur0o6_0",
+        "videoUrl": "clips/v17_zootopia_x9ur0o6_0.mp4",
+        "posterUrl": "clips/v17_zootopia_x9ur0o6_0.jpg",
+        "movie": "Zootopia",
+        "level": "B1",
+        "topic": "work",
+        "startSec": 0.0,
+        "endSec": 7.11,
+        "focusWord": "change",
+        "focusMeaningFa": "تغییر دادن",
+        "text": "I used to see the world in grey, even change the way",
+        "fa": "قبلاً دنیا را خاکستری می‌دیدم، حتی روشم را تغییر می‌دادم",
+        "blankPhrase": "change",
+        "distractors": [
+          "great",
+          "home",
+          "move"
+        ],
+        "wordTimings": [
+          {
+            "w": "I",
+            "s": 0.15,
+            "e": 0.33
+          },
+          {
+            "w": "used",
+            "s": 0.33,
+            "e": 0.53
+          },
+          {
+            "w": "to",
+            "s": 0.53,
+            "e": 0.75
+          },
+          {
+            "w": "see",
+            "s": 0.75,
+            "e": 0.97
+          },
+          {
+            "w": "the",
+            "s": 0.97,
+            "e": 1.25
+          },
+          {
+            "w": "world",
+            "s": 1.25,
+            "e": 1.59
+          },
+          {
+            "w": "in",
+            "s": 1.59,
+            "e": 1.87
+          },
+          {
+            "w": "grey,",
+            "s": 1.87,
+            "e": 2.21
+          },
+          {
+            "w": "even",
+            "s": 5.54,
+            "e": 5.78
+          },
+          {
+            "w": "change",
+            "s": 5.78,
+            "e": 6.08
+          },
+          {
+            "w": "the",
+            "s": 6.08,
+            "e": 6.54
+          },
+          {
+            "w": "way",
+            "s": 6.54,
+            "e": 6.86
+          }
+        ]
+      },
+      {
+        "id": "v17_zootopia_x49je1l_0",
+        "videoUrl": "clips/v17_zootopia_x49je1l_0.mp4",
+        "posterUrl": "clips/v17_zootopia_x49je1l_0.jpg",
+        "movie": "Zootopia",
+        "level": "B1",
+        "topic": "work",
+        "startSec": 0.0,
+        "endSec": 8.84,
+        "focusWord": "that'll",
+        "focusMeaningFa": "این کار",
+        "text": "And, and after we're done, you can hate me. And, and that'll be fine.",
+        "fa": "و، و بعد از اینکه کارمان تمام شد، می‌توانید از من متنفر باشید. و، و اشکالی ندارد.",
+        "blankPhrase": "that'll",
+        "distractors": [
+          "check",
+          "always",
+          "funny"
+        ],
+        "wordTimings": [
+          {
+            "w": "And,",
+            "s": 0.15,
+            "e": 0.67
+          },
+          {
+            "w": "and",
+            "s": 0.87,
+            "e": 2.31
+          },
+          {
+            "w": "after",
+            "s": 2.31,
+            "e": 2.71
+          },
+          {
+            "w": "we're",
+            "s": 2.71,
+            "e": 2.99
+          },
+          {
+            "w": "done,",
+            "s": 2.99,
+            "e": 3.15
+          },
+          {
+            "w": "you",
+            "s": 3.51,
+            "e": 5.03
+          },
+          {
+            "w": "can",
+            "s": 5.03,
+            "e": 5.25
+          },
+          {
+            "w": "hate",
+            "s": 5.25,
+            "e": 5.57
+          },
+          {
+            "w": "me.",
+            "s": 5.57,
+            "e": 5.83
+          },
+          {
+            "w": "And,",
+            "s": 6.61,
+            "e": 6.77
+          },
+          {
+            "w": "and",
+            "s": 6.89,
+            "e": 7.81
+          },
+          {
+            "w": "that'll",
+            "s": 7.81,
+            "e": 8.09
+          },
+          {
+            "w": "be",
+            "s": 8.09,
+            "e": 8.23
+          },
+          {
+            "w": "fine.",
+            "s": 8.23,
+            "e": 8.59
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 5.83,
+            "text": "And, and after we're done, you can hate me.",
+            "fa": "و بعد از اینکه کارمان تمام شد، می‌توانید از من متنفر باشید."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.61,
+            "e": 8.59,
+            "text": "And, and that'll be fine.",
+            "fa": "و، و این خوب خواهد بود."
+          }
+        ]
+      },
+      {
+        "id": "v17_zootopia_x49je1l_5",
+        "videoUrl": "clips/v17_zootopia_x49je1l_5.mp4",
+        "posterUrl": "clips/v17_zootopia_x49je1l_5.jpg",
+        "movie": "Zootopia",
+        "level": "B1",
+        "topic": "work",
+        "startSec": 0.0,
+        "endSec": 7.7,
+        "focusWord": "hours",
+        "focusMeaningFa": "ساعت",
+        "text": "I'll let you race it in 48 hours. All right. Get in here.",
+        "fa": "اجازه می‌دهم 48 ساعت دیگر با آن مسابقه بدهید. خیلی خب. بیا اینجا.",
+        "blankPhrase": "hours",
+        "distractors": [
+          "face",
+          "talk",
+          "seem"
+        ],
+        "wordTimings": [
+          {
+            "w": "I'll",
+            "s": 0.15,
+            "e": 0.57
+          },
+          {
+            "w": "let",
+            "s": 0.57,
+            "e": 0.71
+          },
+          {
+            "w": "you",
+            "s": 0.71,
+            "e": 0.85
+          },
+          {
+            "w": "race",
+            "s": 0.85,
+            "e": 1.05
+          },
+          {
+            "w": "it",
+            "s": 1.05,
+            "e": 1.25
+          },
+          {
+            "w": "in",
+            "s": 1.25,
+            "e": 2.31
+          },
+          {
+            "w": "48",
+            "s": 2.31,
+            "e": 2.67
+          },
+          {
+            "w": "hours.",
+            "s": 2.67,
+            "e": 3.11
+          },
+          {
+            "w": "All",
+            "s": 5.77,
+            "e": 6.21
+          },
+          {
+            "w": "right.",
+            "s": 6.21,
+            "e": 6.53
+          },
+          {
+            "w": "Get",
+            "s": 6.77,
+            "e": 6.85
+          },
+          {
+            "w": "in",
+            "s": 6.85,
+            "e": 7.21
+          },
+          {
+            "w": "here.",
+            "s": 7.21,
+            "e": 7.45
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 3.11,
+            "text": "I'll let you race it in 48 hours.",
+            "fa": "به شما اجازه می‌دهم که 48 ساعت با آن مسابقه دهید."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 5.77,
+            "e": 7.45,
+            "text": "All right. Get in here.",
+            "fa": "خیلی خب. بیا اینجا."
+          }
+        ]
+      },
+      {
+        "id": "v17_zootopia_x49je1l_9",
+        "videoUrl": "clips/v17_zootopia_x49je1l_9.mp4",
+        "posterUrl": "clips/v17_zootopia_x49je1l_9.jpg",
+        "movie": "Zootopia",
+        "level": "B1",
+        "topic": "work",
+        "startSec": 0.0,
+        "endSec": 4.52,
+        "focusWord": "breath",
+        "focusMeaningFa": "نفس.",
+        "text": "There we go. Deep breath. Are you, are you just trying to steal the pen?",
+        "fa": "بفرمایید. نفس عمیق بکشید. آیا، آیا فقط می‌خواهید خودکار را بدزدید؟",
+        "blankPhrase": "breath",
+        "distractors": [
+          "later",
+          "make",
+          "head"
+        ],
+        "wordTimings": [
+          {
+            "w": "There",
+            "s": 0.15,
+            "e": 0.37
+          },
+          {
+            "w": "we",
+            "s": 0.37,
+            "e": 0.63
+          },
+          {
+            "w": "go.",
+            "s": 0.63,
+            "e": 0.85
+          },
+          {
+            "w": "Deep",
+            "s": 1.19,
+            "e": 1.21
+          },
+          {
+            "w": "breath.",
+            "s": 1.21,
+            "e": 1.59
+          },
+          {
+            "w": "Are",
+            "s": 2.33,
+            "e": 2.77
+          },
+          {
+            "w": "you,",
+            "s": 2.77,
+            "e": 2.93
+          },
+          {
+            "w": "are",
+            "s": 2.93,
+            "e": 3.03
+          },
+          {
+            "w": "you",
+            "s": 3.03,
+            "e": 3.17
+          },
+          {
+            "w": "just",
+            "s": 3.17,
+            "e": 3.37
+          },
+          {
+            "w": "trying",
+            "s": 3.37,
+            "e": 3.55
+          },
+          {
+            "w": "to",
+            "s": 3.55,
+            "e": 3.67
+          },
+          {
+            "w": "steal",
+            "s": 3.67,
+            "e": 3.81
+          },
+          {
+            "w": "the",
+            "s": 3.81,
+            "e": 4.05
+          },
+          {
+            "w": "pen?",
+            "s": 4.05,
+            "e": 4.27
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.59,
+            "text": "There we go. Deep breath.",
+            "fa": "بفرمایید. نفس عمیق بکشید."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 2.33,
+            "e": 4.27,
+            "text": "Are you, are you just trying to steal the pen?",
+            "fa": "آیا، آیا فقط سعی دارید خودکار را بدزدید؟"
+          }
+        ]
+      },
+      {
+        "id": "v17_inside_out_x2yhvtg_0",
+        "videoUrl": "clips/v17_inside_out_x2yhvtg_0.mp4",
+        "posterUrl": "clips/v17_inside_out_x2yhvtg_0.jpg",
+        "movie": "Inside Out",
+        "level": "A2",
+        "topic": "drama",
+        "startSec": 0.0,
+        "endSec": 11.82,
+        "focusWord": "everyone",
+        "focusMeaningFa": "سریعتر. از اینجا برو.",
+        "text": "Hi everyone, my name is Joy and meet my friends. This one is sadness. That one is disgust This is fear and finally anger",
+        "fa": "سلام به همه، اسم من جوی است و با دوستانم آشنا شوید. این یکی غم است. این یکی انزجار است. این یکی ترس است و در نهایت این یکی خشم است.",
+        "blankPhrase": "everyone",
+        "distractors": [
+          "work",
+          "stay",
+          "funny"
+        ],
+        "wordTimings": [
+          {
+            "w": "Hi",
+            "s": 0.15,
+            "e": 0.79
+          },
+          {
+            "w": "everyone,",
+            "s": 0.79,
+            "e": 1.07
+          },
+          {
+            "w": "my",
+            "s": 1.07,
+            "e": 1.77
+          },
+          {
+            "w": "name",
+            "s": 1.77,
+            "e": 1.95
+          },
+          {
+            "w": "is",
+            "s": 1.95,
+            "e": 2.21
+          },
+          {
+            "w": "Joy",
+            "s": 2.21,
+            "e": 2.43
+          },
+          {
+            "w": "and",
+            "s": 2.43,
+            "e": 3.13
+          },
+          {
+            "w": "meet",
+            "s": 3.13,
+            "e": 3.35
+          },
+          {
+            "w": "my",
+            "s": 3.35,
+            "e": 3.57
+          },
+          {
+            "w": "friends.",
+            "s": 3.57,
+            "e": 3.97
+          },
+          {
+            "w": "This",
+            "s": 4.35,
+            "e": 4.43
+          },
+          {
+            "w": "one",
+            "s": 4.43,
+            "e": 4.69
+          },
+          {
+            "w": "is",
+            "s": 4.69,
+            "e": 4.93
+          },
+          {
+            "w": "sadness.",
+            "s": 4.93,
+            "e": 5.27
+          },
+          {
+            "w": "That",
+            "s": 5.93,
+            "e": 6.45
+          },
+          {
+            "w": "one",
+            "s": 6.45,
+            "e": 6.77
+          },
+          {
+            "w": "is",
+            "s": 6.77,
+            "e": 7.07
+          },
+          {
+            "w": "disgust",
+            "s": 7.07,
+            "e": 7.59
+          },
+          {
+            "w": "This",
+            "s": 8.21,
+            "e": 8.69
+          },
+          {
+            "w": "is",
+            "s": 8.69,
+            "e": 9.09
+          },
+          {
+            "w": "fear",
+            "s": 9.09,
+            "e": 9.47
+          },
+          {
+            "w": "and",
+            "s": 9.47,
+            "e": 10.05
+          },
+          {
+            "w": "finally",
+            "s": 10.05,
+            "e": 10.61
+          },
+          {
+            "w": "anger",
+            "s": 10.61,
+            "e": 11.57
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 7.59,
+            "text": "Hi everyone, my name is Joy and meet my friends. This one is sadness. That one is disgust",
+            "fa": "سلام به همه، اسم من جوی است و با دوستانم آشنا شوید. این یکی غم است. این یکی انزجار است"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 8.21,
+            "e": 11.57,
+            "text": "This is fear and finally anger",
+            "fa": "این ترس و در نهایت خشم است"
+          }
+        ]
+      },
+      {
+        "id": "v17_inside_out_x2yhvtg_3",
+        "videoUrl": "clips/v17_inside_out_x2yhvtg_3.mp4",
+        "posterUrl": "clips/v17_inside_out_x2yhvtg_3.jpg",
+        "movie": "Inside Out",
+        "level": "A2",
+        "topic": "drama",
+        "startSec": 0.0,
+        "endSec": 6.54,
+        "focusWord": "important",
+        "focusMeaningFa": "مهم",
+        "text": "In few seconds, I'll show you guys how we get ready every day for this big and important job",
+        "fa": "چند ثانیه دیگر به شما دوستان نشان خواهم داد که چگونه هر روز برای این کار بزرگ و مهم آماده می‌شویم.",
+        "blankPhrase": "important",
+        "distractors": [
+          "take",
+          "small",
+          "head"
+        ],
+        "wordTimings": [
+          {
+            "w": "In",
+            "s": 0.15,
+            "e": 0.75
+          },
+          {
+            "w": "few",
+            "s": 0.75,
+            "e": 1.03
+          },
+          {
+            "w": "seconds,",
+            "s": 1.03,
+            "e": 1.41
+          },
+          {
+            "w": "I'll",
+            "s": 1.81,
+            "e": 1.91
+          },
+          {
+            "w": "show",
+            "s": 1.91,
+            "e": 2.11
+          },
+          {
+            "w": "you",
+            "s": 2.11,
+            "e": 2.33
+          },
+          {
+            "w": "guys",
+            "s": 2.33,
+            "e": 2.51
+          },
+          {
+            "w": "how",
+            "s": 2.51,
+            "e": 2.75
+          },
+          {
+            "w": "we",
+            "s": 2.75,
+            "e": 2.89
+          },
+          {
+            "w": "get",
+            "s": 2.89,
+            "e": 3.05
+          },
+          {
+            "w": "ready",
+            "s": 3.05,
+            "e": 3.51
+          },
+          {
+            "w": "every",
+            "s": 3.51,
+            "e": 3.81
+          },
+          {
+            "w": "day",
+            "s": 3.81,
+            "e": 4.17
+          },
+          {
+            "w": "for",
+            "s": 4.17,
+            "e": 4.39
+          },
+          {
+            "w": "this",
+            "s": 4.39,
+            "e": 4.63
+          },
+          {
+            "w": "big",
+            "s": 4.63,
+            "e": 5.03
+          },
+          {
+            "w": "and",
+            "s": 5.03,
+            "e": 5.27
+          },
+          {
+            "w": "important",
+            "s": 5.27,
+            "e": 5.61
+          },
+          {
+            "w": "job",
+            "s": 5.61,
+            "e": 6.29
+          }
+        ]
+      },
+      {
+        "id": "v17_inside_out_x3jpn94_4",
+        "videoUrl": "clips/v17_inside_out_x3jpn94_4.mp4",
+        "posterUrl": "clips/v17_inside_out_x3jpn94_4.jpg",
+        "movie": "Inside Out",
+        "level": "A2",
+        "topic": "drama",
+        "startSec": 0.0,
+        "endSec": 6.5,
+        "focusWord": "contact",
+        "focusMeaningFa": "مخاطب",
+        "text": "on the things that Riley comes in contact with. Our next figure is Joy.",
+        "fa": "روی چیزهایی که رایلی با آنها در تماس است. شخصیت بعدی ما جوی است.",
+        "blankPhrase": "contact",
+        "distractors": [
+          "wrong",
+          "crazy",
+          "early"
+        ],
+        "wordTimings": [
+          {
+            "w": "on",
+            "s": 0.15,
+            "e": 0.57
+          },
+          {
+            "w": "the",
+            "s": 0.57,
+            "e": 0.71
+          },
+          {
+            "w": "things",
+            "s": 0.71,
+            "e": 1.01
+          },
+          {
+            "w": "that",
+            "s": 1.01,
+            "e": 1.17
+          },
+          {
+            "w": "Riley",
+            "s": 1.17,
+            "e": 1.35
+          },
+          {
+            "w": "comes",
+            "s": 1.35,
+            "e": 1.79
+          },
+          {
+            "w": "in",
+            "s": 1.79,
+            "e": 1.97
+          },
+          {
+            "w": "contact",
+            "s": 1.97,
+            "e": 2.33
+          },
+          {
+            "w": "with.",
+            "s": 2.33,
+            "e": 2.73
+          },
+          {
+            "w": "Our",
+            "s": 4.91,
+            "e": 5.17
+          },
+          {
+            "w": "next",
+            "s": 5.17,
+            "e": 5.37
+          },
+          {
+            "w": "figure",
+            "s": 5.37,
+            "e": 5.77
+          },
+          {
+            "w": "is",
+            "s": 5.77,
+            "e": 6.03
+          },
+          {
+            "w": "Joy.",
+            "s": 6.03,
+            "e": 6.25
+          }
+        ]
+      },
+      {
+        "id": "v17_inside_out_x3jpn94_6",
+        "videoUrl": "clips/v17_inside_out_x3jpn94_6.mp4",
+        "posterUrl": "clips/v17_inside_out_x3jpn94_6.jpg",
+        "movie": "Inside Out",
+        "level": "A2",
+        "topic": "drama",
+        "startSec": 0.0,
+        "endSec": 5.78,
+        "focusWord": "beautiful",
+        "focusMeaningFa": "زیبا",
+        "text": "blue hair and wears a beautiful dress with blue flowers on it. And when Joy is excited,",
+        "fa": "موهای آبی دارد و لباس زیبایی با گلهای آبی روی آن می‌پوشد. و وقتی جوی هیجان‌زده است،",
+        "blankPhrase": "beautiful",
+        "distractors": [
+          "small",
+          "lose",
+          "ready"
+        ],
+        "wordTimings": [
+          {
+            "w": "blue",
+            "s": 0.15,
+            "e": 0.41
+          },
+          {
+            "w": "hair",
+            "s": 0.41,
+            "e": 0.73
+          },
+          {
+            "w": "and",
+            "s": 0.73,
+            "e": 1.53
+          },
+          {
+            "w": "wears",
+            "s": 1.53,
+            "e": 1.69
+          },
+          {
+            "w": "a",
+            "s": 1.69,
+            "e": 1.89
+          },
+          {
+            "w": "beautiful",
+            "s": 1.89,
+            "e": 2.05
+          },
+          {
+            "w": "dress",
+            "s": 2.05,
+            "e": 2.51
+          },
+          {
+            "w": "with",
+            "s": 2.51,
+            "e": 2.73
+          },
+          {
+            "w": "blue",
+            "s": 2.73,
+            "e": 2.93
+          },
+          {
+            "w": "flowers",
+            "s": 2.93,
+            "e": 3.29
+          },
+          {
+            "w": "on",
+            "s": 3.29,
+            "e": 3.73
+          },
+          {
+            "w": "it.",
+            "s": 3.73,
+            "e": 3.93
+          },
+          {
+            "w": "And",
+            "s": 4.55,
+            "e": 4.61
+          },
+          {
+            "w": "when",
+            "s": 4.61,
+            "e": 4.75
+          },
+          {
+            "w": "Joy",
+            "s": 4.75,
+            "e": 4.93
+          },
+          {
+            "w": "is",
+            "s": 4.93,
+            "e": 5.11
+          },
+          {
+            "w": "excited,",
+            "s": 5.11,
+            "e": 5.53
+          }
+        ]
+      },
+      {
+        "id": "v17_inside_out_x3jpn94_8",
+        "videoUrl": "clips/v17_inside_out_x3jpn94_8.mp4",
+        "posterUrl": "clips/v17_inside_out_x3jpn94_8.jpg",
+        "movie": "Inside Out",
+        "level": "A2",
+        "topic": "drama",
+        "startSec": 0.0,
+        "endSec": 8.42,
+        "focusWord": "emotional",
+        "focusMeaningFa": "احساسی",
+        "text": "very insecure. She's often emotional and feels sad and lonely. She often cries a lot. And when",
+        "fa": "بسیار ناامن است. او اغلب احساساتی است و احساس غم و تنهایی می‌کند. او اغلب زیاد گریه می‌کند. و وقتی",
+        "blankPhrase": "emotional",
+        "distractors": [
+          "seem",
+          "stay",
+          "talk"
+        ],
+        "wordTimings": [
+          {
+            "w": "very",
+            "s": 0.15,
+            "e": 0.49
+          },
+          {
+            "w": "insecure.",
+            "s": 0.49,
+            "e": 0.75
+          },
+          {
+            "w": "She's",
+            "s": 2.17,
+            "e": 2.47
+          },
+          {
+            "w": "often",
+            "s": 2.47,
+            "e": 2.75
+          },
+          {
+            "w": "emotional",
+            "s": 2.75,
+            "e": 3.09
+          },
+          {
+            "w": "and",
+            "s": 3.09,
+            "e": 3.89
+          },
+          {
+            "w": "feels",
+            "s": 3.89,
+            "e": 4.13
+          },
+          {
+            "w": "sad",
+            "s": 4.13,
+            "e": 4.51
+          },
+          {
+            "w": "and",
+            "s": 4.51,
+            "e": 4.71
+          },
+          {
+            "w": "lonely.",
+            "s": 4.71,
+            "e": 4.93
+          },
+          {
+            "w": "She",
+            "s": 5.97,
+            "e": 6.11
+          },
+          {
+            "w": "often",
+            "s": 6.11,
+            "e": 6.35
+          },
+          {
+            "w": "cries",
+            "s": 6.35,
+            "e": 6.71
+          },
+          {
+            "w": "a",
+            "s": 6.71,
+            "e": 7.03
+          },
+          {
+            "w": "lot.",
+            "s": 7.03,
+            "e": 7.23
+          },
+          {
+            "w": "And",
+            "s": 7.95,
+            "e": 8.03
+          },
+          {
+            "w": "when",
+            "s": 8.03,
+            "e": 8.17
+          }
+        ]
+      },
+      {
+        "id": "v17_monsters_inc_x3j4hsl_3",
+        "videoUrl": "clips/v17_monsters_inc_x3j4hsl_3.mp4",
+        "posterUrl": "clips/v17_monsters_inc_x3j4hsl_3.jpg",
+        "movie": "Monsters, Inc.",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 11.24,
+        "focusWord": "millimetres",
+        "focusMeaningFa": "میلی‌متر",
+        "text": "115 millimetres for those who love metric. The exclusive sully figure is just over 2 inches high and if we're thinking metric that's 55 millimetres.",
+        "fa": "115 میلی‌متر برای کسانی که عاشق سیستم متریک هستند. ارتفاع فیگور منحصر به فرد سالی کمی بیشتر از 2 اینچ است و اگر بخواهیم به صورت متریک بیان کنیم، 55 میلی‌متر می‌شود.",
+        "blankPhrase": "millimetres",
+        "distractors": [
+          "hope",
+          "talk",
+          "care"
+        ],
+        "wordTimings": [
+          {
+            "w": "115",
+            "s": 0.15,
+            "e": 0.39
+          },
+          {
+            "w": "millimetres",
+            "s": 0.39,
+            "e": 1.67
+          },
+          {
+            "w": "for",
+            "s": 1.67,
+            "e": 1.89
+          },
+          {
+            "w": "those",
+            "s": 1.89,
+            "e": 2.17
+          },
+          {
+            "w": "who",
+            "s": 2.17,
+            "e": 2.47
+          },
+          {
+            "w": "love",
+            "s": 2.47,
+            "e": 2.69
+          },
+          {
+            "w": "metric.",
+            "s": 2.69,
+            "e": 3.03
+          },
+          {
+            "w": "The",
+            "s": 3.89,
+            "e": 4.11
+          },
+          {
+            "w": "exclusive",
+            "s": 4.11,
+            "e": 4.61
+          },
+          {
+            "w": "sully",
+            "s": 4.61,
+            "e": 5.25
+          },
+          {
+            "w": "figure",
+            "s": 5.25,
+            "e": 5.53
+          },
+          {
+            "w": "is",
+            "s": 5.53,
+            "e": 5.89
+          },
+          {
+            "w": "just",
+            "s": 5.89,
+            "e": 6.19
+          },
+          {
+            "w": "over",
+            "s": 6.19,
+            "e": 6.59
+          },
+          {
+            "w": "2",
+            "s": 6.59,
+            "e": 6.87
+          },
+          {
+            "w": "inches",
+            "s": 6.87,
+            "e": 7.11
+          },
+          {
+            "w": "high",
+            "s": 7.11,
+            "e": 7.47
+          },
+          {
+            "w": "and",
+            "s": 7.47,
+            "e": 8.15
+          },
+          {
+            "w": "if",
+            "s": 8.15,
+            "e": 8.27
+          },
+          {
+            "w": "we're",
+            "s": 8.27,
+            "e": 8.39
+          },
+          {
+            "w": "thinking",
+            "s": 8.39,
+            "e": 8.61
+          },
+          {
+            "w": "metric",
+            "s": 8.61,
+            "e": 9.01
+          },
+          {
+            "w": "that's",
+            "s": 9.01,
+            "e": 9.49
+          },
+          {
+            "w": "55",
+            "s": 9.49,
+            "e": 10.13
+          },
+          {
+            "w": "millimetres.",
+            "s": 10.13,
+            "e": 10.99
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 7.11,
+            "text": "115 millimetres for those who love metric. The exclusive sully figure is just over 2 inches",
+            "fa": "115 میلی‌متر برای کسانی که عاشق سیستم متریک هستند. عروسک منحصر به فرد سالی کمی بیشتر از 2 اینچ است"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 7.16,
+            "e": 10.99,
+            "text": "high and if we're thinking metric that's 55 millimetres.",
+            "fa": "و اگر بخواهیم از واحدهای متریک استفاده کنیم، 55 میلی‌متر است."
+          }
+        ]
+      },
+      {
+        "id": "v17_monsters_inc_x3j4hsl_12",
+        "videoUrl": "clips/v17_monsters_inc_x3j4hsl_12.mp4",
+        "posterUrl": "clips/v17_monsters_inc_x3j4hsl_12.jpg",
+        "movie": "Monsters, Inc.",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 6.0,
+        "focusWord": "simulation",
+        "focusMeaningFa": "زبان شبیه‌سازی.",
+        "text": "can pose the canister with sully in the playset and can be reset for another scare simulation.",
+        "fa": "می‌توانید ظرف را با سالی در محل بازی قرار دهید و برای یک شبیه‌سازی ترساندن دیگر، آن را مجدداً تنظیم کنید.",
+        "blankPhrase": "simulation",
+        "distractors": [
+          "early",
+          "turn",
+          "never"
+        ],
+        "wordTimings": [
+          {
+            "w": "can",
+            "s": 0.15,
+            "e": 0.29
+          },
+          {
+            "w": "pose",
+            "s": 0.29,
+            "e": 0.57
+          },
+          {
+            "w": "the",
+            "s": 0.57,
+            "e": 0.87
+          },
+          {
+            "w": "canister",
+            "s": 0.87,
+            "e": 1.27
+          },
+          {
+            "w": "with",
+            "s": 1.27,
+            "e": 1.49
+          },
+          {
+            "w": "sully",
+            "s": 1.49,
+            "e": 1.83
+          },
+          {
+            "w": "in",
+            "s": 1.83,
+            "e": 2.17
+          },
+          {
+            "w": "the",
+            "s": 2.17,
+            "e": 2.35
+          },
+          {
+            "w": "playset",
+            "s": 2.35,
+            "e": 2.87
+          },
+          {
+            "w": "and",
+            "s": 2.87,
+            "e": 3.43
+          },
+          {
+            "w": "can",
+            "s": 3.43,
+            "e": 3.67
+          },
+          {
+            "w": "be",
+            "s": 3.67,
+            "e": 3.85
+          },
+          {
+            "w": "reset",
+            "s": 3.85,
+            "e": 4.15
+          },
+          {
+            "w": "for",
+            "s": 4.15,
+            "e": 4.53
+          },
+          {
+            "w": "another",
+            "s": 4.53,
+            "e": 4.79
+          },
+          {
+            "w": "scare",
+            "s": 4.79,
+            "e": 5.29
+          },
+          {
+            "w": "simulation.",
+            "s": 5.29,
+            "e": 5.75
+          }
+        ]
+      },
+      {
+        "id": "v17_toy_story_x8a2j0i_0",
+        "videoUrl": "clips/v17_toy_story_x8a2j0i_0.mp4",
+        "posterUrl": "clips/v17_toy_story_x8a2j0i_0.jpg",
+        "movie": "Toy Story",
+        "level": "A2",
+        "topic": "daily",
+        "startSec": 0.0,
+        "endSec": 7.24,
+        "focusWord": "talking",
+        "focusMeaningFa": "حرف زدن.",
+        "text": "One thing in talking about Toy Story. You can't talk about Toy Story without talking about the music.",
+        "fa": "یک نکته در مورد داستان اسباب‌بازی. نمی‌توان درباره داستان اسباب‌بازی صحبت کرد بدون اینکه درباره موسیقی آن صحبت شود.",
+        "blankPhrase": "talking",
+        "distractors": [
+          "funny",
+          "smart",
+          "lucky"
+        ],
+        "wordTimings": [
+          {
+            "w": "One",
+            "s": 0.15,
+            "e": 0.79
+          },
+          {
+            "w": "thing",
+            "s": 0.79,
+            "e": 1.19
+          },
+          {
+            "w": "in",
+            "s": 1.19,
+            "e": 1.89
+          },
+          {
+            "w": "talking",
+            "s": 1.89,
+            "e": 2.13
+          },
+          {
+            "w": "about",
+            "s": 2.13,
+            "e": 2.53
+          },
+          {
+            "w": "Toy",
+            "s": 2.53,
+            "e": 3.17
+          },
+          {
+            "w": "Story.",
+            "s": 3.17,
+            "e": 3.51
+          },
+          {
+            "w": "You",
+            "s": 4.01,
+            "e": 4.59
+          },
+          {
+            "w": "can't",
+            "s": 4.59,
+            "e": 4.91
+          },
+          {
+            "w": "talk",
+            "s": 4.91,
+            "e": 5.03
+          },
+          {
+            "w": "about",
+            "s": 5.03,
+            "e": 5.19
+          },
+          {
+            "w": "Toy",
+            "s": 5.19,
+            "e": 5.35
+          },
+          {
+            "w": "Story",
+            "s": 5.35,
+            "e": 5.67
+          },
+          {
+            "w": "without",
+            "s": 5.67,
+            "e": 5.87
+          },
+          {
+            "w": "talking",
+            "s": 5.87,
+            "e": 6.31
+          },
+          {
+            "w": "about",
+            "s": 6.31,
+            "e": 6.59
+          },
+          {
+            "w": "the",
+            "s": 6.59,
+            "e": 6.77
+          },
+          {
+            "w": "music.",
+            "s": 6.77,
+            "e": 6.99
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 3.51,
+            "text": "One thing in talking about Toy Story.",
+            "fa": "یک نکته در مورد «داستان اسباب‌بازی»."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 4.01,
+            "e": 6.99,
+            "text": "You can't talk about Toy Story without talking about the music.",
+            "fa": "نمی‌توان درباره «داستان اسباب‌بازی» صحبت کرد و درباره موسیقی آن چیزی نگفت."
+          }
+        ]
+      },
+      {
+        "id": "v17_toy_story_x8a2j0i_3",
+        "videoUrl": "clips/v17_toy_story_x8a2j0i_3.mp4",
+        "posterUrl": "clips/v17_toy_story_x8a2j0i_3.jpg",
+        "movie": "Toy Story",
+        "level": "A2",
+        "topic": "daily",
+        "startSec": 0.0,
+        "endSec": 6.34,
+        "focusWord": "mentioning",
+        "focusMeaningFa": "اشاره کردن",
+        "text": "and the music without mentioning the Oscar winning singer -songwriter and composer for all",
+        "fa": "و موسیقی را بدون ذکر نام خواننده-ترانه‌سرا و آهنگسازی که برنده جایزه اسکار شده است، برای همه",
+        "blankPhrase": "mentioning",
+        "distractors": [
+          "keep",
+          "stop",
+          "hand"
+        ],
+        "wordTimings": [
+          {
+            "w": "and",
+            "s": 0.15,
+            "e": 0.47
+          },
+          {
+            "w": "the",
+            "s": 0.47,
+            "e": 0.57
+          },
+          {
+            "w": "music",
+            "s": 0.57,
+            "e": 0.85
+          },
+          {
+            "w": "without",
+            "s": 0.85,
+            "e": 1.13
+          },
+          {
+            "w": "mentioning",
+            "s": 1.13,
+            "e": 1.65
+          },
+          {
+            "w": "the",
+            "s": 1.65,
+            "e": 2.45
+          },
+          {
+            "w": "Oscar",
+            "s": 2.45,
+            "e": 2.85
+          },
+          {
+            "w": "winning",
+            "s": 2.85,
+            "e": 3.45
+          },
+          {
+            "w": "singer",
+            "s": 3.97,
+            "e": 4.29
+          },
+          {
+            "w": "-songwriter",
+            "s": 4.29,
+            "e": 4.87
+          },
+          {
+            "w": "and",
+            "s": 4.87,
+            "e": 5.05
+          },
+          {
+            "w": "composer",
+            "s": 5.05,
+            "e": 5.31
+          },
+          {
+            "w": "for",
+            "s": 5.31,
+            "e": 5.81
+          },
+          {
+            "w": "all",
+            "s": 5.81,
+            "e": 6.09
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 3.45,
+            "text": "and the music without mentioning the Oscar winning",
+            "fa": "و موسیقی، بدون ذکر برنده جایزه اسکار"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 3.97,
+            "e": 6.09,
+            "text": "singer -songwriter and composer for all",
+            "fa": "خواننده - ترانه‌سرا و آهنگساز برای همه"
+          }
+        ]
+      },
+      {
+        "id": "v17_toy_story_x8a2j0i_6",
+        "videoUrl": "clips/v17_toy_story_x8a2j0i_6.mp4",
+        "posterUrl": "clips/v17_toy_story_x8a2j0i_6.jpg",
+        "movie": "Toy Story",
+        "level": "A2",
+        "topic": "daily",
+        "startSec": 0.0,
+        "endSec": 4.06,
+        "focusWord": "gentlemen",
+        "focusMeaningFa": "آقایان.",
+        "text": "Ladies and gentlemen, my good friend, Randy Newman.",
+        "fa": "خانم‌ها و آقایان، دوست خوب من، رندی نیومن.",
+        "blankPhrase": "gentlemen",
+        "distractors": [
+          "care",
+          "stay",
+          "wait"
+        ],
+        "wordTimings": [
+          {
+            "w": "Ladies",
+            "s": 0.15,
+            "e": 0.29
+          },
+          {
+            "w": "and",
+            "s": 0.29,
+            "e": 0.59
+          },
+          {
+            "w": "gentlemen,",
+            "s": 0.59,
+            "e": 0.83
+          },
+          {
+            "w": "my",
+            "s": 1.37,
+            "e": 1.45
+          },
+          {
+            "w": "good",
+            "s": 1.45,
+            "e": 1.63
+          },
+          {
+            "w": "friend,",
+            "s": 1.63,
+            "e": 2.49
+          },
+          {
+            "w": "Randy",
+            "s": 2.49,
+            "e": 2.81
+          },
+          {
+            "w": "Newman.",
+            "s": 2.81,
+            "e": 3.81
+          }
+        ]
+      },
+      {
+        "id": "v17_toy_story_x4i50q3_0",
+        "videoUrl": "clips/v17_toy_story_x4i50q3_0.mp4",
+        "posterUrl": "clips/v17_toy_story_x4i50q3_0.jpg",
+        "movie": "Toy Story",
+        "level": "A2",
+        "topic": "daily",
+        "startSec": 0.0,
+        "endSec": 5.33,
+        "focusWord": "hatchin'",
+        "focusMeaningFa": "در حال جوجه‌کشی",
+        "text": "Hey guys, welcome back to Just Your Front 290. Today we're gonna be unboxing these Toy Story Hatchin' Heroes.",
+        "fa": "سلام بچه‌ها، به قسمت 290 خوش آمدید. امروز قراره این قهرمانان هچین داستان اسباب‌بازی رو از جعبه خارج کنیم.",
+        "blankPhrase": "Hatchin'",
+        "distractors": [
+          "time",
+          "early",
+          "help"
+        ],
+        "wordTimings": [
+          {
+            "w": "Hey",
+            "s": 0.0,
+            "e": 0.4
+          },
+          {
+            "w": "guys,",
+            "s": 0.4,
+            "e": 0.54
+          },
+          {
+            "w": "welcome",
+            "s": 0.78,
+            "e": 0.88
+          },
+          {
+            "w": "back",
+            "s": 0.88,
+            "e": 1.1
+          },
+          {
+            "w": "to",
+            "s": 1.1,
+            "e": 1.26
+          },
+          {
+            "w": "Just",
+            "s": 1.26,
+            "e": 1.4
+          },
+          {
+            "w": "Your",
+            "s": 1.4,
+            "e": 1.5
+          },
+          {
+            "w": "Front",
+            "s": 1.5,
+            "e": 1.64
+          },
+          {
+            "w": "290.",
+            "s": 1.64,
+            "e": 1.86
+          },
+          {
+            "w": "Today",
+            "s": 2.62,
+            "e": 2.8
+          },
+          {
+            "w": "we're",
+            "s": 2.8,
+            "e": 3.0
+          },
+          {
+            "w": "gonna",
+            "s": 3.0,
+            "e": 3.1
+          },
+          {
+            "w": "be",
+            "s": 3.1,
+            "e": 3.18
+          },
+          {
+            "w": "unboxing",
+            "s": 3.18,
+            "e": 3.6
+          },
+          {
+            "w": "these",
+            "s": 3.6,
+            "e": 3.94
+          },
+          {
+            "w": "Toy",
+            "s": 3.94,
+            "e": 4.12
+          },
+          {
+            "w": "Story",
+            "s": 4.12,
+            "e": 4.36
+          },
+          {
+            "w": "Hatchin'",
+            "s": 4.36,
+            "e": 4.84
+          },
+          {
+            "w": "Heroes.",
+            "s": 4.94,
+            "e": 5.08
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.0,
+            "e": 1.86,
+            "text": "Hey guys, welcome back to Just Your Front 290.",
+            "fa": "سلام بچه‌ها، به قسمت 290 خوش آمدید."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 2.62,
+            "e": 5.08,
+            "text": "Today we're gonna be unboxing these Toy Story Hatchin' Heroes.",
+            "fa": "امروز قراره این قهرمانان تخم‌گذار داستان اسباب‌بازی رو از جعبه دربیاریم."
+          }
+        ]
+      },
+      {
+        "id": "v17_toy_story_x4i50q3_3",
+        "videoUrl": "clips/v17_toy_story_x4i50q3_3.mp4",
+        "posterUrl": "clips/v17_toy_story_x4i50q3_3.jpg",
+        "movie": "Toy Story",
+        "level": "A2",
+        "topic": "daily",
+        "startSec": 0.0,
+        "endSec": 10.18,
+        "focusWord": "vinomations",
+        "focusMeaningFa": "وینومیشن‌ها",
+        "text": "Let's start by opening up one of the Vinomations. Looks like we got the Rhino.",
+        "fa": "بیایید با باز کردن یکی از ها شروع کنیم. به نظر می‌رسد که را داریم.",
+        "blankPhrase": "Vinomations",
+        "distractors": [
+          "never",
+          "time",
+          "sorry"
+        ],
+        "wordTimings": [
+          {
+            "w": "Let's",
+            "s": 0.15,
+            "e": 0.47
+          },
+          {
+            "w": "start",
+            "s": 0.47,
+            "e": 0.61
+          },
+          {
+            "w": "by",
+            "s": 0.61,
+            "e": 0.79
+          },
+          {
+            "w": "opening",
+            "s": 0.79,
+            "e": 1.05
+          },
+          {
+            "w": "up",
+            "s": 1.05,
+            "e": 1.29
+          },
+          {
+            "w": "one",
+            "s": 1.29,
+            "e": 1.41
+          },
+          {
+            "w": "of",
+            "s": 1.41,
+            "e": 1.53
+          },
+          {
+            "w": "the",
+            "s": 1.53,
+            "e": 1.63
+          },
+          {
+            "w": "Vinomations.",
+            "s": 1.63,
+            "e": 2.09
+          },
+          {
+            "w": "Looks",
+            "s": 8.77,
+            "e": 9.11
+          },
+          {
+            "w": "like",
+            "s": 9.11,
+            "e": 9.33
+          },
+          {
+            "w": "we",
+            "s": 9.33,
+            "e": 9.47
+          },
+          {
+            "w": "got",
+            "s": 9.47,
+            "e": 9.59
+          },
+          {
+            "w": "the",
+            "s": 9.59,
+            "e": 9.75
+          },
+          {
+            "w": "Rhino.",
+            "s": 9.75,
+            "e": 9.93
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 2.09,
+            "text": "Let's start by opening up one of the Vinomations.",
+            "fa": "بیایید با باز کردن یکی از Vinomationها شروع کنیم."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 8.77,
+            "e": 9.93,
+            "text": "Looks like we got the Rhino.",
+            "fa": "به نظر می‌رسد که رِینو را گرفتیم."
+          }
+        ]
+      },
+      {
+        "id": "v17_the_incredibles_xa1oroy_0",
+        "videoUrl": "clips/v17_the_incredibles_xa1oroy_0.mp4",
+        "posterUrl": "clips/v17_the_incredibles_xa1oroy_0.jpg",
+        "movie": "The Incredibles",
+        "level": "B1",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 11.06,
+        "focusWord": "meticulous",
+        "focusMeaningFa": "خیلی دقیق.",
+        "text": "iconic she's an artist she is the history of fashion like no other designer she's a legend modern graphic and power meticulous she's a visionary I'm",
+        "fa": "او نمادین است، او یک هنرمند است، او تاریخ مد است، مانند هیچ طراح دیگری نیست، او یک افسانه است، گرافیک مدرن و قدرتمند، دقیق است، او یک مبتکر است، من",
+        "blankPhrase": "meticulous",
+        "distractors": [
+          "need",
+          "crazy",
+          "face"
+        ],
+        "wordTimings": [
+          {
+            "w": "iconic",
+            "s": 0.15,
+            "e": 0.75
+          },
+          {
+            "w": "she's",
+            "s": 0.75,
+            "e": 1.67
+          },
+          {
+            "w": "an",
+            "s": 1.67,
+            "e": 1.77
+          },
+          {
+            "w": "artist",
+            "s": 1.77,
+            "e": 2.11
+          },
+          {
+            "w": "she",
+            "s": 2.11,
+            "e": 2.93
+          },
+          {
+            "w": "is",
+            "s": 2.93,
+            "e": 3.07
+          },
+          {
+            "w": "the",
+            "s": 3.07,
+            "e": 3.19
+          },
+          {
+            "w": "history",
+            "s": 3.19,
+            "e": 3.55
+          },
+          {
+            "w": "of",
+            "s": 3.55,
+            "e": 3.73
+          },
+          {
+            "w": "fashion",
+            "s": 3.73,
+            "e": 3.99
+          },
+          {
+            "w": "like",
+            "s": 3.99,
+            "e": 4.35
+          },
+          {
+            "w": "no",
+            "s": 4.35,
+            "e": 4.81
+          },
+          {
+            "w": "other",
+            "s": 4.81,
+            "e": 5.11
+          },
+          {
+            "w": "designer",
+            "s": 5.11,
+            "e": 5.57
+          },
+          {
+            "w": "she's",
+            "s": 5.57,
+            "e": 6.31
+          },
+          {
+            "w": "a",
+            "s": 6.31,
+            "e": 6.39
+          },
+          {
+            "w": "legend",
+            "s": 6.39,
+            "e": 6.67
+          },
+          {
+            "w": "modern",
+            "s": 6.67,
+            "e": 7.13
+          },
+          {
+            "w": "graphic",
+            "s": 7.13,
+            "e": 8.05
+          },
+          {
+            "w": "and",
+            "s": 8.05,
+            "e": 8.35
+          },
+          {
+            "w": "power",
+            "s": 8.35,
+            "e": 8.63
+          },
+          {
+            "w": "meticulous",
+            "s": 8.63,
+            "e": 9.21
+          },
+          {
+            "w": "she's",
+            "s": 9.21,
+            "e": 9.83
+          },
+          {
+            "w": "a",
+            "s": 9.83,
+            "e": 9.89
+          },
+          {
+            "w": "visionary",
+            "s": 9.89,
+            "e": 10.27
+          },
+          {
+            "w": "I'm",
+            "s": 10.27,
+            "e": 10.81
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 5.57,
+            "text": "iconic she's an artist she is the history of fashion like no other designer",
+            "fa": "او یک هنرمند نمادین است، او مانند هیچ طراح دیگری تاریخ مد است"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 5.62,
+            "e": 10.81,
+            "text": "she's a legend modern graphic and power meticulous she's a visionary I'm",
+            "fa": "او یک افسانه است، گرافیک مدرن و قدرتمند، دقیق است، او یک مبتکر است، من"
+          }
+        ]
+      },
+      {
+        "id": "v17_the_incredibles_xa1oroy_3",
+        "videoUrl": "clips/v17_the_incredibles_xa1oroy_3.mp4",
+        "posterUrl": "clips/v17_the_incredibles_xa1oroy_3.jpg",
+        "movie": "The Incredibles",
+        "level": "B1",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 12.06,
+        "focusWord": "explosive",
+        "focusMeaningFa": "ماده انفجاری",
+        "text": "sitting in Paris it was Paris couturey and here comes Edna's explosive jumpsuit",
+        "fa": "در پاریس نشسته‌بودم و این لباس‌های مد پاریس بود و حالا نوبت به لباس سرهمی خیره‌کننده ادنا می‌رسید",
+        "blankPhrase": "explosive",
+        "distractors": [
+          "keep",
+          "move",
+          "lose"
+        ],
+        "wordTimings": [
+          {
+            "w": "sitting",
+            "s": 0.15,
+            "e": 0.53
+          },
+          {
+            "w": "in",
+            "s": 0.53,
+            "e": 0.69
+          },
+          {
+            "w": "Paris",
+            "s": 0.69,
+            "e": 1.01
+          },
+          {
+            "w": "it",
+            "s": 1.01,
+            "e": 1.37
+          },
+          {
+            "w": "was",
+            "s": 1.37,
+            "e": 1.55
+          },
+          {
+            "w": "Paris",
+            "s": 1.55,
+            "e": 1.99
+          },
+          {
+            "w": "couturey",
+            "s": 1.99,
+            "e": 2.79
+          },
+          {
+            "w": "and",
+            "s": 2.79,
+            "e": 3.21
+          },
+          {
+            "w": "here",
+            "s": 3.21,
+            "e": 8.81
+          },
+          {
+            "w": "comes",
+            "s": 8.81,
+            "e": 9.23
+          },
+          {
+            "w": "Edna's",
+            "s": 9.23,
+            "e": 10.91
+          },
+          {
+            "w": "explosive",
+            "s": 10.91,
+            "e": 11.11
+          },
+          {
+            "w": "jumpsuit",
+            "s": 11.11,
+            "e": 11.81
+          }
+        ]
+      },
+      {
+        "id": "v17_the_incredibles_xa1oroy_5",
+        "videoUrl": "clips/v17_the_incredibles_xa1oroy_5.mp4",
+        "posterUrl": "clips/v17_the_incredibles_xa1oroy_5.jpg",
+        "movie": "The Incredibles",
+        "level": "B1",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 6.1,
+        "focusWord": "models",
+        "focusMeaningFa": "مدل ها",
+        "text": "Emmys and I knew that I'd made it as a model super models some show and pray",
+        "fa": "من و امی‌ها می‌دانستیم که من به عنوان مدل موفق شده‌ام، سوپرمدل‌ها در برخی برنامه‌ها دعا می‌کنند",
+        "blankPhrase": "models",
+        "distractors": [
+          "care",
+          "stay",
+          "check"
+        ],
+        "wordTimings": [
+          {
+            "w": "Emmys",
+            "s": 0.15,
+            "e": 0.59
+          },
+          {
+            "w": "and",
+            "s": 0.59,
+            "e": 1.13
+          },
+          {
+            "w": "I",
+            "s": 1.13,
+            "e": 1.25
+          },
+          {
+            "w": "knew",
+            "s": 1.25,
+            "e": 1.43
+          },
+          {
+            "w": "that",
+            "s": 1.43,
+            "e": 1.59
+          },
+          {
+            "w": "I'd",
+            "s": 1.59,
+            "e": 1.75
+          },
+          {
+            "w": "made",
+            "s": 1.75,
+            "e": 1.89
+          },
+          {
+            "w": "it",
+            "s": 1.89,
+            "e": 2.07
+          },
+          {
+            "w": "as",
+            "s": 2.07,
+            "e": 2.25
+          },
+          {
+            "w": "a",
+            "s": 2.25,
+            "e": 2.37
+          },
+          {
+            "w": "model",
+            "s": 2.37,
+            "e": 2.61
+          },
+          {
+            "w": "super",
+            "s": 2.61,
+            "e": 3.17
+          },
+          {
+            "w": "models",
+            "s": 3.17,
+            "e": 3.91
+          },
+          {
+            "w": "some",
+            "s": 3.91,
+            "e": 5.03
+          },
+          {
+            "w": "show",
+            "s": 5.03,
+            "e": 5.37
+          },
+          {
+            "w": "and",
+            "s": 5.37,
+            "e": 5.59
+          },
+          {
+            "w": "pray",
+            "s": 5.59,
+            "e": 5.85
+          }
+        ]
+      },
+      {
+        "id": "v17_the_incredibles_x5trkfq_2",
+        "videoUrl": "clips/v17_the_incredibles_x5trkfq_2.mp4",
+        "posterUrl": "clips/v17_the_incredibles_x5trkfq_2.jpg",
+        "movie": "The Incredibles",
+        "level": "B1",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 5.92,
+        "focusWord": "obviously",
+        "focusMeaningFa": "کوری مگه؟",
+        "text": "End of mode. End of mode. Obviously. What is it? Who are you? What do you want?",
+        "fa": "پایان حالت. پایان حالت. واضح است. موضوع چیست؟ شما کی هستید؟ چه می‌خواهید؟",
+        "blankPhrase": "Obviously",
+        "distractors": [
+          "look",
+          "ready",
+          "start"
+        ],
+        "wordTimings": [
+          {
+            "w": "End",
+            "s": 0.15,
+            "e": 0.29
+          },
+          {
+            "w": "of",
+            "s": 0.29,
+            "e": 0.71
+          },
+          {
+            "w": "mode.",
+            "s": 0.71,
+            "e": 0.71
+          },
+          {
+            "w": "End",
+            "s": 0.75,
+            "e": 0.87
+          },
+          {
+            "w": "of",
+            "s": 0.87,
+            "e": 1.45
+          },
+          {
+            "w": "mode.",
+            "s": 1.45,
+            "e": 1.67
+          },
+          {
+            "w": "Obviously.",
+            "s": 2.71,
+            "e": 3.27
+          },
+          {
+            "w": "What",
+            "s": 3.85,
+            "e": 4.07
+          },
+          {
+            "w": "is",
+            "s": 4.07,
+            "e": 4.29
+          },
+          {
+            "w": "it?",
+            "s": 4.29,
+            "e": 4.51
+          },
+          {
+            "w": "Who",
+            "s": 4.79,
+            "e": 4.79
+          },
+          {
+            "w": "are",
+            "s": 4.79,
+            "e": 4.95
+          },
+          {
+            "w": "you?",
+            "s": 4.95,
+            "e": 5.09
+          },
+          {
+            "w": "What",
+            "s": 5.25,
+            "e": 5.31
+          },
+          {
+            "w": "do",
+            "s": 5.31,
+            "e": 5.43
+          },
+          {
+            "w": "you",
+            "s": 5.43,
+            "e": 5.51
+          },
+          {
+            "w": "want?",
+            "s": 5.51,
+            "e": 5.67
+          }
+        ]
+      },
+      {
+        "id": "v17_the_incredibles_x5trkfq_7",
+        "videoUrl": "clips/v17_the_incredibles_x5trkfq_7.mp4",
+        "posterUrl": "clips/v17_the_incredibles_x5trkfq_7.jpg",
+        "movie": "The Incredibles",
+        "level": "B1",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 6.1,
+        "focusWord": "literally",
+        "focusMeaningFa": "بدرستی.",
+        "text": "Vuitton, Edna. She's a visionary. A giant. I mean, well, not literally. She comes up to my",
+        "fa": "ویتون، ادنا. او یک فرد دوراندیش است. یک غول. منظورم این است که، خب، نه به معنای واقعی کلمه. او تا قد من می‌رسد.",
+        "blankPhrase": "literally",
+        "distractors": [
+          "face",
+          "wrong",
+          "stop"
+        ],
+        "wordTimings": [
+          {
+            "w": "Vuitton,",
+            "s": 0.15,
+            "e": 0.59
+          },
+          {
+            "w": "Edna.",
+            "s": 0.95,
+            "e": 1.29
+          },
+          {
+            "w": "She's",
+            "s": 1.61,
+            "e": 1.99
+          },
+          {
+            "w": "a",
+            "s": 1.99,
+            "e": 2.07
+          },
+          {
+            "w": "visionary.",
+            "s": 2.07,
+            "e": 2.37
+          },
+          {
+            "w": "A",
+            "s": 2.89,
+            "e": 3.03
+          },
+          {
+            "w": "giant.",
+            "s": 3.03,
+            "e": 3.23
+          },
+          {
+            "w": "I",
+            "s": 3.75,
+            "e": 3.75
+          },
+          {
+            "w": "mean,",
+            "s": 3.75,
+            "e": 3.87
+          },
+          {
+            "w": "well,",
+            "s": 3.95,
+            "e": 4.03
+          },
+          {
+            "w": "not",
+            "s": 4.15,
+            "e": 4.25
+          },
+          {
+            "w": "literally.",
+            "s": 4.25,
+            "e": 4.73
+          },
+          {
+            "w": "She",
+            "s": 5.11,
+            "e": 5.31
+          },
+          {
+            "w": "comes",
+            "s": 5.31,
+            "e": 5.49
+          },
+          {
+            "w": "up",
+            "s": 5.49,
+            "e": 5.61
+          },
+          {
+            "w": "to",
+            "s": 5.61,
+            "e": 5.73
+          },
+          {
+            "w": "my",
+            "s": 5.73,
+            "e": 5.85
+          }
+        ]
+      },
+      {
+        "id": "v17_the_incredibles_x5trkfq_9",
+        "videoUrl": "clips/v17_the_incredibles_x5trkfq_9.mp4",
+        "posterUrl": "clips/v17_the_incredibles_x5trkfq_9.jpg",
+        "movie": "The Incredibles",
+        "level": "B1",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 5.44,
+        "focusWord": "outrageous",
+        "focusMeaningFa": "اهانت آمیزه.",
+        "text": "rock gets stilettos. It's outrageous. Everyone has an Edna piece. And they can all pull it",
+        "fa": "راک با کفش پاشنه‌بلند ترکیب می‌شود. این غیرقابل‌قبول است. همه یک لباس از دارند. و همه می‌توانند آن را",
+        "blankPhrase": "outrageous",
+        "distractors": [
+          "wrong",
+          "feel",
+          "sorry"
+        ],
+        "wordTimings": [
+          {
+            "w": "rock",
+            "s": 0.15,
+            "e": 0.35
+          },
+          {
+            "w": "gets",
+            "s": 0.35,
+            "e": 0.59
+          },
+          {
+            "w": "stilettos.",
+            "s": 0.59,
+            "e": 1.23
+          },
+          {
+            "w": "It's",
+            "s": 1.43,
+            "e": 1.69
+          },
+          {
+            "w": "outrageous.",
+            "s": 1.69,
+            "e": 1.81
+          },
+          {
+            "w": "Everyone",
+            "s": 2.53,
+            "e": 2.71
+          },
+          {
+            "w": "has",
+            "s": 2.71,
+            "e": 2.95
+          },
+          {
+            "w": "an",
+            "s": 2.95,
+            "e": 3.11
+          },
+          {
+            "w": "Edna",
+            "s": 3.11,
+            "e": 3.29
+          },
+          {
+            "w": "piece.",
+            "s": 3.29,
+            "e": 3.51
+          },
+          {
+            "w": "And",
+            "s": 3.73,
+            "e": 3.97
+          },
+          {
+            "w": "they",
+            "s": 3.97,
+            "e": 4.35
+          },
+          {
+            "w": "can",
+            "s": 4.35,
+            "e": 4.61
+          },
+          {
+            "w": "all",
+            "s": 4.61,
+            "e": 4.83
+          },
+          {
+            "w": "pull",
+            "s": 4.83,
+            "e": 5.03
+          },
+          {
+            "w": "it",
+            "s": 5.03,
+            "e": 5.19
+          }
+        ]
+      },
+      {
+        "id": "v17_the_incredibles_x5wfkur_3",
+        "videoUrl": "clips/v17_the_incredibles_x5wfkur_3.mp4",
+        "posterUrl": "clips/v17_the_incredibles_x5wfkur_3.jpg",
+        "movie": "The Incredibles",
+        "level": "B1",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 6.92,
+        "focusWord": "encountered",
+        "focusMeaningFa": "مواجه شده",
+        "text": "I forgot you've gotten fat. I first encountered Edna's work. I remember sitting in Paris. It was",
+        "fa": "یادم رفت که چاق شده‌ای. اولین بار با آثار ادنا آشنا شدم. یادم می‌آید که در پاریس نشسته بودم.",
+        "blankPhrase": "encountered",
+        "distractors": [
+          "home",
+          "start",
+          "stay"
+        ],
+        "wordTimings": [
+          {
+            "w": "I",
+            "s": 0.15,
+            "e": 0.49
+          },
+          {
+            "w": "forgot",
+            "s": 0.49,
+            "e": 0.73
+          },
+          {
+            "w": "you've",
+            "s": 0.73,
+            "e": 1.03
+          },
+          {
+            "w": "gotten",
+            "s": 1.03,
+            "e": 1.37
+          },
+          {
+            "w": "fat.",
+            "s": 1.37,
+            "e": 1.61
+          },
+          {
+            "w": "I",
+            "s": 2.13,
+            "e": 2.51
+          },
+          {
+            "w": "first",
+            "s": 2.51,
+            "e": 2.87
+          },
+          {
+            "w": "encountered",
+            "s": 2.87,
+            "e": 3.37
+          },
+          {
+            "w": "Edna's",
+            "s": 3.37,
+            "e": 4.45
+          },
+          {
+            "w": "work.",
+            "s": 4.45,
+            "e": 4.73
+          },
+          {
+            "w": "I",
+            "s": 5.05,
+            "e": 5.09
+          },
+          {
+            "w": "remember",
+            "s": 5.09,
+            "e": 5.29
+          },
+          {
+            "w": "sitting",
+            "s": 5.29,
+            "e": 5.63
+          },
+          {
+            "w": "in",
+            "s": 5.63,
+            "e": 5.85
+          },
+          {
+            "w": "Paris.",
+            "s": 5.85,
+            "e": 6.11
+          },
+          {
+            "w": "It",
+            "s": 6.41,
+            "e": 6.51
+          },
+          {
+            "w": "was",
+            "s": 6.51,
+            "e": 6.67
+          }
+        ]
+      },
+      {
+        "id": "v17_the_incredibles_x5wfkur_10",
+        "videoUrl": "clips/v17_the_incredibles_x5wfkur_10.mp4",
+        "posterUrl": "clips/v17_the_incredibles_x5wfkur_10.jpg",
+        "movie": "The Incredibles",
+        "level": "B1",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 11.82,
+        "focusWord": "intimidating",
+        "focusMeaningFa": "ترسناک",
+        "text": "off. Simple. Elegant yet, followed. She's very intimidating. No capes. No capes. No capes. No",
+        "fa": "خاموش. ساده. شیک اما، دنبال می‌شود. او بسیار ترسناک است. بدون شنل. بدون شنل. بدون شنل. بدون",
+        "blankPhrase": "intimidating",
+        "distractors": [
+          "look",
+          "face",
+          "seem"
+        ],
+        "wordTimings": [
+          {
+            "w": "off.",
+            "s": 0.15,
+            "e": 0.35
+          },
+          {
+            "w": "Simple.",
+            "s": 0.71,
+            "e": 0.85
+          },
+          {
+            "w": "Elegant",
+            "s": 1.55,
+            "e": 1.79
+          },
+          {
+            "w": "yet,",
+            "s": 1.79,
+            "e": 2.09
+          },
+          {
+            "w": "followed.",
+            "s": 2.53,
+            "e": 2.91
+          },
+          {
+            "w": "She's",
+            "s": 3.49,
+            "e": 3.97
+          },
+          {
+            "w": "very",
+            "s": 3.97,
+            "e": 4.19
+          },
+          {
+            "w": "intimidating.",
+            "s": 4.19,
+            "e": 4.65
+          },
+          {
+            "w": "No",
+            "s": 5.39,
+            "e": 5.51
+          },
+          {
+            "w": "capes.",
+            "s": 5.51,
+            "e": 6.29
+          },
+          {
+            "w": "No",
+            "s": 6.33,
+            "e": 6.43
+          },
+          {
+            "w": "capes.",
+            "s": 6.43,
+            "e": 6.95
+          },
+          {
+            "w": "No",
+            "s": 8.09,
+            "e": 8.23
+          },
+          {
+            "w": "capes.",
+            "s": 8.23,
+            "e": 8.59
+          },
+          {
+            "w": "No",
+            "s": 11.57,
+            "e": 11.57
+          }
+        ]
+      },
+      {
+        "id": "v17_kung_fu_panda_x88q8uh_1",
+        "videoUrl": "clips/v17_kung_fu_panda_x88q8uh_1.mp4",
+        "posterUrl": "clips/v17_kung_fu_panda_x88q8uh_1.jpg",
+        "movie": "Kung Fu Panda",
+        "level": "B1",
+        "topic": "work",
+        "startSec": 0.0,
+        "endSec": 4.76,
+        "focusWord": "master's",
+        "focusMeaningFa": "کارشناسی ارشد",
+        "text": "I'm paying your master's not weakness. You knew I was the Dragon Warrior.",
+        "fa": "من دارم به استادت پول می‌دم، نه به خاطر ضعف. شما می‌دونستین که من جنگجوی اژدها هستم.",
+        "blankPhrase": "master's",
+        "distractors": [
+          "stop",
+          "talk",
+          "turn"
+        ],
+        "wordTimings": [
+          {
+            "w": "I'm",
+            "s": 0.15,
+            "e": 0.19
+          },
+          {
+            "w": "paying",
+            "s": 0.19,
+            "e": 0.35
+          },
+          {
+            "w": "your",
+            "s": 0.35,
+            "e": 0.61
+          },
+          {
+            "w": "master's",
+            "s": 0.61,
+            "e": 1.23
+          },
+          {
+            "w": "not",
+            "s": 1.23,
+            "e": 1.39
+          },
+          {
+            "w": "weakness.",
+            "s": 1.39,
+            "e": 1.65
+          },
+          {
+            "w": "You",
+            "s": 2.23,
+            "e": 2.43
+          },
+          {
+            "w": "knew",
+            "s": 2.43,
+            "e": 2.67
+          },
+          {
+            "w": "I",
+            "s": 2.67,
+            "e": 3.29
+          },
+          {
+            "w": "was",
+            "s": 3.29,
+            "e": 3.63
+          },
+          {
+            "w": "the",
+            "s": 3.63,
+            "e": 3.79
+          },
+          {
+            "w": "Dragon",
+            "s": 3.79,
+            "e": 4.09
+          },
+          {
+            "w": "Warrior.",
+            "s": 4.09,
+            "e": 4.51
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.65,
+            "text": "I'm paying your master's not weakness.",
+            "fa": "من دارم به ارباب شما پول می‌دهم، نه به خاطر ضعف."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 2.23,
+            "e": 4.51,
+            "text": "You knew I was the Dragon Warrior.",
+            "fa": "تو میدونستی من جنگجوی اژدهام ا."
+          }
+        ]
+      },
+      {
+        "id": "v17_kung_fu_panda_x88q8uh_4",
+        "videoUrl": "clips/v17_kung_fu_panda_x88q8uh_4.mp4",
+        "posterUrl": "clips/v17_kung_fu_panda_x88q8uh_4.jpg",
+        "movie": "Kung Fu Panda",
+        "level": "B1",
+        "topic": "work",
+        "startSec": 0.0,
+        "endSec": 7.88,
+        "focusWord": "otherwise",
+        "focusMeaningFa": "در غیر این صورت.",
+        "text": "But when Oogway said otherwise, what did you do? What did you do?",
+        "fa": "اما وقتی اوگ‌وی چیز دیگری گفت، شما چه کار کردید؟ چه کار کردید؟",
+        "blankPhrase": "otherwise",
+        "distractors": [
+          "clear",
+          "lucky",
+          "talk"
+        ],
+        "wordTimings": [
+          {
+            "w": "But",
+            "s": 0.15,
+            "e": 0.69
+          },
+          {
+            "w": "when",
+            "s": 0.69,
+            "e": 1.07
+          },
+          {
+            "w": "Oogway",
+            "s": 1.07,
+            "e": 1.69
+          },
+          {
+            "w": "said",
+            "s": 1.69,
+            "e": 2.25
+          },
+          {
+            "w": "otherwise,",
+            "s": 2.25,
+            "e": 2.63
+          },
+          {
+            "w": "what",
+            "s": 3.75,
+            "e": 3.93
+          },
+          {
+            "w": "did",
+            "s": 3.93,
+            "e": 4.07
+          },
+          {
+            "w": "you",
+            "s": 4.07,
+            "e": 4.25
+          },
+          {
+            "w": "do?",
+            "s": 4.25,
+            "e": 4.43
+          },
+          {
+            "w": "What",
+            "s": 6.07,
+            "e": 6.63
+          },
+          {
+            "w": "did",
+            "s": 6.63,
+            "e": 6.99
+          },
+          {
+            "w": "you",
+            "s": 6.99,
+            "e": 7.31
+          },
+          {
+            "w": "do?",
+            "s": 7.31,
+            "e": 7.63
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 4.43,
+            "text": "But when Oogway said otherwise, what did you do?",
+            "fa": "ولی وقتی که اوگ وی مخالفت کرد."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.07,
+            "e": 7.63,
+            "text": "What did you do?",
+            "fa": "تو چكار كردي؟"
+          }
+        ]
+      },
+      {
+        "id": "v17_kung_fu_panda_x88q8uh_11",
+        "videoUrl": "clips/v17_kung_fu_panda_x88q8uh_11.mp4",
+        "posterUrl": "clips/v17_kung_fu_panda_x88q8uh_11.jpg",
+        "movie": "Kung Fu Panda",
+        "level": "B1",
+        "topic": "work",
+        "startSec": 0.0,
+        "endSec": 13.89,
+        "focusWord": "decision",
+        "focusMeaningFa": "در زمینه‌ی ارتباطات",
+        "text": "Who denied me my destiny? It was never my decision to make.",
+        "fa": "چه کسی سرنوشت مرا از من گرفت؟ این هرگز تصمیم من نبود که بگیرم.",
+        "blankPhrase": "decision",
+        "distractors": [
+          "turn",
+          "start",
+          "talk"
+        ],
+        "wordTimings": [
+          {
+            "w": "Who",
+            "s": 0.15,
+            "e": 0.23
+          },
+          {
+            "w": "denied",
+            "s": 0.23,
+            "e": 0.57
+          },
+          {
+            "w": "me",
+            "s": 0.57,
+            "e": 0.91
+          },
+          {
+            "w": "my",
+            "s": 0.91,
+            "e": 1.29
+          },
+          {
+            "w": "destiny?",
+            "s": 1.29,
+            "e": 1.89
+          },
+          {
+            "w": "It",
+            "s": 6.83,
+            "e": 7.53
+          },
+          {
+            "w": "was",
+            "s": 11.4,
+            "e": 12.1
+          },
+          {
+            "w": "never",
+            "s": 12.1,
+            "e": 12.46
+          },
+          {
+            "w": "my",
+            "s": 12.46,
+            "e": 12.74
+          },
+          {
+            "w": "decision",
+            "s": 12.74,
+            "e": 13.08
+          },
+          {
+            "w": "to",
+            "s": 13.08,
+            "e": 13.42
+          },
+          {
+            "w": "make.",
+            "s": 13.42,
+            "e": 13.64
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.89,
+            "text": "Who denied me my destiny?",
+            "fa": "چه کسی من و سرنوشتم را انکار کرد."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.83,
+            "e": 13.64,
+            "text": "It was never my decision to make.",
+            "fa": "اون هرگز تصمیمی نبود که من اتخاذ کنم ا."
+          }
+        ]
       }
     ]
   },
@@ -3286,6 +7571,1358 @@
           }
         ],
         "topic": "drama"
+      },
+      {
+        "id": "v17_friends_x3epsza_0",
+        "videoUrl": "clips/v17_friends_x3epsza_0.mp4",
+        "posterUrl": "clips/v17_friends_x3epsza_0.jpg",
+        "movie": "Friends",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 8.02,
+        "focusWord": "chandler",
+        "focusMeaningFa": "گاندرCity",
+        "text": "OK, I guess that just leaves the gifts from Joey and Chandler. Rach, these are for you.",
+        "fa": "خب، فکر کنم فقط هدایای جویی و چندلر باقی مونده. راچ، اینها برای تو هستن.",
+        "blankPhrase": "Chandler",
+        "distractors": [
+          "check",
+          "lose",
+          "clear"
+        ],
+        "wordTimings": [
+          {
+            "w": "OK,",
+            "s": 0.15,
+            "e": 0.57
+          },
+          {
+            "w": "I",
+            "s": 0.81,
+            "e": 0.89
+          },
+          {
+            "w": "guess",
+            "s": 0.89,
+            "e": 0.97
+          },
+          {
+            "w": "that",
+            "s": 0.97,
+            "e": 1.11
+          },
+          {
+            "w": "just",
+            "s": 1.11,
+            "e": 1.25
+          },
+          {
+            "w": "leaves",
+            "s": 1.25,
+            "e": 1.41
+          },
+          {
+            "w": "the",
+            "s": 1.41,
+            "e": 1.57
+          },
+          {
+            "w": "gifts",
+            "s": 1.57,
+            "e": 1.69
+          },
+          {
+            "w": "from",
+            "s": 1.69,
+            "e": 1.89
+          },
+          {
+            "w": "Joey",
+            "s": 1.89,
+            "e": 2.13
+          },
+          {
+            "w": "and",
+            "s": 2.13,
+            "e": 2.37
+          },
+          {
+            "w": "Chandler.",
+            "s": 2.37,
+            "e": 2.63
+          },
+          {
+            "w": "Rach,",
+            "s": 6.09,
+            "e": 6.55
+          },
+          {
+            "w": "these",
+            "s": 7.01,
+            "e": 7.21
+          },
+          {
+            "w": "are",
+            "s": 7.21,
+            "e": 7.35
+          },
+          {
+            "w": "for",
+            "s": 7.35,
+            "e": 7.53
+          },
+          {
+            "w": "you.",
+            "s": 7.53,
+            "e": 7.77
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 2.63,
+            "text": "OK, I guess that just leaves the gifts from Joey and Chandler.",
+            "fa": "خب، فکر کنم فقط هدایای جویی و چندلر باقی مونده."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.09,
+            "e": 7.77,
+            "text": "Rach, these are for you.",
+            "fa": "اینها برای شما هستند."
+          }
+        ]
+      },
+      {
+        "id": "v17_friends_x3epsza_3",
+        "videoUrl": "clips/v17_friends_x3epsza_3.mp4",
+        "posterUrl": "clips/v17_friends_x3epsza_3.jpg",
+        "movie": "Friends",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 8.94,
+        "focusWord": "you'll",
+        "focusMeaningFa": "شما",
+        "text": "No, but with this new car's smell, you'll think you do. OK, peeps, your turn.",
+        "fa": "نه، اما با بوی این ماشین نو، فکر می‌کنید که دارید. خب، بچه‌ها، نوبت شماست.",
+        "blankPhrase": "you'll",
+        "distractors": [
+          "maybe",
+          "check",
+          "smart"
+        ],
+        "wordTimings": [
+          {
+            "w": "No,",
+            "s": 0.15,
+            "e": 0.61
+          },
+          {
+            "w": "but",
+            "s": 1.11,
+            "e": 1.31
+          },
+          {
+            "w": "with",
+            "s": 1.31,
+            "e": 1.47
+          },
+          {
+            "w": "this",
+            "s": 1.47,
+            "e": 1.73
+          },
+          {
+            "w": "new",
+            "s": 1.73,
+            "e": 1.93
+          },
+          {
+            "w": "car's",
+            "s": 1.93,
+            "e": 2.43
+          },
+          {
+            "w": "smell,",
+            "s": 2.43,
+            "e": 2.63
+          },
+          {
+            "w": "you'll",
+            "s": 2.91,
+            "e": 3.03
+          },
+          {
+            "w": "think",
+            "s": 3.03,
+            "e": 3.21
+          },
+          {
+            "w": "you",
+            "s": 3.21,
+            "e": 3.41
+          },
+          {
+            "w": "do.",
+            "s": 3.41,
+            "e": 3.63
+          },
+          {
+            "w": "OK,",
+            "s": 5.49,
+            "e": 5.95
+          },
+          {
+            "w": "peeps,",
+            "s": 7.87,
+            "e": 8.19
+          },
+          {
+            "w": "your",
+            "s": 8.29,
+            "e": 8.39
+          },
+          {
+            "w": "turn.",
+            "s": 8.39,
+            "e": 8.69
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 3.63,
+            "text": "No, but with this new car's smell, you'll think you do.",
+            "fa": "نه، اما با بوی این موتر نو، فکر می‌کنید که دارید."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 5.49,
+            "e": 8.69,
+            "text": "OK, peeps, your turn.",
+            "fa": "خب، بچه‌ها، نوبت شماست."
+          }
+        ]
+      },
+      {
+        "id": "v17_friends_x3epsza_6",
+        "videoUrl": "clips/v17_friends_x3epsza_6.mp4",
+        "posterUrl": "clips/v17_friends_x3epsza_6.jpg",
+        "movie": "Friends",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 5.8,
+        "focusWord": "sweettooth",
+        "focusMeaningFa": "عاشق شیرینی",
+        "text": "You got it. OK, and for Ross, Mr. Sweettooth.",
+        "fa": "درست است. خب، و برای راس، آقای شیرینی‌دوست.",
+        "blankPhrase": "Sweettooth",
+        "distractors": [
+          "keep",
+          "mind",
+          "stop"
+        ],
+        "wordTimings": [
+          {
+            "w": "You",
+            "s": 0.15,
+            "e": 0.35
+          },
+          {
+            "w": "got",
+            "s": 0.35,
+            "e": 0.67
+          },
+          {
+            "w": "it.",
+            "s": 0.67,
+            "e": 1.41
+          },
+          {
+            "w": "OK,",
+            "s": 2.18,
+            "e": 2.53
+          },
+          {
+            "w": "and",
+            "s": 2.91,
+            "e": 3.05
+          },
+          {
+            "w": "for",
+            "s": 3.05,
+            "e": 3.27
+          },
+          {
+            "w": "Ross,",
+            "s": 3.27,
+            "e": 3.73
+          },
+          {
+            "w": "Mr.",
+            "s": 4.23,
+            "e": 4.51
+          },
+          {
+            "w": "Sweettooth.",
+            "s": 4.95,
+            "e": 5.55
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.41,
+            "text": "You got it.",
+            "fa": "فهمیدی."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 2.18,
+            "e": 5.55,
+            "text": "OK, and for Ross, Mr. Sweettooth.",
+            "fa": "خب، و برای راس، آقای شیرینی‌دوست."
+          }
+        ]
+      },
+      {
+        "id": "v17_friends_x326g71_2",
+        "videoUrl": "clips/v17_friends_x326g71_2.mp4",
+        "posterUrl": "clips/v17_friends_x326g71_2.jpg",
+        "movie": "Friends",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 4.78,
+        "focusWord": "involuntarily",
+        "focusMeaningFa": "غیرارادی",
+        "text": "to fit a grown man. You got it involuntarily?",
+        "fa": "تا برای یک مرد بالغ مناسب باشد. غیرارادی به دستش آوردی؟",
+        "blankPhrase": "involuntarily",
+        "distractors": [
+          "stay",
+          "early",
+          "keep"
+        ],
+        "wordTimings": [
+          {
+            "w": "to",
+            "s": 0.15,
+            "e": 0.29
+          },
+          {
+            "w": "fit",
+            "s": 0.29,
+            "e": 0.45
+          },
+          {
+            "w": "a",
+            "s": 0.45,
+            "e": 0.53
+          },
+          {
+            "w": "grown",
+            "s": 0.53,
+            "e": 0.69
+          },
+          {
+            "w": "man.",
+            "s": 0.69,
+            "e": 1.09
+          },
+          {
+            "w": "You",
+            "s": 3.01,
+            "e": 3.41
+          },
+          {
+            "w": "got",
+            "s": 3.41,
+            "e": 3.61
+          },
+          {
+            "w": "it",
+            "s": 3.61,
+            "e": 3.73
+          },
+          {
+            "w": "involuntarily?",
+            "s": 3.73,
+            "e": 4.53
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.09,
+            "text": "to fit a grown man.",
+            "fa": "تا برای یک مرد بالغ مناسب باشد."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 3.01,
+            "e": 4.53,
+            "text": "You got it involuntarily?",
+            "fa": "غیرارادی به دستش آوردی؟"
+          }
+        ]
+      },
+      {
+        "id": "v17_friends_x326g71_6",
+        "videoUrl": "clips/v17_friends_x326g71_6.mp4",
+        "posterUrl": "clips/v17_friends_x326g71_6.jpg",
+        "movie": "Friends",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 8.27,
+        "focusWord": "gonna",
+        "focusMeaningFa": "قرار است",
+        "text": "you know what I'm gonna do? You know, with all that stuff gone,",
+        "fa": "می‌دانی می‌خواهم چه کار کنم؟ می‌دانی، حالا که همه‌ی آن چیزها رفته‌اند،",
+        "blankPhrase": "gonna",
+        "distractors": [
+          "stop",
+          "mind",
+          "quiet"
+        ],
+        "wordTimings": [
+          {
+            "w": "you",
+            "s": 0.15,
+            "e": 0.35
+          },
+          {
+            "w": "know",
+            "s": 0.35,
+            "e": 0.43
+          },
+          {
+            "w": "what",
+            "s": 0.43,
+            "e": 0.55
+          },
+          {
+            "w": "I'm",
+            "s": 0.55,
+            "e": 0.61
+          },
+          {
+            "w": "gonna",
+            "s": 0.61,
+            "e": 0.71
+          },
+          {
+            "w": "do?",
+            "s": 0.71,
+            "e": 0.89
+          },
+          {
+            "w": "You",
+            "s": 6.3,
+            "e": 6.38
+          },
+          {
+            "w": "know,",
+            "s": 6.38,
+            "e": 6.48
+          },
+          {
+            "w": "with",
+            "s": 6.9,
+            "e": 7.18
+          },
+          {
+            "w": "all",
+            "s": 7.18,
+            "e": 7.34
+          },
+          {
+            "w": "that",
+            "s": 7.34,
+            "e": 7.48
+          },
+          {
+            "w": "stuff",
+            "s": 7.48,
+            "e": 7.78
+          },
+          {
+            "w": "gone,",
+            "s": 7.78,
+            "e": 8.02
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 0.89,
+            "text": "you know what I'm gonna do?",
+            "fa": "میدونی چیه؟ بذارید من برم"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.3,
+            "e": 8.02,
+            "text": "You know, with all that stuff gone,",
+            "fa": "می‌دانید، حالا که همه‌ی آن چیزها از بین رفته‌اند،"
+          }
+        ]
+      },
+      {
+        "id": "v17_friends_x326g71_9",
+        "videoUrl": "clips/v17_friends_x326g71_9.mp4",
+        "posterUrl": "clips/v17_friends_x326g71_9.jpg",
+        "movie": "Friends",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 6.33,
+        "focusWord": "kidnapper",
+        "focusMeaningFa": "آدم دزد.",
+        "text": "Why couldn't he have been a kidnapper? Wow, they really got you guys.",
+        "fa": "چرا نمی‌توانست آدم‌ربا باشد؟ وای، واقعاً شماها رو گیر انداختن.",
+        "blankPhrase": "kidnapper",
+        "distractors": [
+          "find",
+          "deal",
+          "idea"
+        ],
+        "wordTimings": [
+          {
+            "w": "Why",
+            "s": 0.15,
+            "e": 0.55
+          },
+          {
+            "w": "couldn't",
+            "s": 0.55,
+            "e": 0.83
+          },
+          {
+            "w": "he",
+            "s": 0.83,
+            "e": 0.89
+          },
+          {
+            "w": "have",
+            "s": 0.89,
+            "e": 0.99
+          },
+          {
+            "w": "been",
+            "s": 0.99,
+            "e": 1.07
+          },
+          {
+            "w": "a",
+            "s": 1.07,
+            "e": 1.15
+          },
+          {
+            "w": "kidnapper?",
+            "s": 1.15,
+            "e": 1.61
+          },
+          {
+            "w": "Wow,",
+            "s": 4.36,
+            "e": 4.76
+          },
+          {
+            "w": "they",
+            "s": 4.88,
+            "e": 4.96
+          },
+          {
+            "w": "really",
+            "s": 4.96,
+            "e": 5.18
+          },
+          {
+            "w": "got",
+            "s": 5.18,
+            "e": 5.54
+          },
+          {
+            "w": "you",
+            "s": 5.54,
+            "e": 5.76
+          },
+          {
+            "w": "guys.",
+            "s": 5.76,
+            "e": 6.08
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.61,
+            "text": "Why couldn't he have been a kidnapper?",
+            "fa": "چرا نمی‌توانست آدم‌ربا باشد؟"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 4.36,
+            "e": 6.08,
+            "text": "Wow, they really got you guys.",
+            "fa": "وای، آنها واقعاً شما را گرفتند."
+          }
+        ]
+      },
+      {
+        "id": "v17_friends_x31hfoq_0",
+        "videoUrl": "clips/v17_friends_x31hfoq_0.mp4",
+        "posterUrl": "clips/v17_friends_x31hfoq_0.jpg",
+        "movie": "Friends",
+        "level": "B1",
+        "topic": "daily",
+        "startSec": 0.0,
+        "endSec": 8.77,
+        "focusWord": "you're",
+        "focusMeaningFa": "شما هستید",
+        "text": "What are you guys doing here? Okay, you're on.",
+        "fa": "شما بچه‌ها اینجا چه می‌کنید؟ باشه، نوبت شماست.",
+        "blankPhrase": "you're",
+        "distractors": [
+          "find",
+          "look",
+          "hand"
+        ],
+        "wordTimings": [
+          {
+            "w": "What",
+            "s": 0.15,
+            "e": 0.63
+          },
+          {
+            "w": "are",
+            "s": 5.56,
+            "e": 5.66
+          },
+          {
+            "w": "you",
+            "s": 5.66,
+            "e": 5.74
+          },
+          {
+            "w": "guys",
+            "s": 5.74,
+            "e": 5.86
+          },
+          {
+            "w": "doing",
+            "s": 5.86,
+            "e": 6.1
+          },
+          {
+            "w": "here?",
+            "s": 6.1,
+            "e": 6.42
+          },
+          {
+            "w": "Okay,",
+            "s": 7.48,
+            "e": 7.96
+          },
+          {
+            "w": "you're",
+            "s": 7.96,
+            "e": 8.44
+          },
+          {
+            "w": "on.",
+            "s": 8.44,
+            "e": 8.52
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 6.42,
+            "text": "What are you guys doing here?",
+            "fa": "شما اینجا در حال انجام چه کاری هستید؟"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 7.48,
+            "e": 8.52,
+            "text": "Okay, you're on.",
+            "fa": "باشه، نوبت شماست."
+          }
+        ]
+      },
+      {
+        "id": "v17_friends_x31hfoq_3",
+        "videoUrl": "clips/v17_friends_x31hfoq_3.mp4",
+        "posterUrl": "clips/v17_friends_x31hfoq_3.jpg",
+        "movie": "Friends",
+        "level": "B1",
+        "topic": "daily",
+        "startSec": 0.0,
+        "endSec": 7.66,
+        "focusWord": "please",
+        "focusMeaningFa": "لطفاً",
+        "text": "Okay, the thing is... Please, please stay with me.",
+        "fa": "خب، قضیه اینه که... لطفاً، لطفاً پیش من بمونید.",
+        "blankPhrase": "Please",
+        "distractors": [
+          "work",
+          "tell",
+          "early"
+        ],
+        "wordTimings": [
+          {
+            "w": "Okay,",
+            "s": 0.15,
+            "e": 0.63
+          },
+          {
+            "w": "the",
+            "s": 1.13,
+            "e": 1.27
+          },
+          {
+            "w": "thing",
+            "s": 1.27,
+            "e": 1.51
+          },
+          {
+            "w": "is...",
+            "s": 1.51,
+            "e": 1.75
+          },
+          {
+            "w": "Please,",
+            "s": 6.05,
+            "e": 6.41
+          },
+          {
+            "w": "please",
+            "s": 6.41,
+            "e": 6.83
+          },
+          {
+            "w": "stay",
+            "s": 6.83,
+            "e": 7.09
+          },
+          {
+            "w": "with",
+            "s": 7.09,
+            "e": 7.23
+          },
+          {
+            "w": "me.",
+            "s": 7.23,
+            "e": 7.41
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.75,
+            "text": "Okay, the thing is...",
+            "fa": "... موضوع اینه که"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.05,
+            "e": 7.41,
+            "text": "Please, please stay with me.",
+            "fa": "لطفاً، لطفاً پیش من بمانید."
+          }
+        ]
+      },
+      {
+        "id": "v17_friends_x31hfoq_6",
+        "videoUrl": "clips/v17_friends_x31hfoq_6.mp4",
+        "posterUrl": "clips/v17_friends_x31hfoq_6.jpg",
+        "movie": "Friends",
+        "level": "B1",
+        "topic": "daily",
+        "startSec": 0.0,
+        "endSec": 6.85,
+        "focusWord": "please",
+        "focusMeaningFa": "لطفاً",
+        "text": "Please don't go. I should have waited till now to say it,",
+        "fa": "لطفاً نرو. باید تا الان صبر می‌کردم تا این را بگویم،",
+        "blankPhrase": "Please",
+        "distractors": [
+          "ready",
+          "home",
+          "turn"
+        ],
+        "wordTimings": [
+          {
+            "w": "Please",
+            "s": 0.15,
+            "e": 0.33
+          },
+          {
+            "w": "don't",
+            "s": 0.33,
+            "e": 0.69
+          },
+          {
+            "w": "go.",
+            "s": 0.69,
+            "e": 0.85
+          },
+          {
+            "w": "I",
+            "s": 4.86,
+            "e": 4.86
+          },
+          {
+            "w": "should",
+            "s": 4.86,
+            "e": 4.98
+          },
+          {
+            "w": "have",
+            "s": 4.98,
+            "e": 5.1
+          },
+          {
+            "w": "waited",
+            "s": 5.1,
+            "e": 5.3
+          },
+          {
+            "w": "till",
+            "s": 5.3,
+            "e": 5.56
+          },
+          {
+            "w": "now",
+            "s": 5.56,
+            "e": 5.74
+          },
+          {
+            "w": "to",
+            "s": 5.74,
+            "e": 6.16
+          },
+          {
+            "w": "say",
+            "s": 6.16,
+            "e": 6.38
+          },
+          {
+            "w": "it,",
+            "s": 6.38,
+            "e": 6.6
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 0.85,
+            "text": "Please don't go.",
+            "fa": "لطفا نروید"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 4.86,
+            "e": 6.6,
+            "text": "I should have waited till now to say it,",
+            "fa": "باید تا الان صبر می‌کردم تا این را بگویم،"
+          }
+        ]
+      },
+      {
+        "id": "v17_friends_x88vo5h_0",
+        "videoUrl": "clips/v17_friends_x88vo5h_0.mp4",
+        "posterUrl": "clips/v17_friends_x88vo5h_0.jpg",
+        "movie": "Friends",
+        "level": "B1",
+        "topic": "daily",
+        "startSec": 0.0,
+        "endSec": 6.38,
+        "focusWord": "completely",
+        "focusMeaningFa": "کاملا",
+        "text": "Look, I'm about what happened earlier. Well, I completely understand you were stressed.",
+        "fa": "ببین، من درباره اتفاقی که قبلاً افتاد صحبت می‌کنم. خب، کاملاً درک می‌کنم که تحت فشار بودید.",
+        "blankPhrase": "completely",
+        "distractors": [
+          "always",
+          "feel",
+          "lucky"
+        ],
+        "wordTimings": [
+          {
+            "w": "Look,",
+            "s": 0.15,
+            "e": 0.63
+          },
+          {
+            "w": "I'm",
+            "s": 0.87,
+            "e": 0.99
+          },
+          {
+            "w": "about",
+            "s": 0.99,
+            "e": 1.15
+          },
+          {
+            "w": "what",
+            "s": 1.15,
+            "e": 1.31
+          },
+          {
+            "w": "happened",
+            "s": 1.31,
+            "e": 1.51
+          },
+          {
+            "w": "earlier.",
+            "s": 1.51,
+            "e": 1.87
+          },
+          {
+            "w": "Well,",
+            "s": 2.05,
+            "e": 2.17
+          },
+          {
+            "w": "I",
+            "s": 2.67,
+            "e": 2.83
+          },
+          {
+            "w": "completely",
+            "s": 2.83,
+            "e": 3.61
+          },
+          {
+            "w": "understand",
+            "s": 3.61,
+            "e": 4.59
+          },
+          {
+            "w": "you",
+            "s": 4.59,
+            "e": 5.23
+          },
+          {
+            "w": "were",
+            "s": 5.23,
+            "e": 5.43
+          },
+          {
+            "w": "stressed.",
+            "s": 5.43,
+            "e": 6.13
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.87,
+            "text": "Look, I'm about what happened earlier.",
+            "fa": "ببین، من درباره اتفاقی که قبلاً افتاد هستم."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 2.05,
+            "e": 6.13,
+            "text": "Well, I completely understand you were stressed.",
+            "fa": "خب، کاملاً درک می‌کنم که تحت فشار بودید."
+          }
+        ]
+      },
+      {
+        "id": "v17_friends_x88vo5h_3",
+        "videoUrl": "clips/v17_friends_x88vo5h_3.mp4",
+        "posterUrl": "clips/v17_friends_x88vo5h_3.jpg",
+        "movie": "Friends",
+        "level": "B1",
+        "topic": "daily",
+        "startSec": 0.0,
+        "endSec": 5.08,
+        "focusWord": "letting",
+        "focusMeaningFa": "اجازه دادن:",
+        "text": "For letting you throw me out of your office? You had no right coming down to my office, Ross.",
+        "fa": "برای اینکه اجازه دادم مرا از دفترت بیرون کنی؟ راس، شما هیچ حقی نداشتید که به دفتر من بیایید.",
+        "blankPhrase": "letting",
+        "distractors": [
+          "start",
+          "smart",
+          "lucky"
+        ],
+        "wordTimings": [
+          {
+            "w": "For",
+            "s": 0.15,
+            "e": 0.33
+          },
+          {
+            "w": "letting",
+            "s": 0.33,
+            "e": 0.45
+          },
+          {
+            "w": "you",
+            "s": 0.45,
+            "e": 0.61
+          },
+          {
+            "w": "throw",
+            "s": 0.61,
+            "e": 0.79
+          },
+          {
+            "w": "me",
+            "s": 0.79,
+            "e": 0.93
+          },
+          {
+            "w": "out",
+            "s": 0.93,
+            "e": 1.03
+          },
+          {
+            "w": "of",
+            "s": 1.03,
+            "e": 1.11
+          },
+          {
+            "w": "your",
+            "s": 1.11,
+            "e": 1.21
+          },
+          {
+            "w": "office?",
+            "s": 1.21,
+            "e": 1.49
+          },
+          {
+            "w": "You",
+            "s": 1.97,
+            "e": 2.11
+          },
+          {
+            "w": "had",
+            "s": 2.11,
+            "e": 2.31
+          },
+          {
+            "w": "no",
+            "s": 2.31,
+            "e": 2.63
+          },
+          {
+            "w": "right",
+            "s": 2.63,
+            "e": 3.41
+          },
+          {
+            "w": "coming",
+            "s": 3.41,
+            "e": 3.77
+          },
+          {
+            "w": "down",
+            "s": 3.77,
+            "e": 3.97
+          },
+          {
+            "w": "to",
+            "s": 3.97,
+            "e": 4.09
+          },
+          {
+            "w": "my",
+            "s": 4.09,
+            "e": 4.21
+          },
+          {
+            "w": "office,",
+            "s": 4.21,
+            "e": 4.55
+          },
+          {
+            "w": "Ross.",
+            "s": 4.77,
+            "e": 4.83
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.49,
+            "text": "For letting you throw me out of your office?",
+            "fa": "برای اینکه اجازه دادی از دفترت بیرونم کنی؟"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 1.97,
+            "e": 4.83,
+            "text": "You had no right coming down to my office, Ross.",
+            "fa": "راس، تو هیچ حقی نداشتی که به دفتر من بیایی."
+          }
+        ]
+      },
+      {
+        "id": "v17_friends_x88vo5h_6",
+        "videoUrl": "clips/v17_friends_x88vo5h_6.mp4",
+        "posterUrl": "clips/v17_friends_x88vo5h_6.jpg",
+        "movie": "Friends",
+        "level": "B1",
+        "topic": "daily",
+        "startSec": 0.0,
+        "endSec": 6.72,
+        "focusWord": "wanting",
+        "focusMeaningFa": "خواستن.",
+        "text": "unless maybe they were a park ranger. Well, excuse me for wanting to be",
+        "fa": "مگر اینکه شاید آنها نگهبان پارک باشند. خب، ببخشید که می‌خواهم",
+        "blankPhrase": "wanting",
+        "distractors": [
+          "clear",
+          "wrong",
+          "crazy"
+        ],
+        "wordTimings": [
+          {
+            "w": "unless",
+            "s": 0.15,
+            "e": 0.45
+          },
+          {
+            "w": "maybe",
+            "s": 0.45,
+            "e": 0.71
+          },
+          {
+            "w": "they",
+            "s": 0.71,
+            "e": 0.95
+          },
+          {
+            "w": "were",
+            "s": 0.95,
+            "e": 1.09
+          },
+          {
+            "w": "a",
+            "s": 1.09,
+            "e": 1.15
+          },
+          {
+            "w": "park",
+            "s": 1.15,
+            "e": 1.33
+          },
+          {
+            "w": "ranger.",
+            "s": 1.33,
+            "e": 1.73
+          },
+          {
+            "w": "Well,",
+            "s": 4.35,
+            "e": 4.83
+          },
+          {
+            "w": "excuse",
+            "s": 5.09,
+            "e": 5.17
+          },
+          {
+            "w": "me",
+            "s": 5.17,
+            "e": 5.69
+          },
+          {
+            "w": "for",
+            "s": 5.69,
+            "e": 5.89
+          },
+          {
+            "w": "wanting",
+            "s": 5.89,
+            "e": 6.13
+          },
+          {
+            "w": "to",
+            "s": 6.13,
+            "e": 6.35
+          },
+          {
+            "w": "be",
+            "s": 6.35,
+            "e": 6.47
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.73,
+            "text": "unless maybe they were a park ranger.",
+            "fa": "مگر اینکه شاید آنها نگهبان پارک باشند."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 4.35,
+            "e": 6.47,
+            "text": "Well, excuse me for wanting to be",
+            "fa": "خب، ببخشید که می‌خواهم"
+          }
+        ]
+      },
+      {
+        "id": "v17_the_office_x6kkb5_0",
+        "videoUrl": "clips/v17_the_office_x6kkb5_0.mp4",
+        "posterUrl": "clips/v17_the_office_x6kkb5_0.jpg",
+        "movie": "The Office",
+        "level": "B1",
+        "topic": "work",
+        "startSec": 0.0,
+        "endSec": 5.94,
+        "focusWord": "women",
+        "focusMeaningFa": "زنان",
+        "text": "I am not a bad guy. I am a good guy who runs over women with his car.",
+        "fa": "من آدم بدی نیستم. من آدم خوبی هستم که با ماشینش زنان را زیر می‌گیرد.",
+        "blankPhrase": "women",
+        "distractors": [
+          "hand",
+          "start",
+          "wait"
+        ],
+        "wordTimings": [
+          {
+            "w": "I",
+            "s": 0.15,
+            "e": 0.61
+          },
+          {
+            "w": "am",
+            "s": 0.61,
+            "e": 0.69
+          },
+          {
+            "w": "not",
+            "s": 0.69,
+            "e": 0.83
+          },
+          {
+            "w": "a",
+            "s": 0.83,
+            "e": 0.93
+          },
+          {
+            "w": "bad",
+            "s": 0.93,
+            "e": 1.13
+          },
+          {
+            "w": "guy.",
+            "s": 1.13,
+            "e": 1.35
+          },
+          {
+            "w": "I",
+            "s": 1.77,
+            "e": 1.83
+          },
+          {
+            "w": "am",
+            "s": 1.83,
+            "e": 2.03
+          },
+          {
+            "w": "a",
+            "s": 2.03,
+            "e": 2.45
+          },
+          {
+            "w": "good",
+            "s": 2.45,
+            "e": 2.69
+          },
+          {
+            "w": "guy",
+            "s": 2.69,
+            "e": 3.09
+          },
+          {
+            "w": "who",
+            "s": 3.09,
+            "e": 4.25
+          },
+          {
+            "w": "runs",
+            "s": 4.25,
+            "e": 4.51
+          },
+          {
+            "w": "over",
+            "s": 4.51,
+            "e": 4.75
+          },
+          {
+            "w": "women",
+            "s": 4.75,
+            "e": 5.03
+          },
+          {
+            "w": "with",
+            "s": 5.03,
+            "e": 5.23
+          },
+          {
+            "w": "his",
+            "s": 5.23,
+            "e": 5.37
+          },
+          {
+            "w": "car.",
+            "s": 5.37,
+            "e": 5.69
+          }
+        ]
       }
     ]
   },
@@ -4012,67 +9649,62 @@
           {
             "w": "You",
             "s": 0.0,
-            "e": 0.12
+            "e": 0.47
           },
           {
             "w": "know,",
-            "s": 0.12,
-            "e": 0.22
+            "s": 0.47,
+            "e": 0.95
           },
           {
             "w": "for",
-            "s": 0.26,
-            "e": 0.38
+            "s": 0.95,
+            "e": 1.42
           },
           {
             "w": "research.",
-            "s": 0.38,
-            "e": 0.72
+            "s": 1.42,
+            "e": 1.89
           },
           {
             "w": "For",
-            "s": 0.98,
-            "e": 1.08
+            "s": 1.89,
+            "e": 2.37
           },
           {
             "w": "research,",
-            "s": 1.08,
-            "e": 1.34
+            "s": 2.37,
+            "e": 2.84
           },
           {
             "w": "yeah.",
-            "s": 1.46,
-            "e": 1.7
+            "s": 2.84,
+            "e": 3.31
           },
           {
             "w": "Okay.",
-            "s": 2.52,
-            "e": 2.6
+            "s": 3.31,
+            "e": 3.79
           },
           {
             "w": "Monday",
-            "s": 3.88,
-            "e": 4.28
+            "s": 3.79,
+            "e": 4.26
           },
           {
             "w": "night,",
-            "s": 4.28,
-            "e": 4.56
+            "s": 4.26,
+            "e": 4.73
           },
           {
             "w": "10",
-            "s": 4.84,
-            "e": 5.22
+            "s": 4.73,
+            "e": 5.21
           },
           {
-            "w": "o",
-            "s": 5.22,
-            "e": 5.32
-          },
-          {
-            "w": "'clock.",
-            "s": 5.32,
-            "e": 5.52
+            "w": "o'clock.",
+            "s": 5.21,
+            "e": 5.68
           }
         ],
         "topic": "daily"
@@ -5030,6 +10662,1126 @@
             "e": 5.05,
             "text": "Then we go into your husband's dream!",
             "fa": "بعدش می‌ریم توی رویای همسرت!"
+          }
+        ]
+      },
+      {
+        "id": "rp_v17_shrek_x7zh71k_1",
+        "videoUrl": "clips/v17_shrek_x7zh71k_1.mp4",
+        "posterUrl": "clips/v17_shrek_x7zh71k_1.jpg",
+        "movie": "Shrek",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 9.48,
+        "focusWord": "princess",
+        "focusMeaningFa": "پرنسس",
+        "text": "I wish I had a step right here right here and now I step all over it Well, at least we know where the princess is",
+        "fa": "ای کاش همین‌جا یک پله داشتم، همین‌جا، و حالا روی تمام آن پا می‌گذارم. خب، حداقل می‌دانیم که شاهزاده خانم کجاست.",
+        "blankPhrase": "princess",
+        "distractors": [
+          "wrong",
+          "sorry",
+          "lose"
+        ],
+        "wordTimings": [
+          {
+            "w": "I",
+            "s": 0.15,
+            "e": 0.67
+          },
+          {
+            "w": "wish",
+            "s": 0.67,
+            "e": 0.77
+          },
+          {
+            "w": "I",
+            "s": 0.77,
+            "e": 0.85
+          },
+          {
+            "w": "had",
+            "s": 0.85,
+            "e": 0.89
+          },
+          {
+            "w": "a",
+            "s": 0.89,
+            "e": 0.97
+          },
+          {
+            "w": "step",
+            "s": 0.97,
+            "e": 1.11
+          },
+          {
+            "w": "right",
+            "s": 1.11,
+            "e": 1.29
+          },
+          {
+            "w": "here",
+            "s": 1.29,
+            "e": 1.47
+          },
+          {
+            "w": "right",
+            "s": 1.47,
+            "e": 1.67
+          },
+          {
+            "w": "here",
+            "s": 1.67,
+            "e": 1.87
+          },
+          {
+            "w": "and",
+            "s": 1.87,
+            "e": 1.95
+          },
+          {
+            "w": "now",
+            "s": 1.95,
+            "e": 2.13
+          },
+          {
+            "w": "I",
+            "s": 2.13,
+            "e": 2.23
+          },
+          {
+            "w": "step",
+            "s": 2.23,
+            "e": 2.45
+          },
+          {
+            "w": "all",
+            "s": 2.45,
+            "e": 2.67
+          },
+          {
+            "w": "over",
+            "s": 2.67,
+            "e": 2.95
+          },
+          {
+            "w": "it",
+            "s": 2.95,
+            "e": 3.19
+          },
+          {
+            "w": "Well,",
+            "s": 6.93,
+            "e": 7.29
+          },
+          {
+            "w": "at",
+            "s": 7.75,
+            "e": 7.93
+          },
+          {
+            "w": "least",
+            "s": 7.93,
+            "e": 8.03
+          },
+          {
+            "w": "we",
+            "s": 8.03,
+            "e": 8.13
+          },
+          {
+            "w": "know",
+            "s": 8.13,
+            "e": 8.25
+          },
+          {
+            "w": "where",
+            "s": 8.25,
+            "e": 8.37
+          },
+          {
+            "w": "the",
+            "s": 8.37,
+            "e": 8.45
+          },
+          {
+            "w": "princess",
+            "s": 8.45,
+            "e": 8.77
+          },
+          {
+            "w": "is",
+            "s": 8.77,
+            "e": 9.23
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 3.19,
+            "text": "I wish I had a step right here right here and now I step all over it",
+            "fa": "ای کاش همین‌جا یک پله داشتم، همین‌جا، و حالا روی آن پا می‌گذاشتم"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.93,
+            "e": 9.23,
+            "text": "Well, at least we know where the princess is",
+            "fa": "خب، حداقل می‌دانیم که شاهزاده خانم کجاست"
+          }
+        ]
+      },
+      {
+        "id": "rp_v17_despicable_me_x2smfs5_0",
+        "videoUrl": "clips/v17_despicable_me_x2smfs5_0.mp4",
+        "posterUrl": "clips/v17_despicable_me_x2smfs5_0.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 11.06,
+        "focusWord": "accidentally",
+        "focusMeaningFa": "به طور اتفاقی",
+        "text": "Oh no, sorry that that book was accidentally destroyed maliciously Tonight we are going to read a new book. This one is called",
+        "fa": "اوه نه، متأسفم که آن کتاب به طور تصادفی و به عمد از بین رفت. امشب می‌خواهیم کتاب جدیدی بخوانیم. اسم این کتاب",
+        "blankPhrase": "accidentally",
+        "distractors": [
+          "take",
+          "right",
+          "quiet"
+        ],
+        "wordTimings": [
+          {
+            "w": "Oh",
+            "s": 0.15,
+            "e": 0.79
+          },
+          {
+            "w": "no,",
+            "s": 0.79,
+            "e": 0.99
+          },
+          {
+            "w": "sorry",
+            "s": 1.17,
+            "e": 1.39
+          },
+          {
+            "w": "that",
+            "s": 1.39,
+            "e": 1.71
+          },
+          {
+            "w": "that",
+            "s": 1.71,
+            "e": 1.89
+          },
+          {
+            "w": "book",
+            "s": 1.89,
+            "e": 2.49
+          },
+          {
+            "w": "was",
+            "s": 2.49,
+            "e": 2.71
+          },
+          {
+            "w": "accidentally",
+            "s": 2.71,
+            "e": 3.11
+          },
+          {
+            "w": "destroyed",
+            "s": 3.11,
+            "e": 3.75
+          },
+          {
+            "w": "maliciously",
+            "s": 3.75,
+            "e": 4.87
+          },
+          {
+            "w": "Tonight",
+            "s": 4.87,
+            "e": 5.81
+          },
+          {
+            "w": "we",
+            "s": 5.81,
+            "e": 7.39
+          },
+          {
+            "w": "are",
+            "s": 7.39,
+            "e": 7.53
+          },
+          {
+            "w": "going",
+            "s": 7.53,
+            "e": 7.77
+          },
+          {
+            "w": "to",
+            "s": 7.77,
+            "e": 7.97
+          },
+          {
+            "w": "read",
+            "s": 7.97,
+            "e": 8.19
+          },
+          {
+            "w": "a",
+            "s": 8.19,
+            "e": 8.39
+          },
+          {
+            "w": "new",
+            "s": 8.39,
+            "e": 8.53
+          },
+          {
+            "w": "book.",
+            "s": 8.53,
+            "e": 8.91
+          },
+          {
+            "w": "This",
+            "s": 9.25,
+            "e": 9.69
+          },
+          {
+            "w": "one",
+            "s": 9.69,
+            "e": 10.03
+          },
+          {
+            "w": "is",
+            "s": 10.03,
+            "e": 10.49
+          },
+          {
+            "w": "called",
+            "s": 10.49,
+            "e": 10.81
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 4.87,
+            "text": "Oh no, sorry that that book was accidentally destroyed maliciously",
+            "fa": "اوه نه، متأسفم که آن کتاب به طور تصادفی و عمدی نابود شد"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 4.92,
+            "e": 10.81,
+            "text": "Tonight we are going to read a new book. This one is called",
+            "fa": "امشب می‌خواهیم یک کتاب جدید بخوانیم. اسم این کتاب"
+          }
+        ]
+      },
+      {
+        "id": "rp_v17_despicable_me_x2smfs5_3",
+        "videoUrl": "clips/v17_despicable_me_x2smfs5_3.mp4",
+        "posterUrl": "clips/v17_despicable_me_x2smfs5_3.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 4.24,
+        "focusWord": "that's",
+        "focusMeaningFa": "این",
+        "text": "Here was just That's the horn",
+        "fa": "اینجا فقط... این صدای بوق است",
+        "blankPhrase": "That's",
+        "distractors": [
+          "keep",
+          "make",
+          "care"
+        ],
+        "wordTimings": [
+          {
+            "w": "Here",
+            "s": 0.15,
+            "e": 0.65
+          },
+          {
+            "w": "was",
+            "s": 0.65,
+            "e": 0.85
+          },
+          {
+            "w": "just",
+            "s": 0.85,
+            "e": 2.15
+          },
+          {
+            "w": "That's",
+            "s": 3.07,
+            "e": 3.65
+          },
+          {
+            "w": "the",
+            "s": 3.65,
+            "e": 3.75
+          },
+          {
+            "w": "horn",
+            "s": 3.75,
+            "e": 3.99
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 2.15,
+            "text": "Here was just",
+            "fa": "اینجا فقط"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 3.07,
+            "e": 3.99,
+            "text": "That's the horn",
+            "fa": "این صدای بوق است"
+          }
+        ]
+      },
+      {
+        "id": "rp_v17_despicable_me_x2smfs5_6",
+        "videoUrl": "clips/v17_despicable_me_x2smfs5_6.mp4",
+        "posterUrl": "clips/v17_despicable_me_x2smfs5_6.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 11.12,
+        "focusWord": "kittens",
+        "focusMeaningFa": "بچه‌های گربه",
+        "text": "One big unicorn strong and free thought he was happy as he could be then three little kittens came around and",
+        "fa": "یک تک‌شاخ بزرگ، قوی و آزاد فکر می‌کرد که تا حد ممکن خوشحال است، سپس سه بچه گربه کوچک آمدند و",
+        "blankPhrase": "kittens",
+        "distractors": [
+          "small",
+          "smart",
+          "never"
+        ],
+        "wordTimings": [
+          {
+            "w": "One",
+            "s": 0.15,
+            "e": 0.97
+          },
+          {
+            "w": "big",
+            "s": 0.97,
+            "e": 1.29
+          },
+          {
+            "w": "unicorn",
+            "s": 1.29,
+            "e": 1.67
+          },
+          {
+            "w": "strong",
+            "s": 1.67,
+            "e": 2.47
+          },
+          {
+            "w": "and",
+            "s": 2.47,
+            "e": 2.91
+          },
+          {
+            "w": "free",
+            "s": 2.91,
+            "e": 3.25
+          },
+          {
+            "w": "thought",
+            "s": 3.25,
+            "e": 3.95
+          },
+          {
+            "w": "he",
+            "s": 3.95,
+            "e": 4.25
+          },
+          {
+            "w": "was",
+            "s": 4.25,
+            "e": 4.47
+          },
+          {
+            "w": "happy",
+            "s": 4.47,
+            "e": 4.97
+          },
+          {
+            "w": "as",
+            "s": 4.97,
+            "e": 5.37
+          },
+          {
+            "w": "he",
+            "s": 5.37,
+            "e": 5.53
+          },
+          {
+            "w": "could",
+            "s": 5.53,
+            "e": 5.79
+          },
+          {
+            "w": "be",
+            "s": 5.79,
+            "e": 6.09
+          },
+          {
+            "w": "then",
+            "s": 6.99,
+            "e": 7.79
+          },
+          {
+            "w": "three",
+            "s": 7.79,
+            "e": 8.23
+          },
+          {
+            "w": "little",
+            "s": 8.23,
+            "e": 8.95
+          },
+          {
+            "w": "kittens",
+            "s": 8.95,
+            "e": 9.41
+          },
+          {
+            "w": "came",
+            "s": 9.41,
+            "e": 10.01
+          },
+          {
+            "w": "around",
+            "s": 10.01,
+            "e": 10.41
+          },
+          {
+            "w": "and",
+            "s": 10.41,
+            "e": 10.87
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 6.09,
+            "text": "One big unicorn strong and free thought he was happy as he could be",
+            "fa": "یک تک‌شاخ بزرگ، قوی و آزاد فکر می‌کرد که تا حد ممکن خوشحال است"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.99,
+            "e": 10.87,
+            "text": "then three little kittens came around and",
+            "fa": "سپس سه بچه گربه کوچک آمدند و"
+          }
+        ]
+      },
+      {
+        "id": "rp_v17_despicable_me_x8beyyj_0",
+        "videoUrl": "clips/v17_despicable_me_x8beyyj_0.mp4",
+        "posterUrl": "clips/v17_despicable_me_x8beyyj_0.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 10.49,
+        "focusWord": "annoying",
+        "focusMeaningFa": "رنجش آور.",
+        "text": "Does this count as annoying? This piece counts as annoying.",
+        "fa": "آیا این مزاحمت محسوب می‌شود؟ این قطعه مزاحم محسوب می‌شود.",
+        "blankPhrase": "annoying",
+        "distractors": [
+          "stop",
+          "look",
+          "wait"
+        ],
+        "wordTimings": [
+          {
+            "w": "Does",
+            "s": 0.0,
+            "e": 0.24
+          },
+          {
+            "w": "this",
+            "s": 0.24,
+            "e": 0.38
+          },
+          {
+            "w": "count",
+            "s": 0.38,
+            "e": 0.64
+          },
+          {
+            "w": "as",
+            "s": 0.64,
+            "e": 1.0
+          },
+          {
+            "w": "annoying?",
+            "s": 1.0,
+            "e": 1.22
+          },
+          {
+            "w": "This",
+            "s": 7.58,
+            "e": 7.7
+          },
+          {
+            "w": "piece",
+            "s": 7.7,
+            "e": 8.06
+          },
+          {
+            "w": "counts",
+            "s": 8.06,
+            "e": 8.62
+          },
+          {
+            "w": "as",
+            "s": 8.62,
+            "e": 9.4
+          },
+          {
+            "w": "annoying.",
+            "s": 9.4,
+            "e": 10.24
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.0,
+            "e": 1.22,
+            "text": "Does this count as annoying?",
+            "fa": "آیا این مزاحمت محسوب می‌شود؟"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 7.58,
+            "e": 10.24,
+            "text": "This piece counts as annoying.",
+            "fa": "این قطعه آزاردهنده محسوب می‌شود."
+          }
+        ]
+      },
+      {
+        "id": "rp_v17_despicable_me_x9girns_0",
+        "videoUrl": "clips/v17_despicable_me_x9girns_0.mp4",
+        "posterUrl": "clips/v17_despicable_me_x9girns_0.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 5.51,
+        "focusWord": "adorable",
+        "focusMeaningFa": "شایان ستایش.",
+        "text": "Aww, you guys look adorable! Ooh, ooh, ooh! I'm gonna break a brick with my head!",
+        "fa": "اوه، شماها خیلی بامزه به نظر می‌رسید! اوه، اوه، اوه! می‌خوام با سرم یه آجر رو بشکنم!",
+        "blankPhrase": "adorable",
+        "distractors": [
+          "idea",
+          "smart",
+          "wait"
+        ],
+        "wordTimings": [
+          {
+            "w": "Aww,",
+            "s": 0.0,
+            "e": 0.7
+          },
+          {
+            "w": "you",
+            "s": 0.8,
+            "e": 0.94
+          },
+          {
+            "w": "guys",
+            "s": 0.94,
+            "e": 1.1
+          },
+          {
+            "w": "look",
+            "s": 1.1,
+            "e": 1.28
+          },
+          {
+            "w": "adorable!",
+            "s": 1.28,
+            "e": 1.62
+          },
+          {
+            "w": "Ooh,",
+            "s": 2.42,
+            "e": 2.82
+          },
+          {
+            "w": "ooh,",
+            "s": 2.86,
+            "e": 2.92
+          },
+          {
+            "w": "ooh!",
+            "s": 3.08,
+            "e": 3.3
+          },
+          {
+            "w": "I'm",
+            "s": 3.6,
+            "e": 3.78
+          },
+          {
+            "w": "gonna",
+            "s": 3.78,
+            "e": 3.88
+          },
+          {
+            "w": "break",
+            "s": 3.88,
+            "e": 4.16
+          },
+          {
+            "w": "a",
+            "s": 4.16,
+            "e": 4.22
+          },
+          {
+            "w": "brick",
+            "s": 4.22,
+            "e": 4.56
+          },
+          {
+            "w": "with",
+            "s": 4.56,
+            "e": 4.7
+          },
+          {
+            "w": "my",
+            "s": 4.7,
+            "e": 4.84
+          },
+          {
+            "w": "head!",
+            "s": 4.84,
+            "e": 5.26
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.0,
+            "e": 1.62,
+            "text": "Aww, you guys look adorable!",
+            "fa": "اوه، شماها خیلی دوست‌داشتنی به نظر می‌رسید!"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 2.42,
+            "e": 5.26,
+            "text": "Ooh, ooh, ooh! I'm gonna break a brick with my head!",
+            "fa": "اوه، اوه، اوه! می‌خوام با سرم یه آجر رو بشکنم!"
+          }
+        ]
+      },
+      {
+        "id": "rp_v17_despicable_me_x9girns_3",
+        "videoUrl": "clips/v17_despicable_me_x9girns_3.mp4",
+        "posterUrl": "clips/v17_despicable_me_x9girns_3.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 8.07,
+        "focusWord": "coincidence",
+        "focusMeaningFa": "اقتران.",
+        "text": "It was the night of the big show. Maybe it was just a coincidence.",
+        "fa": "شب اجرای بزرگ بود. شاید فقط یک اتفاق بود.",
+        "blankPhrase": "coincidence",
+        "distractors": [
+          "tell",
+          "right",
+          "plan"
+        ],
+        "wordTimings": [
+          {
+            "w": "It",
+            "s": 0.15,
+            "e": 0.49
+          },
+          {
+            "w": "was",
+            "s": 4.08,
+            "e": 4.62
+          },
+          {
+            "w": "the",
+            "s": 4.62,
+            "e": 4.78
+          },
+          {
+            "w": "night",
+            "s": 4.78,
+            "e": 4.96
+          },
+          {
+            "w": "of",
+            "s": 4.96,
+            "e": 5.14
+          },
+          {
+            "w": "the",
+            "s": 5.14,
+            "e": 5.28
+          },
+          {
+            "w": "big",
+            "s": 5.28,
+            "e": 5.42
+          },
+          {
+            "w": "show.",
+            "s": 5.42,
+            "e": 5.66
+          },
+          {
+            "w": "Maybe",
+            "s": 6.38,
+            "e": 6.64
+          },
+          {
+            "w": "it",
+            "s": 6.64,
+            "e": 6.86
+          },
+          {
+            "w": "was",
+            "s": 6.86,
+            "e": 6.98
+          },
+          {
+            "w": "just",
+            "s": 6.98,
+            "e": 7.24
+          },
+          {
+            "w": "a",
+            "s": 7.24,
+            "e": 7.44
+          },
+          {
+            "w": "coincidence.",
+            "s": 7.44,
+            "e": 7.82
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 5.66,
+            "text": "It was the night of the big show.",
+            "fa": "شب اجرای بزرگ بود."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.38,
+            "e": 7.82,
+            "text": "Maybe it was just a coincidence.",
+            "fa": "شاید یک تصادف باشه."
+          }
+        ]
+      },
+      {
+        "id": "rp_v17_despicable_me_x9girns_6",
+        "videoUrl": "clips/v17_despicable_me_x9girns_6.mp4",
+        "posterUrl": "clips/v17_despicable_me_x9girns_6.jpg",
+        "movie": "Despicable Me",
+        "level": "A2",
+        "topic": "comedy",
+        "startSec": 0.0,
+        "endSec": 8.03,
+        "focusWord": "paying",
+        "focusMeaningFa": "پرداخت.”",
+        "text": "He did it all by best! I'm not paying for that just so you know.",
+        "fa": "او همه کارها را به بهترین شکل انجام داد! فقط برای اینکه بدونید، من بابت این کار پولی پرداخت نمی‌کنم.",
+        "blankPhrase": "paying",
+        "distractors": [
+          "move",
+          "face",
+          "care"
+        ],
+        "wordTimings": [
+          {
+            "w": "He",
+            "s": 0.15,
+            "e": 0.35
+          },
+          {
+            "w": "did",
+            "s": 0.35,
+            "e": 0.61
+          },
+          {
+            "w": "it",
+            "s": 0.61,
+            "e": 0.73
+          },
+          {
+            "w": "all",
+            "s": 0.73,
+            "e": 0.87
+          },
+          {
+            "w": "by",
+            "s": 0.87,
+            "e": 1.05
+          },
+          {
+            "w": "best!",
+            "s": 1.05,
+            "e": 1.23
+          },
+          {
+            "w": "I'm",
+            "s": 5.92,
+            "e": 6.36
+          },
+          {
+            "w": "not",
+            "s": 6.36,
+            "e": 6.48
+          },
+          {
+            "w": "paying",
+            "s": 6.48,
+            "e": 6.7
+          },
+          {
+            "w": "for",
+            "s": 6.7,
+            "e": 6.94
+          },
+          {
+            "w": "that",
+            "s": 6.94,
+            "e": 7.08
+          },
+          {
+            "w": "just",
+            "s": 7.08,
+            "e": 7.28
+          },
+          {
+            "w": "so",
+            "s": 7.28,
+            "e": 7.46
+          },
+          {
+            "w": "you",
+            "s": 7.46,
+            "e": 7.58
+          },
+          {
+            "w": "know.",
+            "s": 7.58,
+            "e": 7.78
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 1.23,
+            "text": "He did it all by best!",
+            "fa": "او همه کارها را به بهترین شکل انجام داد!"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 5.92,
+            "e": 7.78,
+            "text": "I'm not paying for that just so you know.",
+            "fa": "فقط برای اینکه بدانی، من بابت این کار پولی نمی‌دهم."
+          }
+        ]
+      },
+      {
+        "id": "rp_v17_zootopia_x59fxo7_2",
+        "videoUrl": "clips/v17_zootopia_x59fxo7_2.mp4",
+        "posterUrl": "clips/v17_zootopia_x59fxo7_2.jpg",
+        "movie": "Zootopia",
+        "level": "B1",
+        "topic": "work",
+        "startSec": 0.0,
+        "endSec": 10.1,
+        "focusWord": "knowing",
+        "focusMeaningFa": "زیرکانه.",
+        "text": "and you, and you can walk away knowing that you were right all along. I really am just a dumb bunny.",
+        "fa": "و شما، و می‌توانید با این دانستن که همیشه حق با شما بوده است، دور شوید. من واقعاً فقط یک خرگوش احمق هستم.",
+        "blankPhrase": "knowing",
+        "distractors": [
+          "never",
+          "smart",
+          "lucky"
+        ],
+        "wordTimings": [
+          {
+            "w": "and",
+            "s": 0.15,
+            "e": 0.47
+          },
+          {
+            "w": "you,",
+            "s": 0.47,
+            "e": 0.71
+          },
+          {
+            "w": "and",
+            "s": 0.89,
+            "e": 1.23
+          },
+          {
+            "w": "you",
+            "s": 1.23,
+            "e": 1.45
+          },
+          {
+            "w": "can",
+            "s": 1.45,
+            "e": 1.65
+          },
+          {
+            "w": "walk",
+            "s": 1.65,
+            "e": 1.99
+          },
+          {
+            "w": "away",
+            "s": 1.99,
+            "e": 2.33
+          },
+          {
+            "w": "knowing",
+            "s": 2.33,
+            "e": 2.77
+          },
+          {
+            "w": "that",
+            "s": 2.77,
+            "e": 3.49
+          },
+          {
+            "w": "you",
+            "s": 3.49,
+            "e": 3.77
+          },
+          {
+            "w": "were",
+            "s": 3.77,
+            "e": 3.97
+          },
+          {
+            "w": "right",
+            "s": 3.97,
+            "e": 4.43
+          },
+          {
+            "w": "all",
+            "s": 4.43,
+            "e": 5.39
+          },
+          {
+            "w": "along.",
+            "s": 5.39,
+            "e": 5.77
+          },
+          {
+            "w": "I",
+            "s": 6.61,
+            "e": 7.29
+          },
+          {
+            "w": "really",
+            "s": 7.29,
+            "e": 7.63
+          },
+          {
+            "w": "am",
+            "s": 7.63,
+            "e": 8.19
+          },
+          {
+            "w": "just",
+            "s": 8.19,
+            "e": 8.73
+          },
+          {
+            "w": "a",
+            "s": 8.73,
+            "e": 8.95
+          },
+          {
+            "w": "dumb",
+            "s": 8.95,
+            "e": 9.35
+          },
+          {
+            "w": "bunny.",
+            "s": 9.35,
+            "e": 9.85
+          }
+        ],
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Speaker A",
+            "s": 0.15,
+            "e": 5.77,
+            "text": "and you, and you can walk away knowing that you were right all along.",
+            "fa": "و شما، و می‌توانید بروید و بدانید که همیشه حق با شما بوده است."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Speaker B",
+            "s": 6.61,
+            "e": 9.85,
+            "text": "I really am just a dumb bunny.",
+            "fa": "من واقعاً فقط یک خرگوش احمق هستم."
           }
         ]
       }

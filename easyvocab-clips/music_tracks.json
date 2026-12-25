@@ -1,0 +1,7631 @@
+[
+  {
+    "id": "song_perfect",
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "level": "A2",
+    "genre": "Pop",
+    "genreFa": "پاپ",
+    "audioUrl": "music/song_perfect.mp3",
+    "coverUrl": "music/song_perfect.jpg",
+    "durationSec": 261.8,
+    "slang": [
+      {
+        "phrase": "in the dark",
+        "meaningFa": "در تاریکی / بی‌خبر",
+        "noteFa": "هم معنای واقعی دارد و هم اصطلاحی به معنی بی‌اطلاع بودن.",
+        "exampleEn": "Baby, I'm dancing in the dark"
+      },
+      {
+        "phrase": "in love",
+        "meaningFa": "عاشق / دلباخته",
+        "noteFa": "ترکیب پرکاربرد با حرف اضافه in برای توصیف وضعیت عاشقی.",
+        "exampleEn": "'Cause we were just kids when we fell in love"
+      },
+      {
+        "phrase": "dive right in",
+        "meaningFa": "با اشتیاق وارد شدن / دل به دریا زدن",
+        "noteFa": "عبارت محاوره‌ای به معنی بدون تردید شروع کردن یک کار یا رابطه.",
+        "exampleEn": "Darling, just dive right in and follow my lead"
+      },
+      {
+        "phrase": "follow my lead",
+        "meaningFa": "از من پیروی کن / پشت سر من بیا",
+        "noteFa": "اصطلاح رایج به معنی الگو گرفتن یا دنبال کردن حرکت کسی.",
+        "exampleEn": "Darling, just dive right in and follow my lead"
+      }
+    ],
+    "lines": [
+      {
+        "s": 20.52,
+        "e": 27.7,
+        "en": "I found a love, for me",
+        "fa": "من عشقی را برای خودم پیدا کردم",
+        "blank": {
+          "word": "found",
+          "options": [
+            "found",
+            "call",
+            "dreams",
+            "summer"
+          ]
+        }
+      },
+      {
+        "s": 27.75,
+        "e": 35.38,
+        "en": "Darling, just dive right in and follow my lead",
+        "fa": "عزیزم، فقط وارد شو و از من پیروی کن"
+      },
+      {
+        "s": 35.43,
+        "e": 42.67,
+        "en": "Well, I found a girl, beautiful and sweet",
+        "fa": "خب، من دختری پیدا کردم، زیبا و شیرین",
+        "blank": {
+          "word": "beautiful",
+          "options": [
+            "beautiful",
+            "together",
+            "brother",
+            "nothing"
+          ]
+        }
+      },
+      {
+        "s": 42.72,
+        "e": 49.49,
+        "en": "Oh, I never knew you were the someone waiting for me",
+        "fa": "اوه، هرگز نمی‌دانستم که تو همان کسی هستی که منتظر من بود"
+      },
+      {
+        "s": 49.54,
+        "e": 54.35,
+        "en": "'Cause we were just kids when we fell in love",
+        "fa": "چون وقتی عاشق شدیم فقط بچه‌ بودیم",
+        "blank": {
+          "word": "kids",
+          "options": [
+            "share",
+            "kids",
+            "gold",
+            "fire"
+          ]
+        }
+      },
+      {
+        "s": 54.4,
+        "e": 58.15,
+        "en": "Not knowing what it was",
+        "fa": "بدون اینکه بدانم چه چیزی است"
+      },
+      {
+        "s": 58.2,
+        "e": 65.46,
+        "en": "I will not give you up this time",
+        "fa": "این بار تسلیم نمی‌شوم"
+      },
+      {
+        "s": 65.51,
+        "e": 69.38,
+        "en": "But darling, just kiss me slow",
+        "fa": "اما عزیزم، فقط آروم منو ببوس",
+        "blank": {
+          "word": "darling",
+          "options": [
+            "again",
+            "darling",
+            "stronger",
+            "secrets"
+          ]
+        }
+      },
+      {
+        "s": 69.43,
+        "e": 73.28,
+        "en": "Your heart is all I own",
+        "fa": "قلب تو تنها دارایی من است"
+      },
+      {
+        "s": 73.33,
+        "e": 79.94,
+        "en": "And in your eyes, you're holding mine",
+        "fa": "و در چشمان تو، من را در آغوش گرفته‌ای",
+        "blank": {
+          "word": "holding",
+          "options": [
+            "holding",
+            "second",
+            "through",
+            "right"
+          ]
+        }
+      },
+      {
+        "s": 79.99,
+        "e": 87.13,
+        "en": "Baby, I'm dancing in the dark",
+        "fa": "عزیزم، دارم در تاریکی می‌رقصم"
+      },
+      {
+        "s": 87.18,
+        "e": 91.02,
+        "en": "With you between my arms",
+        "fa": "با تو در آغوشم"
+      },
+      {
+        "s": 91.07,
+        "e": 94.8,
+        "en": "Barefoot on the grass",
+        "fa": "پابرهنه روی چمن",
+        "blank": {
+          "word": "grass",
+          "options": [
+            "grass",
+            "sing",
+            "memory",
+            "without"
+          ]
+        }
+      },
+      {
+        "s": 94.85,
+        "e": 98.55,
+        "en": "Listening to our favourite song",
+        "fa": "گوش دادن به آهنگ مورد علاقه‌مان"
+      },
+      {
+        "s": 98.6,
+        "e": 101.88,
+        "en": "When you said you looked a mess",
+        "fa": "وقتی گفتی که ظاهرت بهم‌ریخته است",
+        "blank": {
+          "word": "looked",
+          "options": [
+            "walk",
+            "looked",
+            "name",
+            "children"
+          ]
+        }
+      },
+      {
+        "s": 101.93,
+        "e": 105.49,
+        "en": "I whispered underneath my breath",
+        "fa": "زیر لب زمزمه کردم"
+      },
+      {
+        "s": 105.54,
+        "e": 108.21,
+        "en": "But you heard it",
+        "fa": "اما شما شنیدید"
+      },
+      {
+        "s": 108.26,
+        "e": 116.26,
+        "en": "Darling, you look perfect tonight",
+        "fa": "عزیزم، امشب عالی به نظر می‌رسی",
+        "blank": {
+          "word": "perfect",
+          "options": [
+            "break",
+            "sister",
+            "perfect",
+            "another"
+          ]
+        }
+      },
+      {
+        "s": 118.49,
+        "e": 126.13,
+        "en": "Well, I found a woman, stronger than anyone I know",
+        "fa": "خب، من زنی را پیدا کردم که از هر کسی که می‌شناسم قوی‌تر است"
+      },
+      {
+        "s": 126.18,
+        "e": 133.76,
+        "en": "She shares my dreams, I hope that someday I'll share her home",
+        "fa": "او رویاهای مرا شریک است، امیدوارم روزی خانه‌اش را شریک شوم",
+        "blank": {
+          "word": "someday",
+          "options": [
+            "dress",
+            "someday",
+            "perfect",
+            "brother"
+          ]
+        }
+      },
+      {
+        "s": 133.81,
+        "e": 141.81,
+        "en": "I found a lover, to carry more than just my secrets",
+        "fa": "معشوقی پیدا کردم که بیش از رازهایم را حمل کند"
+      },
+      {
+        "s": 141.99,
+        "e": 148.11,
+        "en": "To carry love, to carry children of our own",
+        "fa": "تا عشق را حمل کنیم، تا فرزندان خودمان را حمل کنیم"
+      },
+      {
+        "s": 148.16,
+        "e": 152.79,
+        "en": "We are still kids, but we're so in love",
+        "fa": "ما هنوز بچه‌ایم، اما خیلی عاشقیم",
+        "blank": {
+          "word": "still",
+          "options": [
+            "call",
+            "still",
+            "woman",
+            "star"
+          ]
+        }
+      },
+      {
+        "s": 152.84,
+        "e": 156.64,
+        "en": "Fighting against all odds",
+        "fa": "مبارزه با همه مشکلات"
+      },
+      {
+        "s": 156.69,
+        "e": 164.14,
+        "en": "I know we'll be alright this time",
+        "fa": "می‌دانم که این بار همه چیز خوب پیش خواهد رفت",
+        "blank": {
+          "word": "alright",
+          "options": [
+            "faith",
+            "alright",
+            "children",
+            "perfect"
+          ]
+        }
+      },
+      {
+        "s": 164.19,
+        "e": 168.08,
+        "en": "Darling, just hold my hand",
+        "fa": "عزیزم، فقط دستم را بگیر"
+      },
+      {
+        "s": 168.13,
+        "e": 171.65,
+        "en": "Be my girl, I'll be your man",
+        "fa": "دختر من باش، من هم مرد تو خواهم بود",
+        "blank": {
+          "word": "girl",
+          "options": [
+            "save",
+            "girl",
+            "fall",
+            "wake"
+          ]
+        }
+      },
+      {
+        "s": 171.7,
+        "e": 178.41,
+        "en": "I see my future in your eyes",
+        "fa": "آینده‌ام را در چشمان شما می‌بینم"
+      },
+      {
+        "s": 178.46,
+        "e": 185.74,
+        "en": "Baby, I'm dancing in the dark",
+        "fa": "عزیزم، دارم در تاریکی می‌رقصم"
+      },
+      {
+        "s": 185.79,
+        "e": 189.62,
+        "en": "With you between my arms",
+        "fa": "با تو در آغوشم",
+        "blank": {
+          "word": "between",
+          "options": [
+            "between",
+            "person",
+            "beautiful",
+            "behind"
+          ]
+        }
+      },
+      {
+        "s": 189.67,
+        "e": 193.54,
+        "en": "Barefoot on the grass",
+        "fa": "پابرهنه روی چمن"
+      },
+      {
+        "s": 193.59,
+        "e": 196.89,
+        "en": "Listening to our favorite song",
+        "fa": "گوش دادن به آهنگ مورد علاقه‌مان",
+        "blank": {
+          "word": "favorite",
+          "options": [
+            "nothing",
+            "memory",
+            "favorite",
+            "through"
+          ]
+        }
+      },
+      {
+        "s": 196.94,
+        "e": 203.05,
+        "en": "When I saw you in that dress, looking so beautiful",
+        "fa": "وقتی شما را با آن لباس دیدم، خیلی زیبا به نظر می‌رسیدید"
+      },
+      {
+        "s": 203.1,
+        "e": 206.46,
+        "en": "I don't deserve this",
+        "fa": "من لایق این نیستم"
+      },
+      {
+        "s": 206.51,
+        "e": 214.51,
+        "en": "Darling, you look perfect tonight",
+        "fa": "عزیزم، امشب عالی به نظر می‌رسی",
+        "blank": {
+          "word": "perfect",
+          "options": [
+            "perfect",
+            "matter",
+            "heart",
+            "between"
+          ]
+        }
+      },
+      {
+        "s": 216.89,
+        "e": 223.86,
+        "en": "(No, no, no)",
+        "fa": "نه نه. نه."
+      },
+      {
+        "s": 223.91,
+        "e": 231.07,
+        "en": "Baby, I'm dancing in the dark",
+        "fa": "عزیزم، دارم در تاریکی می‌رقصم"
+      },
+      {
+        "s": 231.12,
+        "e": 234.95,
+        "en": "With you between my arms",
+        "fa": "با تو در آغوشم",
+        "blank": {
+          "word": "between",
+          "options": [
+            "matter",
+            "looks",
+            "between",
+            "woman"
+          ]
+        }
+      },
+      {
+        "s": 235.0,
+        "e": 238.88,
+        "en": "Barefoot on the grass",
+        "fa": "پابرهنه روی چمن"
+      },
+      {
+        "s": 238.93,
+        "e": 242.4,
+        "en": "Listening to our favorite song",
+        "fa": "گوش دادن به آهنگ مورد علاقه‌مان"
+      },
+      {
+        "s": 242.45,
+        "e": 245.55,
+        "en": "I have faith in what I see",
+        "fa": "من به آنچه می‌بینم ایمان دارم",
+        "blank": {
+          "word": "faith",
+          "options": [
+            "without",
+            "through",
+            "life",
+            "faith"
+          ]
+        }
+      },
+      {
+        "s": 245.6,
+        "e": 251.97,
+        "en": "Now I know I have met an angel in person",
+        "fa": "حالا می‌دانم که شخصاً با یک فرشته ملاقات کرده‌ام"
+      },
+      {
+        "s": 252.02,
+        "e": 256.37,
+        "en": "And she looks perfect",
+        "fa": "و او عالی به نظر می‌رسد",
+        "blank": {
+          "word": "perfect",
+          "options": [
+            "outside",
+            "perfect",
+            "still",
+            "person"
+          ]
+        }
+      },
+      {
+        "s": 256.42,
+        "e": 259.9,
+        "en": "I don't deserve this",
+        "fa": "من لایق این نیستم"
+      },
+      {
+        "s": 259.95,
+        "e": 264.0,
+        "en": "You look perfect tonight",
+        "fa": "امشب عالی به نظر می‌رسی"
+      }
+    ]
+  },
+  {
+    "id": "song_let_it_be",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "level": "A2",
+    "genre": "Classic Rock",
+    "genreFa": "راک کلاسیک",
+    "audioUrl": "music/song_let_it_be.mp3",
+    "coverUrl": "music/song_let_it_be.jpg",
+    "durationSec": 239.0,
+    "slang": [
+      {
+        "phrase": "let it be",
+        "meaningFa": "رها کردن / گذاشتن به حال خودش",
+        "noteFa": "عبارت مشهور به معنی نگران نشدن و اجازه دادن که امور مسیر خودشان را بروند.",
+        "exampleEn": "Let it be"
+      },
+      {
+        "phrase": "wake up",
+        "meaningFa": "بیدار شدن / به خود آمدن",
+        "noteFa": "فعل عبارتی پایه با کاربرد واقعی و استعاری.",
+        "exampleEn": "I wake up to the sound of music"
+      },
+      {
+        "phrase": "times of trouble",
+        "meaningFa": "دوران سختی و مشکل",
+        "noteFa": "عبارت ادبی و روزمره برای موقعیت‌های بحرانی زندگی.",
+        "exampleEn": "When I find myself in times of trouble"
+      },
+      {
+        "phrase": "words of wisdom",
+        "meaningFa": "سخنان حکیمانه",
+        "noteFa": "ترکیب رایج برای نصیحت یا جملات ارزشمند.",
+        "exampleEn": "Speaking words of wisdom"
+      }
+    ],
+    "lines": [
+      {
+        "s": 13.39,
+        "e": 16.68,
+        "en": "When I find myself in times of trouble",
+        "fa": "وقتی در مواقع سختی قرار می‌گیرم",
+        "blank": {
+          "word": "trouble",
+          "options": [
+            "times",
+            "laugh",
+            "trouble",
+            "winter"
+          ]
+        }
+      },
+      {
+        "s": 16.73,
+        "e": 19.62,
+        "en": "Mother Mary comes to me",
+        "fa": "مریم مقدس نزد من می‌آید",
+        "blank": {
+          "word": "comes",
+          "options": [
+            "night",
+            "comes",
+            "want",
+            "lose"
+          ]
+        }
+      },
+      {
+        "s": 19.67,
+        "e": 22.41,
+        "en": "Speaking words of wisdom",
+        "fa": "گفتن سخنان حکیمانه",
+        "blank": {
+          "word": "wisdom",
+          "options": [
+            "slow",
+            "around",
+            "hide",
+            "wisdom"
+          ]
+        }
+      },
+      {
+        "s": 22.46,
+        "e": 25.8,
+        "en": "Let it be",
+        "fa": "بگذار باشد..."
+      },
+      {
+        "s": 25.85,
+        "e": 28.58,
+        "en": "And in my hour of darkness",
+        "fa": "و در لحظه تاریکی‌ام",
+        "blank": {
+          "word": "darkness",
+          "options": [
+            "summer",
+            "though",
+            "darkness",
+            "anyone"
+          ]
+        }
+      },
+      {
+        "s": 28.63,
+        "e": 32.4,
+        "en": "She is standing right in front of me",
+        "fa": "او درست روبروی من ایستاده است"
+      },
+      {
+        "s": 32.45,
+        "e": 35.1,
+        "en": "Speaking words of wisdom",
+        "fa": "گفتن سخنان حکیمانه",
+        "blank": {
+          "word": "wisdom",
+          "options": [
+            "sleep",
+            "gold",
+            "wisdom",
+            "whisper"
+          ]
+        }
+      },
+      {
+        "s": 35.15,
+        "e": 37.45,
+        "en": "Let it be",
+        "fa": "بگذار باشد..."
+      },
+      {
+        "s": 37.5,
+        "e": 41.31,
+        "en": "Let it be, let it be",
+        "fa": "بگذار باشد، بگذار باشد"
+      },
+      {
+        "s": 41.36,
+        "e": 45.42,
+        "en": "A-let it be, let it be",
+        "fa": "بگذار باشد، بگذار باشد"
+      },
+      {
+        "s": 45.47,
+        "e": 48.36,
+        "en": "Whisper words of wisdom",
+        "fa": "کلمات حکیمانه را زمزمه کن",
+        "blank": {
+          "word": "wisdom",
+          "options": [
+            "paper",
+            "always",
+            "second",
+            "wisdom"
+          ]
+        }
+      },
+      {
+        "s": 48.41,
+        "e": 52.03,
+        "en": "Let it be",
+        "fa": "بگذار باشد..."
+      },
+      {
+        "s": 52.08,
+        "e": 55.9,
+        "en": "And when the broken-hearted people",
+        "fa": "و وقتی افراد دل‌شکسته",
+        "blank": {
+          "word": "hearted",
+          "options": [
+            "hearted",
+            "answer",
+            "though",
+            "danger"
+          ]
+        }
+      },
+      {
+        "s": 55.95,
+        "e": 58.46,
+        "en": "Living in the world agree",
+        "fa": "زندگی در جهانی که با هم موافقیم",
+        "blank": {
+          "word": "world",
+          "options": [
+            "time",
+            "song",
+            "sleep",
+            "world"
+          ]
+        }
+      },
+      {
+        "s": 58.51,
+        "e": 61.28,
+        "en": "There will be an answer",
+        "fa": "پاسخی وجود خواهد داشت"
+      },
+      {
+        "s": 61.33,
+        "e": 64.97,
+        "en": "Let it be",
+        "fa": "بگذار باشد..."
+      },
+      {
+        "s": 65.02,
+        "e": 67.62,
+        "en": "For though they may be parted",
+        "fa": "زیرا اگرچه ممکن است از هم جدا شوند",
+        "blank": {
+          "word": "parted",
+          "options": [
+            "burn",
+            "parted",
+            "again",
+            "eyes"
+          ]
+        }
+      },
+      {
+        "s": 67.67,
+        "e": 71.84,
+        "en": "There is still a chance that they will see",
+        "fa": "هنوز این احتمال وجود دارد که آنها ببینند",
+        "blank": {
+          "word": "chance",
+          "options": [
+            "chance",
+            "love",
+            "wind",
+            "wish"
+          ]
+        }
+      },
+      {
+        "s": 71.89,
+        "e": 74.54,
+        "en": "There will be an answer",
+        "fa": "پاسخی وجود خواهد داشت",
+        "blank": {
+          "word": "answer",
+          "options": [
+            "tomorrow",
+            "answer",
+            "face",
+            "matter"
+          ]
+        }
+      },
+      {
+        "s": 74.59,
+        "e": 77.74,
+        "en": "Let it be",
+        "fa": "بگذار باشد..."
+      },
+      {
+        "s": 77.79,
+        "e": 80.98,
+        "en": "Let it be, let it be",
+        "fa": "بگذار باشد، بگذار باشد"
+      },
+      {
+        "s": 81.03,
+        "e": 85.18,
+        "en": "A-let it be, let it be",
+        "fa": "بگذار باشد، بگذار باشد"
+      },
+      {
+        "s": 85.23,
+        "e": 88.23,
+        "en": "Yeah, there will be an answer",
+        "fa": "بله، پاسخی وجود خواهد داشت",
+        "blank": {
+          "word": "answer",
+          "options": [
+            "miss",
+            "call",
+            "again",
+            "answer"
+          ]
+        }
+      },
+      {
+        "s": 88.28,
+        "e": 91.0,
+        "en": "Let it be",
+        "fa": "بگذار باشد..."
+      },
+      {
+        "s": 91.05,
+        "e": 94.49,
+        "en": "Let it be, let it be",
+        "fa": "بگذار باشد، بگذار باشد"
+      },
+      {
+        "s": 94.54,
+        "e": 98.55,
+        "en": "A-let it be, let it be",
+        "fa": "بگذار باشد، بگذار باشد"
+      },
+      {
+        "s": 98.6,
+        "e": 101.54,
+        "en": "Whisper words of wisdom",
+        "fa": "کلمات حکیمانه را زمزمه کن"
+      },
+      {
+        "s": 101.59,
+        "e": 109.59,
+        "en": "Let it be",
+        "fa": "بگذار باشد..."
+      },
+      {
+        "s": 146.52,
+        "e": 149.53,
+        "en": "Let it be, let it be",
+        "fa": "بگذار باشد، بگذار باشد"
+      },
+      {
+        "s": 149.58,
+        "e": 153.9,
+        "en": "A-let it be, yeah, let it be",
+        "fa": "بگذار باشد، آره، بگذار باشد"
+      },
+      {
+        "s": 153.95,
+        "e": 157.17,
+        "en": "Whisper words of wisdom",
+        "fa": "کلمات حکیمانه را زمزمه کن",
+        "blank": {
+          "word": "wisdom",
+          "options": [
+            "wisdom",
+            "standing",
+            "without",
+            "keep"
+          ]
+        }
+      },
+      {
+        "s": 157.22,
+        "e": 161.16,
+        "en": "Let it be",
+        "fa": "بگذار باشد..."
+      },
+      {
+        "s": 161.21,
+        "e": 163.77,
+        "en": "And when the night is cloudy",
+        "fa": "و وقتی شب ابری است",
+        "blank": {
+          "word": "cloudy",
+          "options": [
+            "again",
+            "forever",
+            "cloudy",
+            "free"
+          ]
+        }
+      },
+      {
+        "s": 163.82,
+        "e": 168.24,
+        "en": "There is still a light that shines on me",
+        "fa": "هنوز نوری هست که بر من می‌تابد",
+        "blank": {
+          "word": "shines",
+          "options": [
+            "again",
+            "shines",
+            "word",
+            "free"
+          ]
+        }
+      },
+      {
+        "s": 168.29,
+        "e": 171.02,
+        "en": "Shine until tomorrow",
+        "fa": "تا فردا بدرخشید",
+        "blank": {
+          "word": "tomorrow",
+          "options": [
+            "tomorrow",
+            "minute",
+            "darkness",
+            "shines"
+          ]
+        }
+      },
+      {
+        "s": 171.07,
+        "e": 175.1,
+        "en": "Let it be",
+        "fa": "بگذار باشد..."
+      },
+      {
+        "s": 175.15,
+        "e": 178.69,
+        "en": "I wake up to the sound of music",
+        "fa": "با صدای موسیقی از خواب بیدار می‌شوم"
+      },
+      {
+        "s": 178.74,
+        "e": 181.96,
+        "en": "Mother Mary comes to me",
+        "fa": "مریم مقدس نزد من می‌آید",
+        "blank": {
+          "word": "comes",
+          "options": [
+            "reason",
+            "dark",
+            "sister",
+            "comes"
+          ]
+        }
+      },
+      {
+        "s": 182.01,
+        "e": 185.1,
+        "en": "Speaking words of wisdom",
+        "fa": "گفتن سخنان حکیمانه",
+        "blank": {
+          "word": "wisdom",
+          "options": [
+            "right",
+            "words",
+            "wisdom",
+            "know"
+          ]
+        }
+      },
+      {
+        "s": 185.15,
+        "e": 188.05,
+        "en": "Let it be-e",
+        "fa": "بگذار باشد"
+      },
+      {
+        "s": 188.1,
+        "e": 191.43,
+        "en": "Yeah, let it be, let it be",
+        "fa": "آره، ولش کن، ولش کن"
+      },
+      {
+        "s": 191.48,
+        "e": 195.81,
+        "en": "Let it be, yeah, let it be",
+        "fa": "بگذار باشد، آره، بگذار باشد"
+      },
+      {
+        "s": 195.86,
+        "e": 198.93,
+        "en": "Oh, there will be an answer",
+        "fa": "اوه، پاسخی وجود خواهد داشت",
+        "blank": {
+          "word": "answer",
+          "options": [
+            "answer",
+            "hope",
+            "until",
+            "times"
+          ]
+        }
+      },
+      {
+        "s": 198.98,
+        "e": 201.99,
+        "en": "Let it be-e",
+        "fa": "بگذار باشد"
+      },
+      {
+        "s": 202.04,
+        "e": 205.43,
+        "en": "Let it be, let it be",
+        "fa": "بگذار باشد، بگذار باشد"
+      },
+      {
+        "s": 205.48,
+        "e": 209.57,
+        "en": "A-let it be, yeah, let it be",
+        "fa": "بگذار باشد، آره، بگذار باشد"
+      },
+      {
+        "s": 209.62,
+        "e": 213.1,
+        "en": "Whisper words of wisdom",
+        "fa": "کلمات حکیمانه را زمزمه کن"
+      },
+      {
+        "s": 213.15,
+        "e": 221.15,
+        "en": "Let it be",
+        "fa": "بگذار باشد..."
+      }
+    ]
+  },
+  {
+    "id": "song_count_on_me",
+    "title": "Count on Me",
+    "artist": "Bruno Mars",
+    "level": "A2",
+    "genre": "Pop",
+    "genreFa": "پاپ",
+    "audioUrl": "music/song_count_on_me.mp3",
+    "coverUrl": "music/song_count_on_me.jpg",
+    "durationSec": 195.8,
+    "slang": [
+      {
+        "phrase": "count on",
+        "meaningFa": "روی کسی حساب کردن",
+        "noteFa": "فعل عبارتی بسیار رایج به معنی اعتماد و تکیه کردن به کسی در زمان نیاز.",
+        "exampleEn": "You can count on me like one, two, three"
+      },
+      {
+        "phrase": "in the dark",
+        "meaningFa": "در تاریکی / بی‌خبر",
+        "noteFa": "هم معنای واقعی دارد و هم اصطلاحی به معنی بی‌اطلاع بودن.",
+        "exampleEn": "If you ever find yourself lost in the dark and you can't see"
+      },
+      {
+        "phrase": "find out",
+        "meaningFa": "فهمیدن / کشف کردن",
+        "noteFa": "فعل عبارتی بسیار رایج برای پی بردن به یک حقیقت.",
+        "exampleEn": "We'll find out what we're made of"
+      },
+      {
+        "phrase": "fall asleep",
+        "meaningFa": "به خواب رفتن",
+        "noteFa": "کالوکیشن ضروری برای شروع خواب (متفاوت از go to sleep).",
+        "exampleEn": "If you tossin' and you're turnin' and you just can't fall asleep"
+      }
+    ],
+    "lines": [
+      {
+        "s": 2.58,
+        "e": 5.5,
+        "en": "Oh-oh",
+        "fa": "هو هو"
+      },
+      {
+        "s": 5.55,
+        "e": 10.58,
+        "en": "If you ever find yourself stuck in the middle of the sea",
+        "fa": "اگر زمانی در وسط دریا گیر افتادید",
+        "blank": {
+          "word": "yourself",
+          "options": [
+            "before",
+            "season",
+            "yourself",
+            "through"
+          ]
+        }
+      },
+      {
+        "s": 10.63,
+        "e": 16.18,
+        "en": "I'll sail the world to find you",
+        "fa": "برای یافتن تو به سراسر دنیا سفر خواهم کرد",
+        "blank": {
+          "word": "world",
+          "options": [
+            "heaven",
+            "world",
+            "friends",
+            "wake"
+          ]
+        }
+      },
+      {
+        "s": 16.23,
+        "e": 21.43,
+        "en": "If you ever find yourself lost in the dark and you can't see",
+        "fa": "اگر زمانی خود را در تاریکی گم کرده‌اید و نمی‌توانید ببینید"
+      },
+      {
+        "s": 21.48,
+        "e": 28.6,
+        "en": "I'll be the light to guide you",
+        "fa": "من نوری خواهم بود که شما را هدایت کند",
+        "blank": {
+          "word": "guide",
+          "options": [
+            "guide",
+            "fall",
+            "dark",
+            "want"
+          ]
+        }
+      },
+      {
+        "s": 28.65,
+        "e": 32.3,
+        "en": "We'll find out what we're made of",
+        "fa": "خواهیم فهمید که از چه چیزی ساخته شده‌ایم"
+      },
+      {
+        "s": 32.35,
+        "e": 37.23,
+        "en": "When we are called to help our friends in need",
+        "fa": "وقتی از ما خواسته می‌شود به دوستان نیازمندمان کمک کنیم",
+        "blank": {
+          "word": "friends",
+          "options": [
+            "turnin",
+            "driver",
+            "called",
+            "friends"
+          ]
+        }
+      },
+      {
+        "s": 37.28,
+        "e": 42.87,
+        "en": "You can count on me like one, two, three",
+        "fa": "می‌تونی روی من حساب کنی، مثل یک، دو، سه",
+        "blank": {
+          "word": "three",
+          "options": [
+            "deep",
+            "fear",
+            "three",
+            "gold"
+          ]
+        }
+      },
+      {
+        "s": 42.92,
+        "e": 45.86,
+        "en": "I'll be there",
+        "fa": "میام"
+      },
+      {
+        "s": 45.91,
+        "e": 53.46,
+        "en": "And I know when I need it, I can count on you like four, three, two",
+        "fa": "و می‌دانم وقتی به تو نیاز دارم، می‌توانم روی تو حساب کنم مثل چهار، سه، دو"
+      },
+      {
+        "s": 53.51,
+        "e": 56.59,
+        "en": "And you'll be there",
+        "fa": "و شما آنجا خواهید بود"
+      },
+      {
+        "s": 56.64,
+        "e": 60.71,
+        "en": "'Cause that's what friends are supposed to do, oh, yeah",
+        "fa": "چون این کاریه که دوستان باید انجام بدن، اوه، آره",
+        "blank": {
+          "word": "supposed",
+          "options": [
+            "moment",
+            "supposed",
+            "another",
+            "before"
+          ]
+        }
+      },
+      {
+        "s": 60.76,
+        "e": 63.67,
+        "en": "Ooh-ooh-ooh-ooh",
+        "fa": "اوه-اوه-اوه-اوه"
+      },
+      {
+        "s": 63.72,
+        "e": 70.17,
+        "en": "Ooh-ooh-ooh-ooh, ooh, yeah, yeah",
+        "fa": "اوه-اوه-اوه-اوه، اوه، آره، آره"
+      },
+      {
+        "s": 70.22,
+        "e": 75.38,
+        "en": "If you tossin' and you're turnin' and you just can't fall asleep",
+        "fa": "اگر در رختخواب غلت می‌زنید و نمی‌توانید بخوابید"
+      },
+      {
+        "s": 75.43,
+        "e": 80.66,
+        "en": "I'll sing a song beside you",
+        "fa": "کنار شما آهنگی خواهم خواند",
+        "blank": {
+          "word": "beside",
+          "options": [
+            "heaven",
+            "beside",
+            "again",
+            "apart"
+          ]
+        }
+      },
+      {
+        "s": 80.71,
+        "e": 86.32,
+        "en": "And if you ever forget how much you really mean to me",
+        "fa": "و اگر زمانی فراموش کنی که چقدر برای من ارزشمند هستی",
+        "blank": {
+          "word": "forget",
+          "options": [
+            "before",
+            "nothing",
+            "forget",
+            "remind"
+          ]
+        }
+      },
+      {
+        "s": 86.37,
+        "e": 93.27,
+        "en": "Every day I will remind you, oh",
+        "fa": "هر روز به شما یادآوری خواهم کرد، آه"
+      },
+      {
+        "s": 93.32,
+        "e": 96.98,
+        "en": "We'll find out what we're made of",
+        "fa": "خواهیم فهمید که از چه چیزی ساخته شده‌ایم",
+        "blank": {
+          "word": "made",
+          "options": [
+            "reason",
+            "water",
+            "away",
+            "made"
+          ]
+        }
+      },
+      {
+        "s": 97.03,
+        "e": 102.08,
+        "en": "When we are called to help our friends in need",
+        "fa": "وقتی از ما خواسته می‌شود به دوستان نیازمندمان کمک کنیم",
+        "blank": {
+          "word": "friends",
+          "options": [
+            "shoulder",
+            "friends",
+            "forget",
+            "paper"
+          ]
+        }
+      },
+      {
+        "s": 102.13,
+        "e": 107.53,
+        "en": "You can count on me like one, two, three",
+        "fa": "می‌تونی روی من حساب کنی، مثل یک، دو، سه"
+      },
+      {
+        "s": 107.58,
+        "e": 110.6,
+        "en": "I'll be there",
+        "fa": "میام"
+      },
+      {
+        "s": 110.65,
+        "e": 118.44,
+        "en": "And I know when I need it, I can count on you like four, three, two",
+        "fa": "و می‌دانم وقتی به تو نیاز دارم، می‌توانم روی تو حساب کنم مثل چهار، سه، دو",
+        "blank": {
+          "word": "count",
+          "options": [
+            "really",
+            "cry",
+            "true",
+            "count"
+          ]
+        }
+      },
+      {
+        "s": 118.49,
+        "e": 121.29,
+        "en": "And you'll be there",
+        "fa": "و شما آنجا خواهید بود"
+      },
+      {
+        "s": 121.34,
+        "e": 125.64,
+        "en": "'Cause that's what friends are supposed to do, oh, yeah",
+        "fa": "چون این کاریه که دوستان باید انجام بدن، اوه، آره"
+      },
+      {
+        "s": 125.69,
+        "e": 128.32,
+        "en": "Ooh-ooh-ooh-ooh",
+        "fa": "اوه-اوه-اوه-اوه"
+      },
+      {
+        "s": 128.37,
+        "e": 134.83,
+        "en": "Ooh-ooh-ooh-ooh, ooh, yeah, yeah",
+        "fa": "اوه-اوه-اوه-اوه، اوه، آره، آره"
+      },
+      {
+        "s": 134.88,
+        "e": 142.88,
+        "en": "You'll always have my shoulder when you cry",
+        "fa": "وقتی گریه می‌کنی، همیشه شانه‌ام در اختیارت خواهد بود",
+        "blank": {
+          "word": "shoulder",
+          "options": [
+            "called",
+            "through",
+            "shoulder",
+            "around"
+          ]
+        }
+      },
+      {
+        "s": 145.68,
+        "e": 153.68,
+        "en": "I'll never let go, never say goodbye",
+        "fa": "هرگز رهایت نخواهم کرد، هرگز خداحافظی نخواهم کرد"
+      },
+      {
+        "s": 154.0,
+        "e": 155.48,
+        "en": "You know",
+        "fa": "می دونی که.",
+        "blank": {
+          "word": "know",
+          "options": [
+            "know",
+            "guide",
+            "hand",
+            "apart"
+          ]
+        }
+      },
+      {
+        "s": 155.53,
+        "e": 161.43,
+        "en": "You can count on me like one, two, three",
+        "fa": "می‌تونی روی من حساب کنی، مثل یک، دو، سه",
+        "blank": {
+          "word": "three",
+          "options": [
+            "fast",
+            "help",
+            "three",
+            "moment"
+          ]
+        }
+      },
+      {
+        "s": 161.48,
+        "e": 164.41,
+        "en": "I'll be there",
+        "fa": "میام"
+      },
+      {
+        "s": 164.46,
+        "e": 172.21,
+        "en": "And I know when I need it I can count on you like four, three, two",
+        "fa": "و می‌دانم وقتی به تو نیاز دارم می‌توانم روی تو حساب کنم مثل چهار، سه، دو"
+      },
+      {
+        "s": 172.26,
+        "e": 175.06,
+        "en": "And you'll be there",
+        "fa": "و شما آنجا خواهید بود"
+      },
+      {
+        "s": 175.11,
+        "e": 179.39,
+        "en": "'Cause that's what friends are supposed to do, oh, yeah",
+        "fa": "چون این کاریه که دوستان باید انجام بدن، اوه، آره",
+        "blank": {
+          "word": "supposed",
+          "options": [
+            "heaven",
+            "tossin",
+            "memory",
+            "supposed"
+          ]
+        }
+      },
+      {
+        "s": 179.44,
+        "e": 182.17,
+        "en": "Ooh-ooh-ooh-ooh",
+        "fa": "اوه-اوه-اوه-اوه"
+      },
+      {
+        "s": 182.22,
+        "e": 186.12,
+        "en": "Ooh-ooh-ooh-ooh, ooh",
+        "fa": "اوه-اوه-اوه-اوه، اوه"
+      },
+      {
+        "s": 186.17,
+        "e": 193.0,
+        "en": "You can count on me 'cause I can count on you",
+        "fa": "می‌تونی روی من حساب کنی چون من می‌تونم روی تو حساب کنم"
+      }
+    ]
+  },
+  {
+    "id": "song_cant_help_falling_in_love",
+    "title": "Can't Help Falling in Love",
+    "artist": "Elvis Presley",
+    "level": "A2",
+    "genre": "Classic",
+    "genreFa": "کلاسیک",
+    "audioUrl": "music/song_cant_help_falling_in_love.mp3",
+    "coverUrl": "music/song_cant_help_falling_in_love.jpg",
+    "durationSec": 179.2,
+    "slang": [
+      {
+        "phrase": "in love",
+        "meaningFa": "عاشق / دلباخته",
+        "noteFa": "ترکیب پرکاربرد با حرف اضافه in برای توصیف وضعیت عاشقی.",
+        "exampleEn": "Falling in love with you"
+      },
+      {
+        "phrase": "rush in",
+        "meaningFa": "عجولانه وارد شدن",
+        "noteFa": "فعل عبارتی برای تصمیم‌گیری یا ورود شتاب‌زده بدون فکر.",
+        "exampleEn": "Only fools rush in"
+      },
+      {
+        "phrase": "can't help",
+        "meaningFa": "نتوانستن جلوی خود را گرفتن",
+        "noteFa": "ساختار بسیار پرکاربرد به معنی «دست خودم نیست» (+ فعل ingدار).",
+        "exampleEn": "But I can't help"
+      },
+      {
+        "phrase": "meant to be",
+        "meaningFa": "قسمت بودن / مقدر شدن",
+        "noteFa": "اصطلاح رایج برای بیان اینکه چیزی قرار بوده اتفاق بیفتد.",
+        "exampleEn": "Some things are meant to be"
+      }
+    ],
+    "lines": [
+      {
+        "s": 4.4,
+        "e": 12.4,
+        "en": "Wise men say",
+        "fa": "افراد خردمند می‌گویند",
+        "blank": {
+          "word": "Wise",
+          "options": [
+            "Slow",
+            "Wise",
+            "Apart",
+            "Wake"
+          ]
+        }
+      },
+      {
+        "s": 14.2,
+        "e": 21.41,
+        "en": "Only fools rush in",
+        "fa": "فقط احمق‌ها عجله می‌کنند"
+      },
+      {
+        "s": 21.46,
+        "e": 27.68,
+        "en": "But I can't help",
+        "fa": "اما من نتونستم...",
+        "blank": {
+          "word": "help",
+          "options": [
+            "night",
+            "home",
+            "help",
+            "moment"
+          ]
+        }
+      },
+      {
+        "s": 27.73,
+        "e": 35.73,
+        "en": "Falling in love with you",
+        "fa": "عاشق تو شدن"
+      },
+      {
+        "s": 36.56,
+        "e": 42.67,
+        "en": "Shall I stay",
+        "fa": "بمانم؟"
+      },
+      {
+        "s": 42.72,
+        "e": 49.9,
+        "en": "Would it be a sin?",
+        "fa": "آیا این کار گناه است؟"
+      },
+      {
+        "s": 49.95,
+        "e": 56.0,
+        "en": "If I can't help",
+        "fa": "اگر نتوانم کمک کنم",
+        "blank": {
+          "word": "help",
+          "options": [
+            "help",
+            "star",
+            "road",
+            "give"
+          ]
+        }
+      },
+      {
+        "s": 56.05,
+        "e": 64.05,
+        "en": "Falling in love with you?",
+        "fa": "عاشق تو شدن؟"
+      },
+      {
+        "s": 64.88,
+        "e": 68.82,
+        "en": "Like a river flows",
+        "fa": "مثل رودخانه‌ای که جاری است",
+        "blank": {
+          "word": "river",
+          "options": [
+            "river",
+            "shall",
+            "heaven",
+            "find"
+          ]
+        }
+      },
+      {
+        "s": 68.87,
+        "e": 72.02,
+        "en": "Surely to the sea",
+        "fa": "مطمئناً به سمت دریا"
+      },
+      {
+        "s": 72.07,
+        "e": 75.42,
+        "en": "Darling, so it goes",
+        "fa": "عزیزم، قضیه این‌طور است"
+      },
+      {
+        "s": 75.47,
+        "e": 82.01,
+        "en": "Some things are meant to be",
+        "fa": "بعضی چیزها قرار است اتفاق بیفتند",
+        "blank": {
+          "word": "things",
+          "options": [
+            "feel",
+            "things",
+            "sing",
+            "grow"
+          ]
+        }
+      },
+      {
+        "s": 82.06,
+        "e": 88.47,
+        "en": "Take my hand",
+        "fa": ". دست منو بگیر"
+      },
+      {
+        "s": 88.52,
+        "e": 96.06,
+        "en": "Take my whole life too",
+        "fa": "تمام عمرم را هم بگیر",
+        "blank": {
+          "word": "whole",
+          "options": [
+            "wish",
+            "laugh",
+            "whole",
+            "wake"
+          ]
+        }
+      },
+      {
+        "s": 96.11,
+        "e": 102.2,
+        "en": "For I can't help",
+        "fa": "چون نمی‌توانم جلوی خودم را بگیرم"
+      },
+      {
+        "s": 102.25,
+        "e": 110.25,
+        "en": "Falling in love with you",
+        "fa": "عاشق تو شدن"
+      },
+      {
+        "s": 110.54,
+        "e": 114.43,
+        "en": "Like a river flows",
+        "fa": "مثل رودخانه‌ای که جاری است",
+        "blank": {
+          "word": "river",
+          "options": [
+            "reason",
+            "river",
+            "meant",
+            "flows"
+          ]
+        }
+      },
+      {
+        "s": 114.48,
+        "e": 118.1,
+        "en": "Surely to the sea",
+        "fa": "مطمئناً به سمت دریا"
+      },
+      {
+        "s": 118.15,
+        "e": 121.54,
+        "en": "Darling, so it goes",
+        "fa": "عزیزم، قضیه این‌طور است",
+        "blank": {
+          "word": "Darling",
+          "options": [
+            "Season",
+            "Darling",
+            "Someone",
+            "Angel"
+          ]
+        }
+      },
+      {
+        "s": 121.59,
+        "e": 127.87,
+        "en": "Some things are meant to be",
+        "fa": "بعضی چیزها قرار است اتفاق بیفتند"
+      },
+      {
+        "s": 127.92,
+        "e": 135.92,
+        "en": "Take my hand",
+        "fa": ". دست منو بگیر"
+      },
+      {
+        "s": 136.38,
+        "e": 141.98,
+        "en": "Take my whole life too",
+        "fa": "تمام عمرم را هم بگیر",
+        "blank": {
+          "word": "whole",
+          "options": [
+            "minute",
+            "wise",
+            "warm",
+            "whole"
+          ]
+        }
+      },
+      {
+        "s": 142.03,
+        "e": 148.23,
+        "en": "For I can't help",
+        "fa": "چون نمی‌توانم جلوی خودم را بگیرم"
+      },
+      {
+        "s": 148.28,
+        "e": 156.28,
+        "en": "Falling in love with you",
+        "fa": "عاشق تو شدن",
+        "blank": {
+          "word": "Falling",
+          "options": [
+            "Night",
+            "Alone",
+            "Falling",
+            "Without"
+          ]
+        }
+      },
+      {
+        "s": 156.66,
+        "e": 162.38,
+        "en": "For I can't help",
+        "fa": "چون نمی‌توانم جلوی خودم را بگیرم"
+      },
+      {
+        "s": 162.43,
+        "e": 170.43,
+        "en": "Falling in love with you",
+        "fa": "عاشق تو شدن"
+      }
+    ]
+  },
+  {
+    "id": "song_all_of_me",
+    "title": "All of Me",
+    "artist": "John Legend",
+    "level": "A2",
+    "genre": "R&B",
+    "genreFa": "آراندبی",
+    "audioUrl": "music/song_all_of_me.mp3",
+    "coverUrl": "music/song_all_of_me.jpg",
+    "durationSec": 270.8,
+    "slang": [
+      {
+        "phrase": "all of me",
+        "meaningFa": "تمام وجودم",
+        "noteFa": "عبارت احساسی برای بیان تعهد کامل.",
+        "exampleEn": "'Cause all of me loves all of you"
+      },
+      {
+        "phrase": "for you",
+        "meaningFa": "برای تو / به خاطر تو",
+        "noteFa": "ترکیب پایه و پرکاربرد در مکالمات روزمره.",
+        "exampleEn": "It's ringing in my head for you"
+      },
+      {
+        "phrase": "smart mouth",
+        "meaningFa": "زبان‌دراز / حاضر‌جواب",
+        "noteFa": "اصطلاح غیررسمی برای کسی که شوخ‌طبعانه یا گستاخانه جواب می‌دهد.",
+        "exampleEn": "What would I do without your smart mouth?"
+      },
+      {
+        "phrase": "pin you down",
+        "meaningFa": "به چنگ آوردن / مجبور به تصمیم کردن",
+        "noteFa": "فعل عبارتی برای محدود کردن یا دقیق مشخص کردن نظر کسی.",
+        "exampleEn": "I can't pin you down"
+      }
+    ],
+    "lines": [
+      {
+        "s": 8.9,
+        "e": 12.87,
+        "en": "What would I do without your smart mouth?",
+        "fa": "بدون این زبان تیزت چیکار می‌کردم؟",
+        "blank": {
+          "word": "without",
+          "options": [
+            "always",
+            "beating",
+            "break",
+            "without"
+          ]
+        }
+      },
+      {
+        "s": 12.92,
+        "e": 16.54,
+        "en": "Drawing me in, and you kicking me out",
+        "fa": "من را جذب می‌کنی و بعد بیرون می‌اندازی"
+      },
+      {
+        "s": 16.59,
+        "e": 21.01,
+        "en": "You've got my head spinning, no kidding",
+        "fa": "واقعاً سرم گیج می‌رود، شوخی ندارم",
+        "blank": {
+          "word": "spinning",
+          "options": [
+            "hearts",
+            "kicking",
+            "danger",
+            "spinning"
+          ]
+        }
+      },
+      {
+        "s": 21.06,
+        "e": 24.17,
+        "en": "I can't pin you down",
+        "fa": "نمی‌توانم شما را متعهد کنم"
+      },
+      {
+        "s": 24.22,
+        "e": 27.78,
+        "en": "What's going on in that beautiful mind?",
+        "fa": "در آن ذهن زیبا چه می‌گذرد؟"
+      },
+      {
+        "s": 27.83,
+        "e": 31.9,
+        "en": "I'm on your magical mystery ride",
+        "fa": "من در سفر اسرارآمیز جادویی شما هستم",
+        "blank": {
+          "word": "magical",
+          "options": [
+            "minute",
+            "magical",
+            "sleep",
+            "mystery"
+          ]
+        }
+      },
+      {
+        "s": 31.95,
+        "e": 36.65,
+        "en": "And I'm so dizzy, don't know what hit me",
+        "fa": "و خیلی گیج هستم، نمی‌دانم چه بلایی سرم آمده است"
+      },
+      {
+        "s": 36.7,
+        "e": 39.96,
+        "en": "But I'll be alright",
+        "fa": "اما حالم خوب خواهد شد",
+        "blank": {
+          "word": "alright",
+          "options": [
+            "driver",
+            "crazy",
+            "perfect",
+            "alright"
+          ]
+        }
+      },
+      {
+        "s": 40.01,
+        "e": 43.49,
+        "en": "My head's underwater",
+        "fa": "سرم زیر آب است"
+      },
+      {
+        "s": 43.54,
+        "e": 47.55,
+        "en": "But I'm breathing fine",
+        "fa": "اما من خوب نفس می‌کشم"
+      },
+      {
+        "s": 47.6,
+        "e": 53.29,
+        "en": "You're crazy and I'm out of my mind",
+        "fa": "تو دیوانه‌ای و من عقل‌ام را از دست داده‌ام",
+        "blank": {
+          "word": "crazy",
+          "options": [
+            "hope",
+            "rhythm",
+            "mouth",
+            "crazy"
+          ]
+        }
+      },
+      {
+        "s": 53.34,
+        "e": 60.27,
+        "en": "'Cause all of me loves all of you",
+        "fa": "چون تمام وجود من عاشق تمام وجود شماست"
+      },
+      {
+        "s": 60.32,
+        "e": 64.12,
+        "en": "Love your curves and all your edges",
+        "fa": "عاشق منحنی‌ها و تمام زوایای بدنت باش",
+        "blank": {
+          "word": "curves",
+          "options": [
+            "singing",
+            "rhythm",
+            "curves",
+            "wait"
+          ]
+        }
+      },
+      {
+        "s": 64.17,
+        "e": 68.16,
+        "en": "All your perfect imperfections",
+        "fa": "همه نقص‌های بی‌نظیر شما"
+      },
+      {
+        "s": 68.21,
+        "e": 75.58,
+        "en": "Give your all to me, I'll give my all to you",
+        "fa": "همه چیزت را به من بده، من هم همه چیزم را به تو خواهم داد"
+      },
+      {
+        "s": 75.63,
+        "e": 79.27,
+        "en": "You're my end and my beginning",
+        "fa": "تو پایان و آغاز منی",
+        "blank": {
+          "word": "beginning",
+          "options": [
+            "outside",
+            "mystery",
+            "beginning",
+            "kicking"
+          ]
+        }
+      },
+      {
+        "s": 79.32,
+        "e": 83.18,
+        "en": "Even when I lose, I'm winning",
+        "fa": "حتی وقتی می‌بازم، برنده هستم"
+      },
+      {
+        "s": 83.23,
+        "e": 90.76,
+        "en": "'Cause I give you all of me",
+        "fa": "چون من همه‌چیزم را به تو می‌دهم",
+        "blank": {
+          "word": "give",
+          "options": [
+            "give",
+            "always",
+            "home",
+            "again"
+          ]
+        }
+      },
+      {
+        "s": 90.81,
+        "e": 98.81,
+        "en": "And you give me all of you, oh-oh",
+        "fa": "و تو تمام وجودت را به من می‌دهی، اوه-اوه"
+      },
+      {
+        "s": 100.44,
+        "e": 104.33,
+        "en": "How many times do I have to tell you",
+        "fa": "چند بار باید بهت بگم؟"
+      },
+      {
+        "s": 104.38,
+        "e": 107.95,
+        "en": "Even when you're crying, you're beautiful too?",
+        "fa": "حتی وقتی گریه می‌کنی هم زیبا هستی؟",
+        "blank": {
+          "word": "beautiful",
+          "options": [
+            "beautiful",
+            "spinning",
+            "stranger",
+            "winning"
+          ]
+        }
+      },
+      {
+        "s": 108.0,
+        "e": 111.83,
+        "en": "The world is beating you down",
+        "fa": "دنیا شما را زمین می‌زند"
+      },
+      {
+        "s": 111.88,
+        "e": 115.53,
+        "en": "I'm around through every mood",
+        "fa": "در هر حالتی کنارتم",
+        "blank": {
+          "word": "through",
+          "options": [
+            "again",
+            "beginning",
+            "through",
+            "behind"
+          ]
+        }
+      },
+      {
+        "s": 115.58,
+        "e": 119.1,
+        "en": "You're my downfall, you're my muse",
+        "fa": "تو باعث سقوط منی، تو الهام‌بخش منی"
+      },
+      {
+        "s": 119.15,
+        "e": 123.09,
+        "en": "My worst distraction, my rhythm and blues",
+        "fa": "بدترین عامل حواس‌پرتی من، ریتم و بلوز من"
+      },
+      {
+        "s": 123.14,
+        "e": 125.94,
+        "en": "I can't stop singing",
+        "fa": "نمی‌توانم آواز خواندن را متوقف کنم",
+        "blank": {
+          "word": "singing",
+          "options": [
+            "singing",
+            "dizzy",
+            "second",
+            "going"
+          ]
+        }
+      },
+      {
+        "s": 125.99,
+        "e": 131.7,
+        "en": "It's ringing in my head for you",
+        "fa": "به خاطر تو در سرم زنگ می‌خورد"
+      },
+      {
+        "s": 131.75,
+        "e": 135.06,
+        "en": "My head's underwater",
+        "fa": "سرم زیر آب است"
+      },
+      {
+        "s": 135.11,
+        "e": 139.14,
+        "en": "But I'm breathing fine",
+        "fa": "اما من خوب نفس می‌کشم",
+        "blank": {
+          "word": "breathing",
+          "options": [
+            "underwater",
+            "someone",
+            "showing",
+            "breathing"
+          ]
+        }
+      },
+      {
+        "s": 139.19,
+        "e": 145.0,
+        "en": "You're crazy, and I'm out of my mind",
+        "fa": "تو دیوانه‌ای و من عقل‌ام را از دست داده‌ام"
+      },
+      {
+        "s": 145.05,
+        "e": 151.77,
+        "en": "'Cause all of me loves all of you",
+        "fa": "چون تمام وجود من عاشق تمام وجود شماست",
+        "blank": {
+          "word": "loves",
+          "options": [
+            "danger",
+            "loves",
+            "rhythm",
+            "crazy"
+          ]
+        }
+      },
+      {
+        "s": 151.82,
+        "e": 155.57,
+        "en": "Love your curves and all your edges",
+        "fa": "عاشق منحنی‌ها و تمام زوایای بدنت باش"
+      },
+      {
+        "s": 155.62,
+        "e": 159.4,
+        "en": "All your perfect imperfections",
+        "fa": "همه نقص‌های بی‌نظیر شما"
+      },
+      {
+        "s": 159.45,
+        "e": 167.23,
+        "en": "Give your all to me, I'll give my all to you",
+        "fa": "همه چیزت را به من بده، من هم همه چیزم را به تو خواهم داد",
+        "blank": {
+          "word": "give",
+          "options": [
+            "mind",
+            "give",
+            "alone",
+            "winter"
+          ]
+        }
+      },
+      {
+        "s": 167.28,
+        "e": 170.59,
+        "en": "You're my end and my beginning",
+        "fa": "تو پایان و آغاز منی"
+      },
+      {
+        "s": 170.64,
+        "e": 174.63,
+        "en": "Even when I lose, I'm winning",
+        "fa": "حتی وقتی می‌بازم، برنده هستم",
+        "blank": {
+          "word": "winning",
+          "options": [
+            "winning",
+            "world",
+            "dream",
+            "through"
+          ]
+        }
+      },
+      {
+        "s": 174.68,
+        "e": 181.89,
+        "en": "'Cause I give you all of me",
+        "fa": "چون من همه‌چیزم را به تو می‌دهم"
+      },
+      {
+        "s": 181.94,
+        "e": 189.79,
+        "en": "And you give me all of you, oh-oh",
+        "fa": "و تو تمام وجودت را به من می‌دهی، اوه-اوه"
+      },
+      {
+        "s": 189.84,
+        "e": 192.94,
+        "en": "Give me all of you",
+        "fa": "همه وجودتان را به من بدهید",
+        "blank": {
+          "word": "Give",
+          "options": [
+            "Face",
+            "Give",
+            "Dizzy",
+            "Many"
+          ]
+        }
+      },
+      {
+        "s": 192.99,
+        "e": 200.34,
+        "en": "Cards on the table, we're both showing hearts",
+        "fa": "کارت‌ها روی میز است، هر دوی ما قلب‌ها را نشان می‌دهیم"
+      },
+      {
+        "s": 200.39,
+        "e": 206.0,
+        "en": "Risking it all, though it's hard",
+        "fa": "همه چیز را به خطر می‌اندازم، هرچند سخت است",
+        "blank": {
+          "word": "though",
+          "options": [
+            "hide",
+            "home",
+            "spinning",
+            "though"
+          ]
+        }
+      },
+      {
+        "s": 206.05,
+        "e": 212.49,
+        "en": "'Cause all of me loves all of you",
+        "fa": "چون تمام وجود من عاشق تمام وجود شماست"
+      },
+      {
+        "s": 212.54,
+        "e": 216.56,
+        "en": "Love your curves and all your edges",
+        "fa": "عاشق منحنی‌ها و تمام زوایای بدنت باش"
+      },
+      {
+        "s": 216.61,
+        "e": 220.48,
+        "en": "All your perfect imperfections",
+        "fa": "همه نقص‌های بی‌نظیر شما",
+        "blank": {
+          "word": "imperfections",
+          "options": [
+            "water",
+            "imperfections",
+            "breathing",
+            "something"
+          ]
+        }
+      },
+      {
+        "s": 220.53,
+        "e": 227.91,
+        "en": "Give your all to me, I'll give my all to you",
+        "fa": "همه چیزت را به من بده، من هم همه چیزم را به تو خواهم داد"
+      },
+      {
+        "s": 227.96,
+        "e": 231.6,
+        "en": "You're my end and my beginning",
+        "fa": "تو پایان و آغاز منی",
+        "blank": {
+          "word": "beginning",
+          "options": [
+            "stranger",
+            "winning",
+            "mystery",
+            "beginning"
+          ]
+        }
+      },
+      {
+        "s": 231.65,
+        "e": 235.4,
+        "en": "Even when I lose, I'm winning",
+        "fa": "حتی وقتی می‌بازم، برنده هستم"
+      },
+      {
+        "s": 235.45,
+        "e": 242.55,
+        "en": "'Cause I give you all of me",
+        "fa": "چون من همه‌چیزم را به تو می‌دهم"
+      },
+      {
+        "s": 242.6,
+        "e": 250.6,
+        "en": "And you give me all of you",
+        "fa": "و شما تمام وجودتان را به من می‌دهید",
+        "blank": {
+          "word": "give",
+          "options": [
+            "give",
+            "cry",
+            "before",
+            "worst"
+          ]
+        }
+      },
+      {
+        "s": 250.86,
+        "e": 258.05,
+        "en": "I give you all of me",
+        "fa": "تمام وجودم را به شما می‌دهم"
+      },
+      {
+        "s": 258.1,
+        "e": 266.1,
+        "en": "And you give me all of you, oh-oh",
+        "fa": "و تو تمام وجودت را به من می‌دهی، اوه-اوه"
+      }
+    ]
+  },
+  {
+    "id": "song_memories",
+    "title": "Memories",
+    "artist": "Maroon 5",
+    "level": "A2",
+    "genre": "Pop",
+    "genreFa": "پاپ",
+    "audioUrl": "music/song_memories.mp3",
+    "coverUrl": "music/song_memories.jpg",
+    "durationSec": 197.6,
+    "slang": [
+      {
+        "phrase": "bring back",
+        "meaningFa": "برگرداندن / زنده کردن (خاطرات)",
+        "noteFa": "فعل عبارتی پرکاربرد هم برای اشیا و هم برای یادآوری خاطرات.",
+        "exampleEn": "'Cause the drinks bring back all the memories"
+      },
+      {
+        "phrase": "been through",
+        "meaningFa": "از سر گذرانده‌ایم / تجربه کرده‌ایم",
+        "noteFa": "فعل عبارتی کلیدی برای سختی‌ها و تجربه‌های مشترک گذشته.",
+        "exampleEn": "Of everything we've been through"
+      },
+      {
+        "phrase": "stay the same",
+        "meaningFa": "ثابت ماندن / تغییر نکردن",
+        "noteFa": "کالوکیشن طبیعی برای حفظ وضعیت قبلی.",
+        "exampleEn": "When I believed in forever, and everything would stay the same"
+      },
+      {
+        "phrase": "reach out",
+        "meaningFa": "ارتباط برقرار کردن / دست دراز کردن برای کمک",
+        "noteFa": "فعل عبارتی بسیار رایج در مکالمات کاری و دوستانه.",
+        "exampleEn": "'Cause I can't reach out to call you, but I know I will one day, yeah"
+      }
+    ],
+    "lines": [
+      {
+        "s": 10.74,
+        "e": 12.81,
+        "en": "Here's to the ones that we got",
+        "fa": "به سلامتی کسانی که داریم",
+        "blank": {
+          "word": "ones",
+          "options": [
+            "hear",
+            "ones",
+            "before",
+            "hatred"
+          ]
+        }
+      },
+      {
+        "s": 12.86,
+        "e": 15.7,
+        "en": "Cheers to the wish you were here, but you're not",
+        "fa": "به سلامتی آرزویی که کاش اینجا بودی، اما نیستی"
+      },
+      {
+        "s": 15.75,
+        "e": 18.2,
+        "en": "'Cause the drinks bring back all the memories",
+        "fa": "چون نوشیدنی‌ها همه خاطرات را زنده می‌کنند",
+        "blank": {
+          "word": "memories",
+          "options": [
+            "remember",
+            "memories",
+            "always",
+            "outside"
+          ]
+        }
+      },
+      {
+        "s": 18.25,
+        "e": 20.85,
+        "en": "Of everything we've been through",
+        "fa": "از تمام اتفاقاتی که پشت سر گذاشتیم"
+      },
+      {
+        "s": 20.9,
+        "e": 23.31,
+        "en": "Toast to the ones here today",
+        "fa": "به سلامتی کسانی که امروز اینجا هستند",
+        "blank": {
+          "word": "today",
+          "options": [
+            "gold",
+            "road",
+            "make",
+            "today"
+          ]
+        }
+      },
+      {
+        "s": 23.36,
+        "e": 26.16,
+        "en": "Toast to the ones that we lost on the way",
+        "fa": "به سلامتی کسانی که در این مسیر از دست دادیم"
+      },
+      {
+        "s": 26.21,
+        "e": 28.72,
+        "en": "'Cause the drinks bring back all the memories",
+        "fa": "چون نوشیدنی‌ها همه خاطرات را زنده می‌کنند",
+        "blank": {
+          "word": "memories",
+          "options": [
+            "minute",
+            "memories",
+            "father",
+            "always"
+          ]
+        }
+      },
+      {
+        "s": 28.77,
+        "e": 32.69,
+        "en": "And the memories bring back, memories bring back you",
+        "fa": "و خاطرات برمی‌گردند، خاطرات تو را برمی‌گردانند"
+      },
+      {
+        "s": 32.74,
+        "e": 37.64,
+        "en": "There's a time that I remember, when I did not know no pain",
+        "fa": "زمانی را به یاد دارم که درد را نمی‌شناختم",
+        "blank": {
+          "word": "remember",
+          "options": [
+            "behind",
+            "shadow",
+            "mother",
+            "remember"
+          ]
+        }
+      },
+      {
+        "s": 37.69,
+        "e": 42.96,
+        "en": "When I believed in forever, and everything would stay the same",
+        "fa": "وقتی به ابدیت اعتقاد داشتم و فکر می‌کردم همه چیز همانطور باقی خواهد ماند"
+      },
+      {
+        "s": 43.01,
+        "e": 48.19,
+        "en": "Now my heart feel like December when somebody say your name",
+        "fa": "حالا وقتی کسی اسم تو را می‌گوید، قلبم مثل ماه دسامبر می‌شود",
+        "blank": {
+          "word": "December",
+          "options": [
+            "December",
+            "Everything",
+            "Sometimes",
+            "Winter"
+          ]
+        }
+      },
+      {
+        "s": 48.24,
+        "e": 53.87,
+        "en": "'Cause I can't reach out to call you, but I know I will one day, yeah",
+        "fa": "چون نمی‌تونم باهات تماس بگیرم، اما می‌دونم که یه روز این کار رو می‌کنم، آره"
+      },
+      {
+        "s": 53.92,
+        "e": 56.76,
+        "en": "Everybody hurts sometimes",
+        "fa": "همه گاهی اوقات درد می‌کشند",
+        "blank": {
+          "word": "sometimes",
+          "options": [
+            "powerful",
+            "forever",
+            "nothing",
+            "sometimes"
+          ]
+        }
+      },
+      {
+        "s": 56.81,
+        "e": 59.91,
+        "en": "Everybody hurts someday, ayy-ayy",
+        "fa": "همه یک روزی درد می‌کشند، آی-آی"
+      },
+      {
+        "s": 59.96,
+        "e": 62.21,
+        "en": "But everything gon' be alright",
+        "fa": "اما همه چیز درست می‌شود",
+        "blank": {
+          "word": "alright",
+          "options": [
+            "alright",
+            "smile",
+            "light",
+            "together"
+          ]
+        }
+      },
+      {
+        "s": 62.26,
+        "e": 64.9,
+        "en": "Go and raise a glass and say, ayy",
+        "fa": "بروید و جام‌تان را بالا ببرید و بگویید، آی"
+      },
+      {
+        "s": 64.95,
+        "e": 66.86,
+        "en": "Here's to the ones that we got",
+        "fa": "به سلامتی کسانی که داریم",
+        "blank": {
+          "word": "ones",
+          "options": [
+            "name",
+            "father",
+            "ones",
+            "anyone"
+          ]
+        }
+      },
+      {
+        "s": 66.91,
+        "e": 69.82,
+        "en": "Cheers to the wish you were here, but you're not",
+        "fa": "به سلامتی آرزویی که کاش اینجا بودی، اما نیستی"
+      },
+      {
+        "s": 69.87,
+        "e": 72.27,
+        "en": "'Cause the drinks bring back all the memories",
+        "fa": "چون نوشیدنی‌ها همه خاطرات را زنده می‌کنند",
+        "blank": {
+          "word": "memories",
+          "options": [
+            "memories",
+            "stranger",
+            "alright",
+            "always"
+          ]
+        }
+      },
+      {
+        "s": 72.32,
+        "e": 75.04,
+        "en": "Of everything we've been through",
+        "fa": "از تمام اتفاقاتی که پشت سر گذاشتیم"
+      },
+      {
+        "s": 75.09,
+        "e": 77.48,
+        "en": "Toast to the ones here today",
+        "fa": "به سلامتی کسانی که امروز اینجا هستند",
+        "blank": {
+          "word": "today",
+          "options": [
+            "today",
+            "dark",
+            "paper",
+            "sister"
+          ]
+        }
+      },
+      {
+        "s": 77.53,
+        "e": 80.37,
+        "en": "Toast to the ones that we lost on the way",
+        "fa": "به سلامتی کسانی که در این مسیر از دست دادیم"
+      },
+      {
+        "s": 80.42,
+        "e": 82.72,
+        "en": "'Cause the drinks bring back all the memories",
+        "fa": "چون نوشیدنی‌ها همه خاطرات را زنده می‌کنند",
+        "blank": {
+          "word": "memories",
+          "options": [
+            "friend",
+            "memories",
+            "everyone",
+            "believed"
+          ]
+        }
+      },
+      {
+        "s": 82.77,
+        "e": 86.94,
+        "en": "And the memories bring back, memories bring back you",
+        "fa": "و خاطرات برمی‌گردند، خاطرات تو را برمی‌گردانند"
+      },
+      {
+        "s": 86.99,
+        "e": 89.05,
+        "en": "Doo-doo, doo-doo-doo",
+        "fa": "دو-دو، دو-دو-دو"
+      },
+      {
+        "s": 89.1,
+        "e": 91.66,
+        "en": "Doo-doo-doo, doo-doo-doo",
+        "fa": "دو-دو-دو، دو-دو-دو"
+      },
+      {
+        "s": 91.71,
+        "e": 94.17,
+        "en": "Doo-doo-doo, doo-doo",
+        "fa": "دو-دو-دو، دو-دو"
+      },
+      {
+        "s": 94.22,
+        "e": 97.97,
+        "en": "Memories bring back, memories bring back you",
+        "fa": "خاطرات برمی‌گردند، خاطرات تو را برمی‌گردانند",
+        "blank": {
+          "word": "memories",
+          "options": [
+            "silver",
+            "through",
+            "something",
+            "memories"
+          ]
+        }
+      },
+      {
+        "s": 98.02,
+        "e": 102.55,
+        "en": "There's a time that I remember when I never felt so lost",
+        "fa": "زمانی را به یاد دارم که هرگز اینقدر احساس گم‌گشتگی نمی‌کردم"
+      },
+      {
+        "s": 102.6,
+        "e": 108.24,
+        "en": "When I felt all of the hatred was too powerful to stop (ooh, yeah)",
+        "fa": "وقتی احساس کردم تمام نفرت خیلی قوی‌تر از آن است که بتوان آن را متوقف کرد (اوه، آره)",
+        "blank": {
+          "word": "powerful",
+          "options": [
+            "powerful",
+            "sometimes",
+            "second",
+            "believed"
+          ]
+        }
+      },
+      {
+        "s": 108.29,
+        "e": 113.41,
+        "en": "Now my heart feel like an ember and it's lighting up the dark",
+        "fa": "حالا قلبم مثل یک آتش زنده است و تاریکی را روشن می‌کند"
+      },
+      {
+        "s": 113.46,
+        "e": 119.41,
+        "en": "I'll carry these torches for ya and you know I'll never drop, yeah",
+        "fa": "من این مشعل‌ها رو برای تو حمل می‌کنم و می‌دونی که هیچ‌وقت ولشون نمی‌کنم، آره",
+        "blank": {
+          "word": "torches",
+          "options": [
+            "drinks",
+            "shadow",
+            "better",
+            "torches"
+          ]
+        }
+      },
+      {
+        "s": 119.46,
+        "e": 122.09,
+        "en": "Everybody hurts sometimes",
+        "fa": "همه گاهی اوقات درد می‌کشند"
+      },
+      {
+        "s": 122.14,
+        "e": 125.06,
+        "en": "Everybody hurts someday, ayy-ayy",
+        "fa": "همه یک روزی درد می‌کشند، آی-آی",
+        "blank": {
+          "word": "someday",
+          "options": [
+            "someday",
+            "heart",
+            "sleep",
+            "alone"
+          ]
+        }
+      },
+      {
+        "s": 125.11,
+        "e": 127.02,
+        "en": "But everything gon' be alright",
+        "fa": "اما همه چیز درست می‌شود"
+      },
+      {
+        "s": 127.07,
+        "e": 129.56,
+        "en": "Go and raise a glass and say, ayy",
+        "fa": "بروید و جام‌تان را بالا ببرید و بگویید، آی",
+        "blank": {
+          "word": "glass",
+          "options": [
+            "matter",
+            "apart",
+            "take",
+            "glass"
+          ]
+        }
+      },
+      {
+        "s": 129.61,
+        "e": 131.97,
+        "en": "Here's to the ones that we got (oh-oh)",
+        "fa": "به سلامتی کسانی که داریم (اوه-اوه)"
+      },
+      {
+        "s": 132.02,
+        "e": 134.69,
+        "en": "Cheers to the wish you were here, but you're not",
+        "fa": "به سلامتی آرزویی که کاش اینجا بودی، اما نیستی",
+        "blank": {
+          "word": "Cheers",
+          "options": [
+            "Remember",
+            "Lighting",
+            "Wind",
+            "Cheers"
+          ]
+        }
+      },
+      {
+        "s": 134.74,
+        "e": 137.09,
+        "en": "'Cause the drinks bring back all the memories",
+        "fa": "چون نوشیدنی‌ها همه خاطرات را زنده می‌کنند"
+      },
+      {
+        "s": 137.14,
+        "e": 139.76,
+        "en": "Of everything we've been through (no, no)",
+        "fa": "از همه چیزهایی که پشت سر گذاشتیم (نه، نه)",
+        "blank": {
+          "word": "through",
+          "options": [
+            "nothing",
+            "heaven",
+            "through",
+            "father"
+          ]
+        }
+      },
+      {
+        "s": 139.81,
+        "e": 142.61,
+        "en": "Toast to the ones here today (ayy)",
+        "fa": "به سلامتی کسانی که امروز اینجا هستند (آی)"
+      },
+      {
+        "s": 142.66,
+        "e": 145.33,
+        "en": "Toast to the ones that we lost on the way",
+        "fa": "به سلامتی کسانی که در این مسیر از دست دادیم",
+        "blank": {
+          "word": "Toast",
+          "options": [
+            "Toast",
+            "Heaven",
+            "Stop",
+            "Time"
+          ]
+        }
+      },
+      {
+        "s": 145.38,
+        "e": 147.68,
+        "en": "'Cause the drinks bring back all the memories (ayy)",
+        "fa": "چون نوشیدنی‌ها همه خاطرات را برمی‌گردانند (آی)"
+      },
+      {
+        "s": 147.73,
+        "e": 151.41,
+        "en": "And the memories bring back, memories bring back you",
+        "fa": "و خاطرات برمی‌گردند، خاطرات تو را برمی‌گردانند",
+        "blank": {
+          "word": "bring",
+          "options": [
+            "nothing",
+            "heart",
+            "drop",
+            "bring"
+          ]
+        }
+      },
+      {
+        "s": 151.46,
+        "e": 153.6,
+        "en": "Doo-doo, doo-doo-doo",
+        "fa": "دو-دو، دو-دو-دو"
+      },
+      {
+        "s": 153.65,
+        "e": 156.14,
+        "en": "Doo-doo-doo, doo-doo-doo",
+        "fa": "دو-دو-دو، دو-دو-دو"
+      },
+      {
+        "s": 156.19,
+        "e": 158.77,
+        "en": "Doo-doo-doo, doo-doo",
+        "fa": "دو-دو-دو، دو-دو"
+      },
+      {
+        "s": 158.82,
+        "e": 162.31,
+        "en": "Memories bring back, memories bring back you",
+        "fa": "خاطرات برمی‌گردند، خاطرات تو را برمی‌گردانند"
+      },
+      {
+        "s": 162.36,
+        "e": 164.52,
+        "en": "Doo-doo, doo-doo-doo",
+        "fa": "دو-دو، دو-دو-دو"
+      },
+      {
+        "s": 164.57,
+        "e": 167.1,
+        "en": "Doo-doo-doo, doo-doo-doo",
+        "fa": "دو-دو-دو، دو-دو-دو"
+      },
+      {
+        "s": 167.15,
+        "e": 169.61,
+        "en": "Doo-doo-doo, doo-doo (ooh, yeah)",
+        "fa": "دو-دو-دو، دو-دو (اوه، آره)"
+      },
+      {
+        "s": 169.66,
+        "e": 173.05,
+        "en": "Memories bring back, memories bring back you",
+        "fa": "خاطرات برمی‌گردند، خاطرات تو را برمی‌گردانند",
+        "blank": {
+          "word": "memories",
+          "options": [
+            "memories",
+            "better",
+            "mother",
+            "together"
+          ]
+        }
+      },
+      {
+        "s": 173.1,
+        "e": 176.02,
+        "en": "Yeah, yeah, yeah",
+        "fa": "آره، آره آره."
+      },
+      {
+        "s": 176.07,
+        "e": 179.68,
+        "en": "Yeah, yeah, yeah, yeah, yeah, no, no",
+        "fa": "آره، آره، آره، آره، آره، نه، نه"
+      },
+      {
+        "s": 179.73,
+        "e": 187.73,
+        "en": "Memories bring back, memories bring back you",
+        "fa": "خاطرات برمی‌گردند، خاطرات تو را برمی‌گردانند"
+      }
+    ]
+  },
+  {
+    "id": "song_someone_like_you",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "level": "B1",
+    "genre": "Ballad",
+    "genreFa": "بالاد",
+    "audioUrl": "music/song_someone_like_you.mp3",
+    "coverUrl": "music/song_someone_like_you.jpg",
+    "durationSec": 284.0,
+    "slang": [
+      {
+        "phrase": "never mind",
+        "meaningFa": "مهم نیست / بی‌خیال",
+        "noteFa": "عبارت روزمره برای رد کردن یک موضوع یا دلداری دادن.",
+        "exampleEn": "Never mind, I'll find someone like you"
+      },
+      {
+        "phrase": "in love",
+        "meaningFa": "عاشق / دلباخته",
+        "noteFa": "ترکیب پرکاربرد با حرف اضافه in برای توصیف وضعیت عاشقی.",
+        "exampleEn": "Sometimes it lasts in love, but sometimes it hurts instead"
+      },
+      {
+        "phrase": "for you",
+        "meaningFa": "برای تو / به خاطر تو",
+        "noteFa": "ترکیب پایه و پرکاربرد در مکالمات روزمره.",
+        "exampleEn": "I wish nothing but the best for you, too"
+      }
+    ],
+    "lines": [
+      {
+        "s": 10.97,
+        "e": 17.77,
+        "en": "I heard that you're settled down",
+        "fa": "شنیدم که شما ساکن شده‌اید",
+        "blank": {
+          "word": "settled",
+          "options": [
+            "forget",
+            "alone",
+            "settled",
+            "light"
+          ]
+        }
+      },
+      {
+        "s": 17.82,
+        "e": 25.82,
+        "en": "That you found a girl and you're married now",
+        "fa": "اینکه دختری پیدا کردی و حالا ازدواج کرده‌ای"
+      },
+      {
+        "s": 26.17,
+        "e": 32.34,
+        "en": "I heard that your dreams came true",
+        "fa": "شنیدم که رویاهای شما به واقعیت پیوسته‌اند",
+        "blank": {
+          "word": "dreams",
+          "options": [
+            "hate",
+            "heard",
+            "name",
+            "dreams"
+          ]
+        }
+      },
+      {
+        "s": 32.39,
+        "e": 39.62,
+        "en": "Guess she gave you things I didn't give to you",
+        "fa": "فکر کنم چیزهایی بهت داده که من بهت ندادم"
+      },
+      {
+        "s": 39.67,
+        "e": 46.31,
+        "en": "Old friend, why are you so shy?",
+        "fa": "دوست قدیمی، چرا اینقدر خجالتی هستی؟"
+      },
+      {
+        "s": 46.36,
+        "e": 53.79,
+        "en": "Ain't like you to hold back or hide from the light",
+        "fa": "شبیه تو نیست که خودت را عقب نگه داری یا از نور پنهان کنی",
+        "blank": {
+          "word": "light",
+          "options": [
+            "forget",
+            "gold",
+            "water",
+            "light"
+          ]
+        }
+      },
+      {
+        "s": 53.84,
+        "e": 57.4,
+        "en": "I hate to turn up out of the blue, uninvited",
+        "fa": "از اینکه ناگهان و بدون دعوت بیایم، متنفرم."
+      },
+      {
+        "s": 57.45,
+        "e": 61.16,
+        "en": "But I couldn't stay away, I couldn't fight it",
+        "fa": "اما نمی‌توانستم دور بمانم، نمی‌توانستم با آن بجنگم",
+        "blank": {
+          "word": "fight",
+          "options": [
+            "fight",
+            "gold",
+            "shadow",
+            "through"
+          ]
+        }
+      },
+      {
+        "s": 61.21,
+        "e": 63.34,
+        "en": "I had hoped you'd see my face",
+        "fa": "امیدوار بودم که چهره‌ام را ببینید"
+      },
+      {
+        "s": 63.39,
+        "e": 70.5,
+        "en": "And that you'd be reminded that for me, it isn't over",
+        "fa": "و اینکه به شما یادآوری شود که برای من، همه چیز تمام نشده است"
+      },
+      {
+        "s": 70.55,
+        "e": 76.65,
+        "en": "Never mind, I'll find someone like you",
+        "fa": "اشکالی ندارد، من کسی مثل تو را پیدا خواهم کرد",
+        "blank": {
+          "word": "someone",
+          "options": [
+            "someone",
+            "always",
+            "moment",
+            "bound"
+          ]
+        }
+      },
+      {
+        "s": 76.7,
+        "e": 83.59,
+        "en": "I wish nothing but the best for you, too",
+        "fa": "من هم برای شما آرزوی بهترین‌ها را دارم"
+      },
+      {
+        "s": 83.64,
+        "e": 87.24,
+        "en": "Don't forget me, I beg",
+        "fa": "لطفاً منو فراموش نکنید",
+        "blank": {
+          "word": "forget",
+          "options": [
+            "name",
+            "again",
+            "high",
+            "forget"
+          ]
+        }
+      },
+      {
+        "s": 87.29,
+        "e": 90.77,
+        "en": "I'll remember, you said",
+        "fa": "به یاد خواهم داشت، شما گفتید"
+      },
+      {
+        "s": 90.82,
+        "e": 97.62,
+        "en": "Sometimes it lasts in love, but sometimes it hurts instead",
+        "fa": "گاهی اوقات به عشق ختم می‌شود، اما گاهی اوقات به جای آن درد ایجاد می‌کند"
+      },
+      {
+        "s": 97.67,
+        "e": 105.67,
+        "en": "Sometimes it lasts in love, but sometimes it hurts instead",
+        "fa": "گاهی اوقات به عشق ختم می‌شود، اما گاهی اوقات به جای آن درد ایجاد می‌کند",
+        "blank": {
+          "word": "sometimes",
+          "options": [
+            "forever",
+            "sometimes",
+            "through",
+            "something"
+          ]
+        }
+      },
+      {
+        "s": 108.06,
+        "e": 113.92,
+        "en": "You know how the time flies",
+        "fa": "می‌دانید که زمان چقدر سریع می‌گذرد"
+      },
+      {
+        "s": 113.97,
+        "e": 120.98,
+        "en": "Only yesterday was the time of our lives",
+        "fa": "تا دیروز، بهترین دوران زندگی ما بود",
+        "blank": {
+          "word": "yesterday",
+          "options": [
+            "outside",
+            "yesterday",
+            "through",
+            "nothing"
+          ]
+        }
+      },
+      {
+        "s": 121.03,
+        "e": 128.11,
+        "en": "We were born and raised in a summer haze",
+        "fa": "ما در مه تابستانی متولد و بزرگ شدیم"
+      },
+      {
+        "s": 128.16,
+        "e": 135.79,
+        "en": "Bound by the surprise of our glory days",
+        "fa": "محبوس در شگفتی روزهای باشکوه ما"
+      },
+      {
+        "s": 135.84,
+        "e": 139.19,
+        "en": "I hate to turn up out of the blue, uninvited",
+        "fa": "از اینکه ناگهان و بدون دعوت بیایم، متنفرم.",
+        "blank": {
+          "word": "uninvited",
+          "options": [
+            "compares",
+            "stranger",
+            "uninvited",
+            "everything"
+          ]
+        }
+      },
+      {
+        "s": 139.24,
+        "e": 142.91,
+        "en": "But I couldn't stay away, I couldn't fight it",
+        "fa": "اما نمی‌توانستم دور بمانم، نمی‌توانستم با آن بجنگم"
+      },
+      {
+        "s": 142.96,
+        "e": 145.26,
+        "en": "I had hoped you'd see my face",
+        "fa": "امیدوار بودم که چهره‌ام را ببینید",
+        "blank": {
+          "word": "hoped",
+          "options": [
+            "slow",
+            "hoped",
+            "made",
+            "fade"
+          ]
+        }
+      },
+      {
+        "s": 145.31,
+        "e": 153.31,
+        "en": "And that you'd be reminded that for me, it isn't over",
+        "fa": "و اینکه به شما یادآوری شود که برای من، همه چیز تمام نشده است"
+      },
+      {
+        "s": 153.61,
+        "e": 159.88,
+        "en": "Never mind, I'll find someone like you",
+        "fa": "اشکالی ندارد، من کسی مثل تو را پیدا خواهم کرد"
+      },
+      {
+        "s": 159.93,
+        "e": 167.28,
+        "en": "I wish nothing but the best for you, too",
+        "fa": "من هم برای شما آرزوی بهترین‌ها را دارم",
+        "blank": {
+          "word": "nothing",
+          "options": [
+            "nothing",
+            "sleep",
+            "reminded",
+            "found"
+          ]
+        }
+      },
+      {
+        "s": 167.33,
+        "e": 170.79,
+        "en": "Don't forget me, I beg",
+        "fa": "لطفاً منو فراموش نکنید"
+      },
+      {
+        "s": 170.84,
+        "e": 173.95,
+        "en": "I'll remember, you said",
+        "fa": "به یاد خواهم داشت، شما گفتید",
+        "blank": {
+          "word": "remember",
+          "options": [
+            "minute",
+            "sometimes",
+            "always",
+            "remember"
+          ]
+        }
+      },
+      {
+        "s": 174.0,
+        "e": 181.84,
+        "en": "Sometimes it lasts in love, but sometimes it hurts instead",
+        "fa": "گاهی اوقات به عشق ختم می‌شود، اما گاهی اوقات به جای آن درد ایجاد می‌کند"
+      },
+      {
+        "s": 181.89,
+        "e": 185.73,
+        "en": "Nothing compares, no worries or cares",
+        "fa": "هیچ‌چیز قابل مقایسه نیست، هیچ نگرانی یا دغدغه‌ای وجود ندارد"
+      },
+      {
+        "s": 185.78,
+        "e": 189.41,
+        "en": "Regrets and mistakes, they're memories made",
+        "fa": "پشیمانی‌ها و اشتباهات، خاطراتی هستند که ساخته شده‌اند",
+        "blank": {
+          "word": "mistakes",
+          "options": [
+            "forget",
+            "mistakes",
+            "nothing",
+            "raised"
+          ]
+        }
+      },
+      {
+        "s": 189.46,
+        "e": 197.46,
+        "en": "Who would have known how bittersweet this would taste?",
+        "fa": "چه کسی می‌دانست که طعم این اتفاق چقدر شیرین و تلخ خواهد بود؟"
+      },
+      {
+        "s": 200.81,
+        "e": 207.09,
+        "en": "Never mind, I'll find someone like you",
+        "fa": "اشکالی ندارد، من کسی مثل تو را پیدا خواهم کرد",
+        "blank": {
+          "word": "someone",
+          "options": [
+            "found",
+            "someone",
+            "sometimes",
+            "winter"
+          ]
+        }
+      },
+      {
+        "s": 207.14,
+        "e": 213.8,
+        "en": "I wish nothing but the best for you",
+        "fa": "جز بهترین‌ها برای شما آرزو نمی‌کنم"
+      },
+      {
+        "s": 213.85,
+        "e": 217.42,
+        "en": "Don't forget me, I beg",
+        "fa": "لطفاً منو فراموش نکنید"
+      },
+      {
+        "s": 217.47,
+        "e": 221.15,
+        "en": "I'll remember, you said",
+        "fa": "به یاد خواهم داشت، شما گفتید",
+        "blank": {
+          "word": "remember",
+          "options": [
+            "instead",
+            "always",
+            "mother",
+            "remember"
+          ]
+        }
+      },
+      {
+        "s": 221.2,
+        "e": 229.04,
+        "en": "Sometimes it lasts in love, but sometimes it hurts instead",
+        "fa": "گاهی اوقات به عشق ختم می‌شود، اما گاهی اوقات به جای آن درد ایجاد می‌کند"
+      },
+      {
+        "s": 229.09,
+        "e": 235.56,
+        "en": "Never mind, I'll find someone like you",
+        "fa": "اشکالی ندارد، من کسی مثل تو را پیدا خواهم کرد",
+        "blank": {
+          "word": "someone",
+          "options": [
+            "memories",
+            "someone",
+            "alone",
+            "shadow"
+          ]
+        }
+      },
+      {
+        "s": 235.61,
+        "e": 242.65,
+        "en": "I wish nothing but the best for you, too",
+        "fa": "من هم برای شما آرزوی بهترین‌ها را دارم"
+      },
+      {
+        "s": 242.7,
+        "e": 245.92,
+        "en": "Don't forget me, I beg",
+        "fa": "لطفاً منو فراموش نکنید"
+      },
+      {
+        "s": 245.97,
+        "e": 249.3,
+        "en": "I'll remember, you said",
+        "fa": "به یاد خواهم داشت، شما گفتید",
+        "blank": {
+          "word": "remember",
+          "options": [
+            "remember",
+            "shadow",
+            "together",
+            "everyone"
+          ]
+        }
+      },
+      {
+        "s": 249.35,
+        "e": 256.65,
+        "en": "Sometimes it lasts in love, but sometimes it hurts instead",
+        "fa": "گاهی اوقات به عشق ختم می‌شود، اما گاهی اوقات به جای آن درد ایجاد می‌کند"
+      },
+      {
+        "s": 256.7,
+        "e": 264.7,
+        "en": "Sometimes it lasts in love, but sometimes it hurts instead...",
+        "fa": "گاهی اوقات به عشق ختم می‌شود، اما گاهی اوقات به جای آن درد ایجاد می‌کند..."
+      }
+    ]
+  },
+  {
+    "id": "song_let_her_go",
+    "title": "Let Her Go",
+    "artist": "Passenger",
+    "level": "B1",
+    "genre": "Indie Folk",
+    "genreFa": "ایندی",
+    "audioUrl": "music/song_let_her_go.mp3",
+    "coverUrl": "music/song_let_her_go.jpg",
+    "durationSec": 252.8,
+    "slang": [
+      {
+        "phrase": "let her go",
+        "meaningFa": "رهایش کردن / از دست دادن",
+        "noteFa": "به معنی پذیرفتن جدایی یا متوقف کردن تلاش برای نگه داشتن کسی.",
+        "exampleEn": "Only know you love her when you let her go"
+      },
+      {
+        "phrase": "only know",
+        "meaningFa": "فقط وقتی قدرش را می‌دانی که...",
+        "noteFa": "ساختار تاکیدی برای بیان حسرت و قدردانی دیرهنگام.",
+        "exampleEn": "Only know you love her when you let her go"
+      },
+      {
+        "phrase": "in the dark",
+        "meaningFa": "در تاریکی / بی‌خبر",
+        "noteFa": "هم معنای واقعی دارد و هم اصطلاحی به معنی بی‌اطلاع بودن.",
+        "exampleEn": "Staring at the ceiling in the dark"
+      }
+    ],
+    "lines": [
+      {
+        "s": 26.41,
+        "e": 29.82,
+        "en": "Well, you only need the light when it's burning low",
+        "fa": "خب، شما فقط وقتی به نور نیاز دارید که کم‌نور شده باشد",
+        "blank": {
+          "word": "burning",
+          "options": [
+            "laugh",
+            "burning",
+            "friend",
+            "someone"
+          ]
+        }
+      },
+      {
+        "s": 29.87,
+        "e": 33.28,
+        "en": "Only miss the sun when it starts to snow",
+        "fa": "فقط وقتی دلم برای خورشید تنگ می‌شود که برف شروع به باریدن کند"
+      },
+      {
+        "s": 33.33,
+        "e": 39.43,
+        "en": "Only know you love her when you let her go",
+        "fa": "فقط وقتی می‌فهمی دوستش داری که اجازه می‌دهی برود",
+        "blank": {
+          "word": "know",
+          "options": [
+            "reason",
+            "season",
+            "minute",
+            "know"
+          ]
+        }
+      },
+      {
+        "s": 39.48,
+        "e": 42.66,
+        "en": "Only know you've been high when you're feeling low",
+        "fa": "فقط وقتی حالتان بد است متوجه می‌شوید که قبلاً حالتان خوب بوده است"
+      },
+      {
+        "s": 42.71,
+        "e": 46.09,
+        "en": "Only hate the road when you're missing home",
+        "fa": "فقط وقتی دلتنگ خانه هستی از جاده متنفر باش",
+        "blank": {
+          "word": "missing",
+          "options": [
+            "around",
+            "moment",
+            "missing",
+            "ceiling"
+          ]
+        }
+      },
+      {
+        "s": 46.14,
+        "e": 52.27,
+        "en": "Only know you love her when you let her go",
+        "fa": "فقط وقتی می‌فهمی دوستش داری که اجازه می‌دهی برود"
+      },
+      {
+        "s": 52.32,
+        "e": 60.32,
+        "en": "And you let her go",
+        "fa": "و شما گذاشتید برود"
+      },
+      {
+        "s": 65.72,
+        "e": 68.31,
+        "en": "Staring at the bottom of your glass",
+        "fa": "به ته لیوان‌تان خیره شده‌اید",
+        "blank": {
+          "word": "bottom",
+          "options": [
+            "someone",
+            "feel",
+            "before",
+            "bottom"
+          ]
+        }
+      },
+      {
+        "s": 68.36,
+        "e": 71.41,
+        "en": "Hoping one day you'll make a dream last",
+        "fa": "به این امید که روزی رویایی را جاودانه کنی"
+      },
+      {
+        "s": 71.46,
+        "e": 78.2,
+        "en": "But dreams come slow, and they go so fast",
+        "fa": "اما رویاها آهسته می‌آیند و خیلی سریع می‌روند",
+        "blank": {
+          "word": "dreams",
+          "options": [
+            "silver",
+            "dreams",
+            "hold",
+            "around"
+          ]
+        }
+      },
+      {
+        "s": 78.25,
+        "e": 80.76,
+        "en": "You see her when you close your eyes",
+        "fa": "وقتی چشمانتان را می‌بندید، او را می‌بینید"
+      },
+      {
+        "s": 80.81,
+        "e": 83.92,
+        "en": "Maybe one day, you'll understand why",
+        "fa": "شاید یک روز، دلیلش را بفهمید",
+        "blank": {
+          "word": "understand",
+          "options": [
+            "understand",
+            "everything",
+            "something",
+            "stranger"
+          ]
+        }
+      },
+      {
+        "s": 83.97,
+        "e": 90.07,
+        "en": "Everything you touch surely dies",
+        "fa": "مطمئناً هر چیزی که لمس کنی می‌میرد"
+      },
+      {
+        "s": 90.12,
+        "e": 93.54,
+        "en": "But you only need the light when it's burning low",
+        "fa": "اما شما فقط وقتی به نور نیاز دارید که کم‌نور شده باشد",
+        "blank": {
+          "word": "burning",
+          "options": [
+            "mother",
+            "burning",
+            "heart",
+            "shadow"
+          ]
+        }
+      },
+      {
+        "s": 93.59,
+        "e": 96.78,
+        "en": "Only miss the sun when it starts to snow",
+        "fa": "فقط وقتی دلم برای خورشید تنگ می‌شود که برف شروع به باریدن کند"
+      },
+      {
+        "s": 96.83,
+        "e": 102.87,
+        "en": "Only know you love her when you let her go",
+        "fa": "فقط وقتی می‌فهمی دوستش داری که اجازه می‌دهی برود"
+      },
+      {
+        "s": 102.92,
+        "e": 106.22,
+        "en": "Only know you've been high when you're feeling low",
+        "fa": "فقط وقتی حالتان بد است متوجه می‌شوید که قبلاً حالتان خوب بوده است",
+        "blank": {
+          "word": "feeling",
+          "options": [
+            "dream",
+            "feeling",
+            "matter",
+            "paper"
+          ]
+        }
+      },
+      {
+        "s": 106.27,
+        "e": 109.64,
+        "en": "Only hate the road when you're missing home",
+        "fa": "فقط وقتی دلتنگ خانه هستی از جاده متنفر باش"
+      },
+      {
+        "s": 109.69,
+        "e": 116.35,
+        "en": "Only know you love her when you let her go",
+        "fa": "فقط وقتی می‌فهمی دوستش داری که اجازه می‌دهی برود",
+        "blank": {
+          "word": "know",
+          "options": [
+            "apart",
+            "miss",
+            "rise",
+            "know"
+          ]
+        }
+      },
+      {
+        "s": 116.4,
+        "e": 119.26,
+        "en": "Staring at the ceiling in the dark",
+        "fa": "در تاریکی به سقف خیره شدن"
+      },
+      {
+        "s": 119.31,
+        "e": 122.27,
+        "en": "Same old empty feeling in your heart",
+        "fa": "همان احساس پوچی قدیمی در قلبتان",
+        "blank": {
+          "word": "feeling",
+          "options": [
+            "feeling",
+            "burning",
+            "outside",
+            "sister"
+          ]
+        }
+      },
+      {
+        "s": 122.32,
+        "e": 129.17,
+        "en": "'Cause love comes slow, and it goes so fast",
+        "fa": "چون عشق آهسته می‌آید و خیلی سریع می‌رود"
+      },
+      {
+        "s": 129.22,
+        "e": 131.75,
+        "en": "Well, you see her when you fall asleep",
+        "fa": "خب، وقتی خوابت می‌بره اونو می‌بینی",
+        "blank": {
+          "word": "asleep",
+          "options": [
+            "make",
+            "heaven",
+            "asleep",
+            "bottom"
+          ]
+        }
+      },
+      {
+        "s": 131.8,
+        "e": 134.64,
+        "en": "But never to touch and never to keep",
+        "fa": "اما هرگز لمس نکن و هرگز نگه ندار"
+      },
+      {
+        "s": 134.69,
+        "e": 141.31,
+        "en": "'Cause you loved her too much, and you dived too deep",
+        "fa": "چون خیلی دوستش داشتی و خیلی عمیق فرو رفتی",
+        "blank": {
+          "word": "loved",
+          "options": [
+            "loved",
+            "hoping",
+            "mother",
+            "know"
+          ]
+        }
+      },
+      {
+        "s": 141.36,
+        "e": 144.51,
+        "en": "Well, you only need the light when it's burning low",
+        "fa": "خب، شما فقط وقتی به نور نیاز دارید که کم‌نور شده باشد"
+      },
+      {
+        "s": 144.56,
+        "e": 147.79,
+        "en": "Only miss the sun when it starts to snow",
+        "fa": "فقط وقتی دلم برای خورشید تنگ می‌شود که برف شروع به باریدن کند",
+        "blank": {
+          "word": "starts",
+          "options": [
+            "starts",
+            "someone",
+            "heal",
+            "again"
+          ]
+        }
+      },
+      {
+        "s": 147.84,
+        "e": 153.86,
+        "en": "Only know you love her when you let her go",
+        "fa": "فقط وقتی می‌فهمی دوستش داری که اجازه می‌دهی برود"
+      },
+      {
+        "s": 153.91,
+        "e": 157.32,
+        "en": "Only know you've been high when you're feeling low",
+        "fa": "فقط وقتی حالتان بد است متوجه می‌شوید که قبلاً حالتان خوب بوده است",
+        "blank": {
+          "word": "feeling",
+          "options": [
+            "someone",
+            "feeling",
+            "memory",
+            "behind"
+          ]
+        }
+      },
+      {
+        "s": 157.37,
+        "e": 160.66,
+        "en": "Only hate the road when you're missing home",
+        "fa": "فقط وقتی دلتنگ خانه هستی از جاده متنفر باش"
+      },
+      {
+        "s": 160.71,
+        "e": 166.57,
+        "en": "Only know you love her when you let her go",
+        "fa": "فقط وقتی می‌فهمی دوستش داری که اجازه می‌دهی برود"
+      },
+      {
+        "s": 166.62,
+        "e": 168.99,
+        "en": "And you let her go",
+        "fa": "و شما گذاشتید برود"
+      },
+      {
+        "s": 169.04,
+        "e": 172.99,
+        "en": "Oh, oh, mm, oh",
+        "fa": "اوه، اوه،‌ مم، اوه"
+      },
+      {
+        "s": 173.04,
+        "e": 175.26,
+        "en": "And you let her go",
+        "fa": "و شما گذاشتید برود"
+      },
+      {
+        "s": 175.31,
+        "e": 179.3,
+        "en": "Oh, oh, uh, uh",
+        "fa": "اوه، اوه، آه، آه"
+      },
+      {
+        "s": 179.35,
+        "e": 187.35,
+        "en": "Well, you let her go",
+        "fa": "خب، شما گذاشتید برود",
+        "blank": {
+          "word": "Well",
+          "options": [
+            "Inside",
+            "Sing",
+            "Well",
+            "Loved"
+          ]
+        }
+      },
+      {
+        "s": 192.38,
+        "e": 195.88,
+        "en": "'Cause you only need the light when it's burning low",
+        "fa": "چون فقط وقتی نور کم می‌شود به نور نیاز داری"
+      },
+      {
+        "s": 195.93,
+        "e": 199.31,
+        "en": "Only miss the sun when it starts to snow",
+        "fa": "فقط وقتی دلم برای خورشید تنگ می‌شود که برف شروع به باریدن کند",
+        "blank": {
+          "word": "starts",
+          "options": [
+            "matter",
+            "starts",
+            "silver",
+            "same"
+          ]
+        }
+      },
+      {
+        "s": 199.36,
+        "e": 205.3,
+        "en": "Only know you love her when you let her go",
+        "fa": "فقط وقتی می‌فهمی دوستش داری که اجازه می‌دهی برود"
+      },
+      {
+        "s": 205.35,
+        "e": 208.74,
+        "en": "Only know you've been high when you're feeling low",
+        "fa": "فقط وقتی حالتان بد است متوجه می‌شوید که قبلاً حالتان خوب بوده است",
+        "blank": {
+          "word": "feeling",
+          "options": [
+            "never",
+            "feeling",
+            "smile",
+            "summer"
+          ]
+        }
+      },
+      {
+        "s": 208.79,
+        "e": 212.17,
+        "en": "Only hate the road when you're missing home",
+        "fa": "فقط وقتی دلتنگ خانه هستی از جاده متنفر باش"
+      },
+      {
+        "s": 212.22,
+        "e": 218.31,
+        "en": "Only know you love her when you let her go",
+        "fa": "فقط وقتی می‌فهمی دوستش داری که اجازه می‌دهی برود",
+        "blank": {
+          "word": "know",
+          "options": [
+            "hurt",
+            "angel",
+            "know",
+            "bottom"
+          ]
+        }
+      },
+      {
+        "s": 218.36,
+        "e": 221.72,
+        "en": "'Cause you only need the light when it's burning low",
+        "fa": "چون فقط وقتی نور کم می‌شود به نور نیاز داری"
+      },
+      {
+        "s": 221.77,
+        "e": 225.2,
+        "en": "Only miss the sun when it starts to snow",
+        "fa": "فقط وقتی دلم برای خورشید تنگ می‌شود که برف شروع به باریدن کند",
+        "blank": {
+          "word": "starts",
+          "options": [
+            "summer",
+            "heaven",
+            "starts",
+            "inside"
+          ]
+        }
+      },
+      {
+        "s": 225.25,
+        "e": 231.61,
+        "en": "Only know you love her when you let her go",
+        "fa": "فقط وقتی می‌فهمی دوستش داری که اجازه می‌دهی برود"
+      },
+      {
+        "s": 231.66,
+        "e": 235.65,
+        "en": "Only know you've been high when you're feeling low",
+        "fa": "فقط وقتی حالتان بد است متوجه می‌شوید که قبلاً حالتان خوب بوده است",
+        "blank": {
+          "word": "feeling",
+          "options": [
+            "starts",
+            "before",
+            "feeling",
+            "cover"
+          ]
+        }
+      },
+      {
+        "s": 235.7,
+        "e": 239.62,
+        "en": "Only hate the road when you're missing home",
+        "fa": "فقط وقتی دلتنگ خانه هستی از جاده متنفر باش"
+      },
+      {
+        "s": 239.67,
+        "e": 246.28,
+        "en": "Only know you love her when you let her go",
+        "fa": "فقط وقتی می‌فهمی دوستش داری که اجازه می‌دهی برود"
+      },
+      {
+        "s": 246.33,
+        "e": 253.0,
+        "en": "And you let her go",
+        "fa": "و شما گذاشتید برود"
+      }
+    ]
+  },
+  {
+    "id": "song_just_the_way_you_are",
+    "title": "Just the Way You Are",
+    "artist": "Bruno Mars",
+    "level": "B1",
+    "genre": "Pop",
+    "genreFa": "پاپ",
+    "audioUrl": "music/song_just_the_way_you_are.mp3",
+    "coverUrl": "music/song_just_the_way_you_are.jpg",
+    "durationSec": 236.1,
+    "slang": [
+      {
+        "phrase": "every time",
+        "meaningFa": "هر بار",
+        "noteFa": "عبارت زمانی پرکاربرد.",
+        "exampleEn": "But every time she asks me, \"Do I look okay?\""
+      },
+      {
+        "phrase": "stay the same",
+        "meaningFa": "ثابت ماندن / تغییر نکردن",
+        "noteFa": "کالوکیشن طبیعی برای حفظ وضعیت قبلی.",
+        "exampleEn": "Then just stay the same"
+      },
+      {
+        "phrase": "just the way you are",
+        "meaningFa": "دقیقاً همین‌طور که هستی",
+        "noteFa": "عبارت محبت‌آمیز پرکاربرد برای پذیرش کامل طرف مقابل.",
+        "exampleEn": "Just the way you are"
+      },
+      {
+        "phrase": "for a while",
+        "meaningFa": "برای مدتی",
+        "noteFa": "قید زمان بسیار رایج در مکالمات روزمره.",
+        "exampleEn": "The whole world stops and stares for a while"
+      }
+    ],
+    "lines": [
+      {
+        "s": 13.38,
+        "e": 15.93,
+        "en": "Oh, her eyes, her eyes",
+        "fa": "اوه، چشماش، چشماش",
+        "blank": {
+          "word": "eyes",
+          "options": [
+            "minute",
+            "eyes",
+            "wish",
+            "summer"
+          ]
+        }
+      },
+      {
+        "s": 15.98,
+        "e": 17.96,
+        "en": "Make the stars look like they're not shinin'",
+        "fa": "کاری کن که ستاره‌ها انگار نمی‌درخشند",
+        "blank": {
+          "word": "shinin",
+          "options": [
+            "face",
+            "fade",
+            "laugh",
+            "shinin"
+          ]
+        }
+      },
+      {
+        "s": 18.01,
+        "e": 20.09,
+        "en": "Her hair, her hair",
+        "fa": "موهاش، موهاش"
+      },
+      {
+        "s": 20.14,
+        "e": 22.69,
+        "en": "Falls perfectly without her trying",
+        "fa": "بدون اینکه تلاشی کند، کاملاً طبیعی می‌نشیند",
+        "blank": {
+          "word": "perfectly",
+          "options": [
+            "amazing",
+            "everyone",
+            "through",
+            "perfectly"
+          ]
+        }
+      },
+      {
+        "s": 22.74,
+        "e": 25.02,
+        "en": "She's so beautiful",
+        "fa": "خیلی زیباست"
+      },
+      {
+        "s": 25.07,
+        "e": 30.25,
+        "en": "And I tell her everyday",
+        "fa": "و من هر روز به او می‌گویم",
+        "blank": {
+          "word": "everyday",
+          "options": [
+            "brother",
+            "moment",
+            "stranger",
+            "everyday"
+          ]
+        }
+      },
+      {
+        "s": 30.3,
+        "e": 32.81,
+        "en": "Yeah, I know, I know",
+        "fa": "آره میدونم، میدونم."
+      },
+      {
+        "s": 32.86,
+        "e": 35.72,
+        "en": "When I compliment her she won't believe me",
+        "fa": "وقتی از او تعریف می‌کنم، حرفم را باور نمی‌کند",
+        "blank": {
+          "word": "compliment",
+          "options": [
+            "everything",
+            "compliment",
+            "perfectly",
+            "searching"
+          ]
+        }
+      },
+      {
+        "s": 35.77,
+        "e": 37.79,
+        "en": "And it's so, it's so",
+        "fa": "و این‌طور است، این‌طور است"
+      },
+      {
+        "s": 37.84,
+        "e": 40.16,
+        "en": "Sad to think that she don't see what I see",
+        "fa": "فکر کردن به اینکه او آنچه را که من می‌بینم نمی‌بیند، غم‌انگیز است"
+      },
+      {
+        "s": 40.21,
+        "e": 43.26,
+        "en": "But every time she asks me, \"Do I look okay?\"",
+        "fa": "اما هر بار از من می‌پرسد: «آیا قیافه‌ام خوب است؟»",
+        "blank": {
+          "word": "every",
+          "options": [
+            "deep",
+            "think",
+            "hold",
+            "every"
+          ]
+        }
+      },
+      {
+        "s": 43.31,
+        "e": 46.47,
+        "en": "I say",
+        "fa": "دیگه صبرم سر اومده."
+      },
+      {
+        "s": 46.52,
+        "e": 51.1,
+        "en": "When I see your face",
+        "fa": "وقتی چهره‌ات را می‌بینم"
+      },
+      {
+        "s": 51.15,
+        "e": 55.68,
+        "en": "There's not a thing that I would change",
+        "fa": "هیچ چیز نیست که بخواهم تغییر دهم",
+        "blank": {
+          "word": "change",
+          "options": [
+            "road",
+            "change",
+            "give",
+            "stops"
+          ]
+        }
+      },
+      {
+        "s": 55.73,
+        "e": 59.22,
+        "en": "'Cause you're amazing",
+        "fa": "چون شما فوق‌العاده‌اید"
+      },
+      {
+        "s": 59.27,
+        "e": 64.72,
+        "en": "Just the way you are",
+        "fa": "همان‌طور که هستید"
+      },
+      {
+        "s": 64.77,
+        "e": 68.96,
+        "en": "And when you smile",
+        "fa": "وقتی لبخند میزنی",
+        "blank": {
+          "word": "smile",
+          "options": [
+            "smile",
+            "second",
+            "turn",
+            "hair"
+          ]
+        }
+      },
+      {
+        "s": 69.01,
+        "e": 73.69,
+        "en": "The whole world stops and stares for a while",
+        "fa": "تمام دنیا برای لحظه‌ای متوقف می‌شود و خیره می‌ماند",
+        "blank": {
+          "word": "stares",
+          "options": [
+            "look",
+            "stares",
+            "hair",
+            "world"
+          ]
+        }
+      },
+      {
+        "s": 73.74,
+        "e": 76.53,
+        "en": "'Cause, girl, you're amazing",
+        "fa": "چون، دختر، تو فوق‌العاده‌ای"
+      },
+      {
+        "s": 76.58,
+        "e": 82.3,
+        "en": "Just the way you are",
+        "fa": "همان‌طور که هستید"
+      },
+      {
+        "s": 82.35,
+        "e": 84.11,
+        "en": "Yeah",
+        "fa": "آره."
+      },
+      {
+        "s": 84.16,
+        "e": 85.74,
+        "en": "Her lips, her lips",
+        "fa": "لب‌هایش، لب‌هایش",
+        "blank": {
+          "word": "lips",
+          "options": [
+            "better",
+            "stops",
+            "lips",
+            "friend"
+          ]
+        }
+      },
+      {
+        "s": 85.79,
+        "e": 88.5,
+        "en": "I could kiss them all day if she'd let me",
+        "fa": "اگر اجازه می‌داد، می‌توانستم تمام روز آنها را ببوسم"
+      },
+      {
+        "s": 88.55,
+        "e": 90.13,
+        "en": "Her laugh, her laugh",
+        "fa": "خنده‌اش، خنده‌اش",
+        "blank": {
+          "word": "laugh",
+          "options": [
+            "hair",
+            "save",
+            "father",
+            "laugh"
+          ]
+        }
+      },
+      {
+        "s": 90.18,
+        "e": 92.78,
+        "en": "She hates, but I think it's so sexy",
+        "fa": "او از این کار متنفر است، اما من فکر می‌کنم خیلی سکسی است"
+      },
+      {
+        "s": 92.83,
+        "e": 95.27,
+        "en": "She's so beautiful",
+        "fa": "خیلی زیباست",
+        "blank": {
+          "word": "beautiful",
+          "options": [
+            "beautiful",
+            "together",
+            "without",
+            "something"
+          ]
+        }
+      },
+      {
+        "s": 95.32,
+        "e": 100.38,
+        "en": "And I tell her everyday",
+        "fa": "و من هر روز به او می‌گویم"
+      },
+      {
+        "s": 100.43,
+        "e": 103.2,
+        "en": "Oh, you know, you know, you know",
+        "fa": "اوه، می‌دونی، می‌دونی، می‌دونی",
+        "blank": {
+          "word": "know",
+          "options": [
+            "father",
+            "always",
+            "look",
+            "know"
+          ]
+        }
+      },
+      {
+        "s": 103.25,
+        "e": 105.5,
+        "en": "I'd never ask you to change",
+        "fa": "من هرگز از تو نمی‌خواهم که تغییر کنی"
+      },
+      {
+        "s": 105.55,
+        "e": 108.57,
+        "en": "If perfect's what you're searching for",
+        "fa": "اگر دنبال کمال هستید",
+        "blank": {
+          "word": "searching",
+          "options": [
+            "searching",
+            "perfectly",
+            "everyday",
+            "amazing"
+          ]
+        }
+      },
+      {
+        "s": 108.62,
+        "e": 110.1,
+        "en": "Then just stay the same",
+        "fa": "پس همان‌طور باقی بمانید"
+      },
+      {
+        "s": 110.15,
+        "e": 114.0,
+        "en": "So don't even bother asking if you look okay",
+        "fa": "پس اصلاً زحمت نكشيد و نپرسيد كه آيا ظاهر شما خوب است يا نه",
+        "blank": {
+          "word": "bother",
+          "options": [
+            "through",
+            "change",
+            "bother",
+            "sleep"
+          ]
+        }
+      },
+      {
+        "s": 114.05,
+        "e": 117.11,
+        "en": "You know, I'll say",
+        "fa": "می‌دانید، من می‌گویم",
+        "blank": {
+          "word": "know",
+          "options": [
+            "whole",
+            "home",
+            "know",
+            "kiss"
+          ]
+        }
+      },
+      {
+        "s": 117.16,
+        "e": 121.56,
+        "en": "When I see your face",
+        "fa": "وقتی چهره‌ات را می‌بینم"
+      },
+      {
+        "s": 121.61,
+        "e": 126.26,
+        "en": "There's not a thing that I would change",
+        "fa": "هیچ چیز نیست که بخواهم تغییر دهم",
+        "blank": {
+          "word": "change",
+          "options": [
+            "change",
+            "girl",
+            "gold",
+            "nothing"
+          ]
+        }
+      },
+      {
+        "s": 126.31,
+        "e": 129.42,
+        "en": "'Cause you're amazing",
+        "fa": "چون شما فوق‌العاده‌اید"
+      },
+      {
+        "s": 129.47,
+        "e": 135.09,
+        "en": "Just the way you are",
+        "fa": "همان‌طور که هستید"
+      },
+      {
+        "s": 135.14,
+        "e": 139.46,
+        "en": "And when you smile",
+        "fa": "وقتی لبخند میزنی",
+        "blank": {
+          "word": "smile",
+          "options": [
+            "angel",
+            "burn",
+            "amazing",
+            "smile"
+          ]
+        }
+      },
+      {
+        "s": 139.51,
+        "e": 144.0,
+        "en": "The whole world stops and stares for a while",
+        "fa": "تمام دنیا برای لحظه‌ای متوقف می‌شود و خیره می‌ماند"
+      },
+      {
+        "s": 144.05,
+        "e": 146.95,
+        "en": "'Cause, girl, you're amazing",
+        "fa": "چون، دختر، تو فوق‌العاده‌ای",
+        "blank": {
+          "word": "amazing",
+          "options": [
+            "beautiful",
+            "minute",
+            "danger",
+            "amazing"
+          ]
+        }
+      },
+      {
+        "s": 147.0,
+        "e": 151.09,
+        "en": "Just the way you are",
+        "fa": "همان‌طور که هستید"
+      },
+      {
+        "s": 151.14,
+        "e": 159.14,
+        "en": "The way you are",
+        "fa": "همانطور که هستید"
+      },
+      {
+        "s": 172.68,
+        "e": 179.1,
+        "en": "The way you are",
+        "fa": "همانطور که هستید"
+      },
+      {
+        "s": 179.15,
+        "e": 182.86,
+        "en": "Girl, you're amazing",
+        "fa": "!تو خیلی حیرت انگیزی"
+      },
+      {
+        "s": 182.91,
+        "e": 188.29,
+        "en": "Just the way you are",
+        "fa": "همان‌طور که هستید"
+      },
+      {
+        "s": 188.34,
+        "e": 192.79,
+        "en": "When I see your face",
+        "fa": "وقتی چهره‌ات را می‌بینم",
+        "blank": {
+          "word": "face",
+          "options": [
+            "grow",
+            "around",
+            "face",
+            "know"
+          ]
+        }
+      },
+      {
+        "s": 192.84,
+        "e": 197.34,
+        "en": "There's not a thing that I would change",
+        "fa": "هیچ چیز نیست که بخواهم تغییر دهم"
+      },
+      {
+        "s": 197.39,
+        "e": 200.42,
+        "en": "'Cause you're amazing",
+        "fa": "چون شما فوق‌العاده‌اید",
+        "blank": {
+          "word": "amazing",
+          "options": [
+            "again",
+            "amazing",
+            "light",
+            "driver"
+          ]
+        }
+      },
+      {
+        "s": 200.47,
+        "e": 206.16,
+        "en": "Just the way you are",
+        "fa": "همان‌طور که هستید"
+      },
+      {
+        "s": 206.21,
+        "e": 211.05,
+        "en": "And when you smile",
+        "fa": "وقتی لبخند میزنی"
+      },
+      {
+        "s": 211.1,
+        "e": 215.1,
+        "en": "The whole world stops and stares for a while",
+        "fa": "تمام دنیا برای لحظه‌ای متوقف می‌شود و خیره می‌ماند",
+        "blank": {
+          "word": "stares",
+          "options": [
+            "together",
+            "stares",
+            "true",
+            "winter"
+          ]
+        }
+      },
+      {
+        "s": 215.15,
+        "e": 218.35,
+        "en": "'Cause, girl, you're amazing",
+        "fa": "چون، دختر، تو فوق‌العاده‌ای"
+      },
+      {
+        "s": 218.4,
+        "e": 223.06,
+        "en": "Just the way you are",
+        "fa": "همان‌طور که هستید"
+      },
+      {
+        "s": 223.11,
+        "e": 231.11,
+        "en": "Yeah",
+        "fa": "آره."
+      }
+    ]
+  },
+  {
+    "id": "song_7_years",
+    "title": "7 Years",
+    "artist": "Lukas Graham",
+    "level": "B1",
+    "genre": "Pop",
+    "genreFa": "پاپ",
+    "audioUrl": "music/song_7_years.mp3",
+    "coverUrl": "music/song_7_years.jpg",
+    "durationSec": 239.2,
+    "slang": [
+      {
+        "phrase": "pushing each other to the limits",
+        "meaningFa": "همدیگر را به مرز توان رساندن",
+        "noteFa": "اصطلاحی برای رقابت و تلاش حداکثری.",
+        "exampleEn": "Pushing each other to the limits, we were learning quicker"
+      },
+      {
+        "phrase": "steady figure",
+        "meaningFa": "درآمد ثابت / عدد مطمئن",
+        "noteFa": "ترکیب محاوره‌ای برای درآمد پایدار و مطمئن.",
+        "exampleEn": "Never rich, so we were out to make that steady figure"
+      },
+      {
+        "phrase": "make yourself some friends",
+        "meaningFa": "برای خودت دوست پیدا کن",
+        "noteFa": "ترکیب رایج و صمیمی با make friends برای تشویق به دوست‌یابی.",
+        "exampleEn": "\"Go make yourself some friends, or you'll be lonely\""
+      },
+      {
+        "phrase": "get yourself",
+        "meaningFa": "برای خودت دست‌وپا کن / پیدا کن",
+        "noteFa": "عبارت محاوره‌ای به معنی به دست آوردن چیزی برای خود.",
+        "exampleEn": "\"Go get yourself a wife, or you'll be lonely\""
+      }
+    ],
+    "lines": [
+      {
+        "s": 17.37,
+        "e": 21.91,
+        "en": "Once, I was seven years old, my mama told me",
+        "fa": "یک بار، وقتی هفت ساله بودم، مادرم به من گفت",
+        "blank": {
+          "word": "seven",
+          "options": [
+            "seven",
+            "life",
+            "heal",
+            "alone"
+          ]
+        }
+      },
+      {
+        "s": 21.96,
+        "e": 25.38,
+        "en": "\"Go make yourself some friends, or you'll be lonely\"",
+        "fa": "«برو چند تا دوست پیدا کن، وگرنه تنها می‌شوی»"
+      },
+      {
+        "s": 25.44,
+        "e": 33.44,
+        "en": "Once, I was seven years old",
+        "fa": "یک بار، هفت ساله بودم",
+        "blank": {
+          "word": "seven",
+          "options": [
+            "know",
+            "lose",
+            "seven",
+            "seemed"
+          ]
+        }
+      },
+      {
+        "s": 33.62,
+        "e": 38.02,
+        "en": "It was a big-big world, but we thought we were bigger",
+        "fa": "دنیای خیلی بزرگی بود، اما ما فکر می‌کردیم که از آن بزرگتر هستیم"
+      },
+      {
+        "s": 38.08,
+        "e": 41.68,
+        "en": "Pushing each other to the limits, we were learning quicker",
+        "fa": "با تحت فشار قرار دادن یکدیگر تا حد توان، سریع‌تر یاد می‌گرفتیم"
+      },
+      {
+        "s": 41.73,
+        "e": 45.55,
+        "en": "By 11, smoking herb and drinking burning liquor",
+        "fa": "در 11 سالگی، مصرف علف و نوشیدن مشروبات الکلی قوی",
+        "blank": {
+          "word": "drinking",
+          "options": [
+            "thought",
+            "drinking",
+            "graham",
+            "seeking"
+          ]
+        }
+      },
+      {
+        "s": 45.59,
+        "e": 49.02,
+        "en": "Never rich, so we were out to make that steady figure",
+        "fa": "هرگز ثروتمند نبودیم، بنابراین می‌خواستیم به آن درآمد ثابت برسیم"
+      },
+      {
+        "s": 49.08,
+        "e": 53.88,
+        "en": "Once, I was 11 years old, my daddy told me",
+        "fa": "یک بار، وقتی 11 ساله بودم، پدرم به من گفت",
+        "blank": {
+          "word": "years",
+          "options": [
+            "wrote",
+            "years",
+            "another",
+            "smile"
+          ]
+        }
+      },
+      {
+        "s": 53.94,
+        "e": 57.26,
+        "en": "\"Go get yourself a wife, or you'll be lonely\"",
+        "fa": "«برو برای خودت یک زن بگیر، وگرنه تنها خواهی بود»"
+      },
+      {
+        "s": 57.3,
+        "e": 65.3,
+        "en": "Once, I was 11 years old",
+        "fa": "من یازده سالم بود."
+      },
+      {
+        "s": 65.6,
+        "e": 69.38,
+        "en": "I always had that dream like my daddy before me",
+        "fa": "من همیشه مثل پدرم قبل از خودم این رویا را داشتم",
+        "blank": {
+          "word": "before",
+          "options": [
+            "true",
+            "silver",
+            "seemed",
+            "before"
+          ]
+        }
+      },
+      {
+        "s": 69.42,
+        "e": 73.81,
+        "en": "So I started writing songs, I started writing stories",
+        "fa": "بنابراین شروع به نوشتن آهنگ کردم، شروع به نوشتن داستان کردم"
+      },
+      {
+        "s": 73.86,
+        "e": 77.27,
+        "en": "Something about the glory just always seemed to bore me",
+        "fa": "چیزی در مورد شکوه و عظمت همیشه برای من کسل‌کننده به نظر می‌رسید",
+        "blank": {
+          "word": "always",
+          "options": [
+            "through",
+            "always",
+            "fade",
+            "river"
+          ]
+        }
+      },
+      {
+        "s": 77.32,
+        "e": 81.31,
+        "en": "'Cause only those I really love will ever really know me",
+        "fa": "چون فقط کسانی که واقعاً دوستشان دارم همیشه واقعاً مرا خواهند شناخت"
+      },
+      {
+        "s": 81.36,
+        "e": 85.57,
+        "en": "Once, I was 20 years old, my story got told",
+        "fa": "یک بار، وقتی 20 ساله بودم، داستان من نقل شد"
+      },
+      {
+        "s": 85.62,
+        "e": 89.47,
+        "en": "Before the morning sun, when life was lonely",
+        "fa": "قبل از طلوع خورشید، وقتی زندگی تنها بود",
+        "blank": {
+          "word": "morning",
+          "options": [
+            "sister",
+            "again",
+            "brother",
+            "morning"
+          ]
+        }
+      },
+      {
+        "s": 89.52,
+        "e": 92.52,
+        "en": "Once, I was 20 years old",
+        "fa": "یک بار، من 20 ساله بودم"
+      },
+      {
+        "s": 92.57,
+        "e": 97.82,
+        "en": "(Lukas Graham!)",
+        "fa": "(لوکاس گراهام!)",
+        "blank": {
+          "word": "Graham",
+          "options": [
+            "Around",
+            "Graham",
+            "True",
+            "Steady"
+          ]
+        }
+      },
+      {
+        "s": 97.88,
+        "e": 101.68,
+        "en": "I only see my goals, I don't believe in failure",
+        "fa": "من فقط اهدافم را می‌بینم، به شکست اعتقادی ندارم"
+      },
+      {
+        "s": 101.73,
+        "e": 105.57,
+        "en": "'Cause I know the smallest voices, they can make it major",
+        "fa": "چون می‌دانم که کوچکترین صداها هم می‌توانند تأثیر بزرگی داشته باشند"
+      },
+      {
+        "s": 105.62,
+        "e": 109.54,
+        "en": "I got my boys with me, at least those in favor",
+        "fa": "پسرانم همراه من هستند، حداقل آنهایی که موافق هستند",
+        "blank": {
+          "word": "least",
+          "options": [
+            "smoking",
+            "find",
+            "writing",
+            "least"
+          ]
+        }
+      },
+      {
+        "s": 109.59,
+        "e": 113.16,
+        "en": "And if we don't meet before I leave, I hope I'll see you later",
+        "fa": "و اگر قبل از رفتنم همدیگر را نبینیم، امیدوارم بعداً شما را ببینم"
+      },
+      {
+        "s": 113.21,
+        "e": 117.89,
+        "en": "Once, I was 20 years old, my story got told",
+        "fa": "یک بار، وقتی 20 ساله بودم، داستان من نقل شد"
+      },
+      {
+        "s": 117.94,
+        "e": 121.28,
+        "en": "I was writing 'bout everything, I saw before me",
+        "fa": "درباره‌ی همه‌ی چیزهایی که جلوی چشمم می‌دیدم می‌نوشتم",
+        "blank": {
+          "word": "everything",
+          "options": [
+            "everything",
+            "stranger",
+            "yourself",
+            "smallest"
+          ]
+        }
+      },
+      {
+        "s": 121.33,
+        "e": 129.09,
+        "en": "Once, I was 20 years old",
+        "fa": "یک بار، من 20 ساله بودم"
+      },
+      {
+        "s": 129.14,
+        "e": 133.65,
+        "en": "Soon, we'll be 30 years old, our songs have been sold",
+        "fa": "به زودی ۳۰ ساله خواهیم شد، آهنگ‌های ما فروخته شده‌اند",
+        "blank": {
+          "word": "years",
+          "options": [
+            "second",
+            "years",
+            "word",
+            "winter"
+          ]
+        }
+      },
+      {
+        "s": 133.7,
+        "e": 137.31,
+        "en": "We've traveled around the world, and we're still roaming",
+        "fa": "ما به سراسر جهان سفر کرده‌ایم و هنوز هم در حال سفر هستیم"
+      },
+      {
+        "s": 137.36,
+        "e": 145.14,
+        "en": "Soon, we'll be 30 years old",
+        "fa": "به زودی، 30 ساله خواهیم شد"
+      },
+      {
+        "s": 145.19,
+        "e": 149.53,
+        "en": "I'm still learning about life, my woman brought children for me",
+        "fa": "من هنوز در حال یادگیری درباره زندگی هستم، همسرم برای من فرزندانی به دنیا آورد",
+        "blank": {
+          "word": "learning",
+          "options": [
+            "liquor",
+            "figure",
+            "roaming",
+            "learning"
+          ]
+        }
+      },
+      {
+        "s": 149.58,
+        "e": 153.4,
+        "en": "So I can sing them all my songs, and I can tell them stories",
+        "fa": "پس می‌توانم همه آهنگ‌هایم را برایشان بخوانم و برایشان داستان بگویم"
+      },
+      {
+        "s": 153.45,
+        "e": 157.83,
+        "en": "Most of my boys are with me, some are still out seeking glory",
+        "fa": "بیشتر بچه‌هایم کنار من هستند، برخی هنوز بیرون هستند و به دنبال افتخار می‌گردند",
+        "blank": {
+          "word": "seeking",
+          "options": [
+            "month",
+            "alone",
+            "behind",
+            "seeking"
+          ]
+        }
+      },
+      {
+        "s": 157.88,
+        "e": 161.0,
+        "en": "And some I had to leave behind, my brother, I'm still sorry",
+        "fa": "و مجبور شدم بعضی‌ها را پشت سر بگذارم، برادرم، هنوز هم متأسفم"
+      },
+      {
+        "s": 161.06,
+        "e": 165.56,
+        "en": "Soon, I'll be 60 years old, my daddy got 61",
+        "fa": "به زودی 60 ساله خواهم شد، پدرم 61 ساله است"
+      },
+      {
+        "s": 165.61,
+        "e": 169.66,
+        "en": "Remember life and then your life becomes a better one",
+        "fa": "زندگی را به خاطر بسپارید و سپس زندگی شما بهتر می‌شود",
+        "blank": {
+          "word": "becomes",
+          "options": [
+            "remember",
+            "goals",
+            "pushing",
+            "becomes"
+          ]
+        }
+      },
+      {
+        "s": 169.71,
+        "e": 173.5,
+        "en": "I made the man so happy when I wrote a letter once",
+        "fa": "یک بار وقتی نامه‌ای نوشتم، آن مرد را خیلی خوشحال کردم"
+      },
+      {
+        "s": 173.56,
+        "e": 176.9,
+        "en": "I hope my children come and visit, once or twice a month",
+        "fa": "امیدوارم فرزندانم یک یا دو بار در ماه به دیدنم بیایند",
+        "blank": {
+          "word": "children",
+          "options": [
+            "children",
+            "without",
+            "bigger",
+            "seemed"
+          ]
+        }
+      },
+      {
+        "s": 176.95,
+        "e": 181.58,
+        "en": "Soon, I'll be 60 years old, will I think the world is cold?",
+        "fa": "به زودی 60 ساله خواهم شد، آیا فکر خواهم کرد که دنیا سرد است؟"
+      },
+      {
+        "s": 181.62,
+        "e": 185.09,
+        "en": "Or will I have a lot of children who can warm me?",
+        "fa": "یا اینکه فرزندان زیادی خواهم داشت که بتوانند مرا گرم کنند؟"
+      },
+      {
+        "s": 185.15,
+        "e": 192.95,
+        "en": "Soon, I'll be 60 years old",
+        "fa": "به زودی 60 ساله خواهم شد",
+        "blank": {
+          "word": "years",
+          "options": [
+            "made",
+            "years",
+            "heaven",
+            "lonely"
+          ]
+        }
+      },
+      {
+        "s": 193.0,
+        "e": 197.7,
+        "en": "Soon, I'll be 60 years old, will I think the world is cold?",
+        "fa": "به زودی 60 ساله خواهم شد، آیا فکر خواهم کرد که دنیا سرد است؟"
+      },
+      {
+        "s": 197.75,
+        "e": 201.42,
+        "en": "Or will I have a lot of children who can hold me?",
+        "fa": "یا اینکه فرزندان زیادی خواهم داشت که بتوانند مرا نگه دارند؟",
+        "blank": {
+          "word": "children",
+          "options": [
+            "driver",
+            "children",
+            "outside",
+            "forever"
+          ]
+        }
+      },
+      {
+        "s": 201.47,
+        "e": 209.2,
+        "en": "Soon, I'll be 60 years old",
+        "fa": "به زودی 60 ساله خواهم شد"
+      },
+      {
+        "s": 209.25,
+        "e": 213.78,
+        "en": "Once, I was seven years old, my mama told me",
+        "fa": "یک بار، وقتی هفت ساله بودم، مادرم به من گفت"
+      },
+      {
+        "s": 213.84,
+        "e": 217.37,
+        "en": "\"Go make yourself some friends, or you'll be lonely\"",
+        "fa": "«برو چند تا دوست پیدا کن، وگرنه تنها می‌شوی»",
+        "blank": {
+          "word": "yourself",
+          "options": [
+            "thought",
+            "stories",
+            "yourself",
+            "everyone"
+          ]
+        }
+      },
+      {
+        "s": 217.42,
+        "e": 225.28,
+        "en": "Once, I was seven years old",
+        "fa": "یک بار، هفت ساله بودم"
+      },
+      {
+        "s": 225.33,
+        "e": 233.33,
+        "en": "Once, I was seven years old",
+        "fa": "یک بار، هفت ساله بودم"
+      }
+    ]
+  },
+  {
+    "id": "song_treat_you_better",
+    "title": "Treat You Better",
+    "artist": "Shawn Mendes",
+    "level": "B1",
+    "genre": "Pop",
+    "genreFa": "پاپ",
+    "audioUrl": "music/song_treat_you_better.mp3",
+    "coverUrl": "music/song_treat_you_better.jpg",
+    "durationSec": 184.4,
+    "slang": [
+      {
+        "phrase": "wake up",
+        "meaningFa": "بیدار شدن / به خود آمدن",
+        "noteFa": "فعل عبارتی پایه با کاربرد واقعی و استعاری.",
+        "exampleEn": "Baby, just to wake up with you"
+      },
+      {
+        "phrase": "take my hand",
+        "meaningFa": "دست مرا بگیر",
+        "noteFa": "عبارت احساسی و دعوت به همراهی.",
+        "exampleEn": "Take my hand, we'll be fine"
+      },
+      {
+        "phrase": "for you",
+        "meaningFa": "برای تو / به خاطر تو",
+        "noteFa": "ترکیب پایه و پرکاربرد در مکالمات روزمره.",
+        "exampleEn": "I know he's just not right for you"
+      },
+      {
+        "phrase": "with you",
+        "meaningFa": "با تو / همراه تو",
+        "noteFa": "ترکیب پایه برای بیان همراهی.",
+        "exampleEn": "Baby, just to wake up with you"
+      }
+    ],
+    "lines": [
+      {
+        "s": 7.78,
+        "e": 12.76,
+        "en": "I won't lie to you",
+        "fa": "به شما دروغ نمی‌گویم"
+      },
+      {
+        "s": 12.81,
+        "e": 18.71,
+        "en": "I know he's just not right for you",
+        "fa": "می‌دانم که او برای شما مناسب نیست",
+        "blank": {
+          "word": "right",
+          "options": [
+            "hope",
+            "show",
+            "minute",
+            "right"
+          ]
+        }
+      },
+      {
+        "s": 18.76,
+        "e": 20.34,
+        "en": "And you can tell me if I'm off",
+        "fa": "و می‌توانید به من بگویید که آیا اشتباه می‌کنم یا نه"
+      },
+      {
+        "s": 20.39,
+        "e": 21.93,
+        "en": "But I see it on your face",
+        "fa": "اما از چهره‌تان پیداست",
+        "blank": {
+          "word": "face",
+          "options": [
+            "grow",
+            "burn",
+            "face",
+            "fast"
+          ]
+        }
+      },
+      {
+        "s": 21.98,
+        "e": 24.87,
+        "en": "When you say that he's the one that you want",
+        "fa": "وقتی می‌گویی که او همان کسی است که می‌خواهی"
+      },
+      {
+        "s": 24.92,
+        "e": 26.3,
+        "en": "And you're spending all your time",
+        "fa": "و تمام وقت خود را",
+        "blank": {
+          "word": "spending",
+          "options": [
+            "anyone",
+            "friend",
+            "spending",
+            "instead"
+          ]
+        }
+      },
+      {
+        "s": 26.35,
+        "e": 27.84,
+        "en": "In this wrong situation",
+        "fa": "در این شرایط نادرست"
+      },
+      {
+        "s": 27.89,
+        "e": 30.06,
+        "en": "And anytime you want it to stop",
+        "fa": "و هر زمانی که بخواهید متوقف شود"
+      },
+      {
+        "s": 30.11,
+        "e": 35.64,
+        "en": "I know I can treat you better than he can",
+        "fa": "می‌دانم که می‌توانم بهتر از او با شما رفتار کنم",
+        "blank": {
+          "word": "better",
+          "options": [
+            "wind",
+            "memory",
+            "another",
+            "better"
+          ]
+        }
+      },
+      {
+        "s": 35.7,
+        "e": 41.54,
+        "en": "And any girl like you deserves a gentleman",
+        "fa": "و هر دختری مثل شما لایق یک جنتلمن است"
+      },
+      {
+        "s": 41.59,
+        "e": 43.29,
+        "en": "Tell me, why are we wasting time",
+        "fa": "بگو ببینم، چرا وقت تلف می‌کنیم؟",
+        "blank": {
+          "word": "wasting",
+          "options": [
+            "winter",
+            "season",
+            "dream",
+            "wasting"
+          ]
+        }
+      },
+      {
+        "s": 43.34,
+        "e": 44.85,
+        "en": "On all your wasted crying",
+        "fa": "به خاطر تمام گریه‌های بی‌فایده‌ات"
+      },
+      {
+        "s": 44.91,
+        "e": 47.31,
+        "en": "When you should be with me instead?",
+        "fa": "در حالی که باید در کنار من باشی؟",
+        "blank": {
+          "word": "instead",
+          "options": [
+            "season",
+            "gentleman",
+            "summer",
+            "instead"
+          ]
+        }
+      },
+      {
+        "s": 47.36,
+        "e": 52.48,
+        "en": "I know I can treat you better",
+        "fa": "می‌دانم که می‌توانم رفتار بهتری با تو داشته باشم"
+      },
+      {
+        "s": 52.53,
+        "e": 54.05,
+        "en": "Better than he can",
+        "fa": "بهتر از آنچه او می‌تواند"
+      },
+      {
+        "s": 54.1,
+        "e": 58.84,
+        "en": "I'll stop time for you",
+        "fa": "زمان را برای شما متوقف می‌کنم",
+        "blank": {
+          "word": "time",
+          "options": [
+            "fear",
+            "again",
+            "time",
+            "deep"
+          ]
+        }
+      },
+      {
+        "s": 58.88,
+        "e": 65.5,
+        "en": "The second you say you'd like me too",
+        "fa": "همین لحظه‌ای که می‌گویی تو هم مرا دوست داری"
+      },
+      {
+        "s": 65.56,
+        "e": 68.28,
+        "en": "I just wanna give you the loving that you're missing",
+        "fa": "فقط می‌خوام عشقی رو که کم داری بهت بدم",
+        "blank": {
+          "word": "missing",
+          "options": [
+            "behind",
+            "wasted",
+            "again",
+            "missing"
+          ]
+        }
+      },
+      {
+        "s": 68.34,
+        "e": 70.94,
+        "en": "Baby, just to wake up with you",
+        "fa": "عزیزم، فقط برای اینکه با تو بیدار شوم"
+      },
+      {
+        "s": 70.98,
+        "e": 74.09,
+        "en": "Would be everything I need, and this could be so different",
+        "fa": "همین برای من کافی بود، و همه چیز می‌توانست خیلی متفاوت باشد"
+      },
+      {
+        "s": 74.15,
+        "e": 76.45,
+        "en": "Tell me what you want to do",
+        "fa": "بهم بگو میخوای چكار كنم برات.",
+        "blank": {
+          "word": "want",
+          "options": [
+            "home",
+            "anyone",
+            "want",
+            "call"
+          ]
+        }
+      },
+      {
+        "s": 76.5,
+        "e": 81.9,
+        "en": "'Cause I know I can treat you better than he can",
+        "fa": "چون می‌دانم که می‌توانم بهتر از او با تو رفتار کنم"
+      },
+      {
+        "s": 81.94,
+        "e": 87.65,
+        "en": "And any girl like you deserves a gentleman",
+        "fa": "و هر دختری مثل شما لایق یک جنتلمن است",
+        "blank": {
+          "word": "gentleman",
+          "options": [
+            "something",
+            "brother",
+            "gentleman",
+            "deserves"
+          ]
+        }
+      },
+      {
+        "s": 87.69,
+        "e": 89.87,
+        "en": "Tell me, why are we wasting time",
+        "fa": "بگو ببینم، چرا وقت تلف می‌کنیم؟"
+      },
+      {
+        "s": 89.91,
+        "e": 90.97,
+        "en": "On all your wasted crying",
+        "fa": "به خاطر تمام گریه‌های بی‌فایده‌ات",
+        "blank": {
+          "word": "wasted",
+          "options": [
+            "fast",
+            "wasting",
+            "treat",
+            "wasted"
+          ]
+        }
+      },
+      {
+        "s": 91.03,
+        "e": 93.85,
+        "en": "When you should be with me instead?",
+        "fa": "در حالی که باید در کنار من باشی؟"
+      },
+      {
+        "s": 93.91,
+        "e": 98.78,
+        "en": "I know I can treat you better",
+        "fa": "می‌دانم که می‌توانم رفتار بهتری با تو داشته باشم"
+      },
+      {
+        "s": 98.84,
+        "e": 104.41,
+        "en": "Better than he can",
+        "fa": "بهتر از آنچه او می‌تواند",
+        "blank": {
+          "word": "Better",
+          "options": [
+            "Better",
+            "Away",
+            "Crying",
+            "Brother"
+          ]
+        }
+      },
+      {
+        "s": 104.47,
+        "e": 111.9,
+        "en": "Better than he can",
+        "fa": "بهتر از آنچه او می‌تواند"
+      },
+      {
+        "s": 111.94,
+        "e": 114.09,
+        "en": "Give me a sign",
+        "fa": "به من نشانه‌ای بده",
+        "blank": {
+          "word": "sign",
+          "options": [
+            "angel",
+            "treat",
+            "face",
+            "sign"
+          ]
+        }
+      },
+      {
+        "s": 114.15,
+        "e": 117.56,
+        "en": "Take my hand, we'll be fine",
+        "fa": "دست منو بگیر، همه چی درست میشه"
+      },
+      {
+        "s": 117.62,
+        "e": 122.88,
+        "en": "Promise I won't let you down",
+        "fa": "قول می‌دهم که شما را ناامید نکنم"
+      },
+      {
+        "s": 122.94,
+        "e": 125.75,
+        "en": "Just know that you don't",
+        "fa": "فقط بدانید که شما",
+        "blank": {
+          "word": "know",
+          "options": [
+            "know",
+            "love",
+            "stop",
+            "better"
+          ]
+        }
+      },
+      {
+        "s": 125.79,
+        "e": 129.23,
+        "en": "Have to do this alone",
+        "fa": "باید این کار را به تنهایی انجام دهم"
+      },
+      {
+        "s": 129.28,
+        "e": 133.94,
+        "en": "Promise I'll never let you down",
+        "fa": "قول می‌دهم هرگز شما را ناامید نکنم",
+        "blank": {
+          "word": "never",
+          "options": [
+            "wasting",
+            "never",
+            "second",
+            "hope"
+          ]
+        }
+      },
+      {
+        "s": 133.98,
+        "e": 139.73,
+        "en": "'Cause I know I can treat you better than he can",
+        "fa": "چون می‌دانم که می‌توانم بهتر از او با تو رفتار کنم"
+      },
+      {
+        "s": 139.78,
+        "e": 145.66,
+        "en": "And any girl like you deserves a gentleman",
+        "fa": "و هر دختری مثل شما لایق یک جنتلمن است",
+        "blank": {
+          "word": "gentleman",
+          "options": [
+            "brother",
+            "someone",
+            "different",
+            "gentleman"
+          ]
+        }
+      },
+      {
+        "s": 145.72,
+        "e": 147.3,
+        "en": "Tell me, why are we wasting time",
+        "fa": "بگو ببینم، چرا وقت تلف می‌کنیم؟"
+      },
+      {
+        "s": 147.35,
+        "e": 149.0,
+        "en": "On all your wasted crying",
+        "fa": "به خاطر تمام گریه‌های بی‌فایده‌ات"
+      },
+      {
+        "s": 149.05,
+        "e": 151.51,
+        "en": "When you should be with me instead?",
+        "fa": "در حالی که باید در کنار من باشی؟",
+        "blank": {
+          "word": "instead",
+          "options": [
+            "right",
+            "wasted",
+            "paper",
+            "instead"
+          ]
+        }
+      },
+      {
+        "s": 151.56,
+        "e": 156.57,
+        "en": "I know I can treat you better",
+        "fa": "می‌دانم که می‌توانم رفتار بهتری با تو داشته باشم"
+      },
+      {
+        "s": 156.62,
+        "e": 162.41,
+        "en": "Better than he can, oh",
+        "fa": "بهتر از آنچه او می‌تواند، اوه",
+        "blank": {
+          "word": "Better",
+          "options": [
+            "Better",
+            "Driver",
+            "Someone",
+            "Wake"
+          ]
+        }
+      },
+      {
+        "s": 162.47,
+        "e": 167.98,
+        "en": "Better than he can",
+        "fa": "بهتر از آنچه او می‌تواند"
+      },
+      {
+        "s": 168.03,
+        "e": 176.03,
+        "en": "Better than he can",
+        "fa": "بهتر از آنچه او می‌تواند"
+      }
+    ]
+  },
+  {
+    "id": "song_blank_space",
+    "title": "Blank Space",
+    "artist": "Taylor Swift",
+    "level": "B2",
+    "genre": "Pop",
+    "genreFa": "پاپ",
+    "audioUrl": "music/song_blank_space.mp3",
+    "coverUrl": "music/song_blank_space.jpg",
+    "durationSec": 232.0,
+    "slang": [
+      {
+        "phrase": "blank space",
+        "meaningFa": "صفحه سفید / جای خالی",
+        "noteFa": "استعاره از شروع یک رابطه جدید یا دادن فرصت تازه.",
+        "exampleEn": "But I've got a blank space, baby"
+      },
+      {
+        "phrase": "come back",
+        "meaningFa": "برگشتن / بازگشتن",
+        "noteFa": "فعل عبارتی پایه و پرکاربرد.",
+        "exampleEn": "But you'll come back each time you leave"
+      },
+      {
+        "phrase": "find out",
+        "meaningFa": "فهمیدن / کشف کردن",
+        "noteFa": "فعل عبارتی بسیار رایج برای پی بردن به یک حقیقت.",
+        "exampleEn": "Find out what you want"
+      },
+      {
+        "phrase": "read you like a magazine",
+        "meaningFa": "مثل کتاب باز تو را خواندن",
+        "noteFa": "تشبیه محاوره‌ای به معنی کاملاً فهمیدن نیت و رفتار کسی.",
+        "exampleEn": "I can read you like a magazine"
+      }
+    ],
+    "lines": [
+      {
+        "s": 5.81,
+        "e": 8.3,
+        "en": "Nice to meet you, where you been?",
+        "fa": "از ملاقات شما خوشحالم، کجا بودید؟",
+        "blank": {
+          "word": "meet",
+          "options": [
+            "meet",
+            "face",
+            "money",
+            "apart"
+          ]
+        }
+      },
+      {
+        "s": 8.35,
+        "e": 10.73,
+        "en": "I could show you incredible things",
+        "fa": "می‌توانم چیزهای باورنکردنی به شما نشان دهم"
+      },
+      {
+        "s": 10.78,
+        "e": 13.08,
+        "en": "Magic, madness, heaven, sin",
+        "fa": "جادو، جنون، بهشت، گناه",
+        "blank": {
+          "word": "madness",
+          "options": [
+            "young",
+            "madness",
+            "always",
+            "players"
+          ]
+        }
+      },
+      {
+        "s": 13.13,
+        "e": 15.54,
+        "en": "Saw you there, and I thought",
+        "fa": "شما را آنجا دیدم و فکر کردم"
+      },
+      {
+        "s": 15.59,
+        "e": 17.4,
+        "en": "\"Oh, my God, look at that face",
+        "fa": "«وای خدای من، این چه قیافه‌ای است",
+        "blank": {
+          "word": "face",
+          "options": [
+            "face",
+            "space",
+            "moon",
+            "wish"
+          ]
+        }
+      },
+      {
+        "s": 17.45,
+        "e": 20.01,
+        "en": "You look like my next mistake",
+        "fa": "به نظر می‌رسی اشتباه بعدی من باشی"
+      },
+      {
+        "s": 20.06,
+        "e": 25.06,
+        "en": "Love's a game, wanna play?\", ay",
+        "fa": "عشق یک بازی است، می‌خوای بازی کنی؟»، آره"
+      },
+      {
+        "s": 25.11,
+        "e": 28.13,
+        "en": "New money, suit and tie",
+        "fa": "پول نو، کت و کراوات",
+        "blank": {
+          "word": "money",
+          "options": [
+            "money",
+            "again",
+            "long",
+            "home"
+          ]
+        }
+      },
+      {
+        "s": 28.18,
+        "e": 30.62,
+        "en": "I can read you like a magazine",
+        "fa": "می‌توانم شما را مثل یک مجله بخوانم"
+      },
+      {
+        "s": 30.67,
+        "e": 33.14,
+        "en": "Ain't it funny? Rumors fly",
+        "fa": "خنده‌دار نیست؟ شایعات پخش می‌شوند",
+        "blank": {
+          "word": "Rumors",
+          "options": [
+            "Warm",
+            "Reckless",
+            "Pain",
+            "Rumors"
+          ]
+        }
+      },
+      {
+        "s": 33.19,
+        "e": 35.37,
+        "en": "And I know you heard about me",
+        "fa": "و می‌دانم که درباره من شنیده‌اید"
+      },
+      {
+        "s": 35.42,
+        "e": 37.55,
+        "en": "So, hey, let's be friends",
+        "fa": "پس، هی، بیایید دوست شویم"
+      },
+      {
+        "s": 37.6,
+        "e": 39.97,
+        "en": "I'm dying to see how this one ends",
+        "fa": "بی‌صبرانه منتظرم ببینم این یکی چطور تمام می‌شود",
+        "blank": {
+          "word": "dying",
+          "options": [
+            "better",
+            "perfect",
+            "dying",
+            "crying"
+          ]
+        }
+      },
+      {
+        "s": 40.02,
+        "e": 42.84,
+        "en": "Grab your passport and my hand",
+        "fa": "گذرنامه‌ات را بردار و دستم را بگیر"
+      },
+      {
+        "s": 42.89,
+        "e": 45.11,
+        "en": "I can make the bad guys good for a weekend",
+        "fa": "می‌توانم آدم‌های بد را برای یک آخر هفته خوب کنم",
+        "blank": {
+          "word": "weekend",
+          "options": [
+            "always",
+            "darling",
+            "weekend",
+            "father"
+          ]
+        }
+      },
+      {
+        "s": 45.16,
+        "e": 47.67,
+        "en": "So it's gonna be forever",
+        "fa": "پس برای همیشه همین‌طور خواهد بود"
+      },
+      {
+        "s": 47.72,
+        "e": 49.98,
+        "en": "Or it's gonna go down in flames",
+        "fa": "وگرنه در آتش خواهد سوخت"
+      },
+      {
+        "s": 50.03,
+        "e": 52.6,
+        "en": "You can tell me when it's over, mm",
+        "fa": "می‌توانید به من بگویید که چه زمانی تمام می‌شود،‌ مم",
+        "blank": {
+          "word": "tell",
+          "options": [
+            "write",
+            "driver",
+            "tell",
+            "crying"
+          ]
+        }
+      },
+      {
+        "s": 52.65,
+        "e": 54.85,
+        "en": "If the high was worth the pain",
+        "fa": "اگر این لذت ارزش این درد را داشت"
+      },
+      {
+        "s": 54.9,
+        "e": 57.56,
+        "en": "Got a long list of ex-lovers",
+        "fa": "لیست بلندی از معشوقه‌های سابق دارم",
+        "blank": {
+          "word": "lovers",
+          "options": [
+            "each",
+            "lovers",
+            "list",
+            "rumors"
+          ]
+        }
+      },
+      {
+        "s": 57.61,
+        "e": 59.79,
+        "en": "They'll tell you I'm insane",
+        "fa": "به شما خواهند گفت که من دیوانه‌ام"
+      },
+      {
+        "s": 59.84,
+        "e": 62.45,
+        "en": "'Cause you know I love the players",
+        "fa": "چون می‌دانی که من عاشق بازیکنان هستم"
+      },
+      {
+        "s": 62.5,
+        "e": 65.29,
+        "en": "And you love the game",
+        "fa": "و شما عاشق بازی هستید",
+        "blank": {
+          "word": "game",
+          "options": [
+            "look",
+            "road",
+            "funny",
+            "game"
+          ]
+        }
+      },
+      {
+        "s": 65.34,
+        "e": 67.97,
+        "en": "'Cause we're young, and we're reckless",
+        "fa": "چون ما جوانیم و بی‌پروا هستیم"
+      },
+      {
+        "s": 68.02,
+        "e": 70.02,
+        "en": "We'll take this way too far",
+        "fa": "ما این کار را بیش از حد پیش خواهیم برد",
+        "blank": {
+          "word": "take",
+          "options": [
+            "king",
+            "matter",
+            "take",
+            "keep"
+          ]
+        }
+      },
+      {
+        "s": 70.07,
+        "e": 72.86,
+        "en": "It'll leave you breathless, mm",
+        "fa": "نفس‌تان را بند می‌آورد، مم"
+      },
+      {
+        "s": 72.91,
+        "e": 74.78,
+        "en": "Or with a nasty scar",
+        "fa": "یا با یک جای زخم زشت",
+        "blank": {
+          "word": "nasty",
+          "options": [
+            "friends",
+            "night",
+            "nasty",
+            "list"
+          ]
+        }
+      },
+      {
+        "s": 74.83,
+        "e": 77.07,
+        "en": "Got a long list of ex-lovers",
+        "fa": "لیست بلندی از معشوقه‌های سابق دارم"
+      },
+      {
+        "s": 77.12,
+        "e": 80.08,
+        "en": "They'll tell you I'm insane",
+        "fa": "به شما خواهند گفت که من دیوانه‌ام"
+      },
+      {
+        "s": 80.13,
+        "e": 83.66,
+        "en": "But I've got a blank space, baby",
+        "fa": "اما من یک فضای خالی دارم، عزیزم",
+        "blank": {
+          "word": "space",
+          "options": [
+            "save",
+            "space",
+            "turn",
+            "cry"
+          ]
+        }
+      },
+      {
+        "s": 83.71,
+        "e": 90.79,
+        "en": "And I'll write your name",
+        "fa": "و من نام شما را خواهم نوشت"
+      },
+      {
+        "s": 90.84,
+        "e": 93.13,
+        "en": "Cherry lips, crystal skies",
+        "fa": "لب‌های گیلاسی، آسمان‌های کریستالی",
+        "blank": {
+          "word": "crystal",
+          "options": [
+            "second",
+            "screaming",
+            "river",
+            "crystal"
+          ]
+        }
+      },
+      {
+        "s": 93.18,
+        "e": 95.55,
+        "en": "I could show you incredible things",
+        "fa": "می‌توانم چیزهای باورنکردنی به شما نشان دهم"
+      },
+      {
+        "s": 95.6,
+        "e": 97.13,
+        "en": "Stolen kisses, pretty lies",
+        "fa": "بوسه‌های دزدیده شده، دروغ‌های زیبا"
+      },
+      {
+        "s": 97.18,
+        "e": 100.33,
+        "en": "You're the king, baby, I'm your queen",
+        "fa": "تو پادشاهی عزیزم، من ملکه تو هستم",
+        "blank": {
+          "word": "queen",
+          "options": [
+            "down",
+            "river",
+            "mind",
+            "queen"
+          ]
+        }
+      },
+      {
+        "s": 100.38,
+        "e": 102.9,
+        "en": "Find out what you want",
+        "fa": "آنچه را که می‌خواهید پیدا کنید"
+      },
+      {
+        "s": 102.95,
+        "e": 104.99,
+        "en": "Be that girl for a month",
+        "fa": "برای یک ماه آن دختر باشید",
+        "blank": {
+          "word": "month",
+          "options": [
+            "skies",
+            "wind",
+            "month",
+            "high"
+          ]
+        }
+      },
+      {
+        "s": 105.04,
+        "e": 110.24,
+        "en": "Wait, the worst is yet to come, oh no",
+        "fa": "صبر کن، بدترین چیز هنوز نیامده، آه نه"
+      },
+      {
+        "s": 110.29,
+        "e": 112.99,
+        "en": "Screaming, crying, perfect storms",
+        "fa": "فریاد زدن، گریه کردن، طوفان‌های شدید"
+      },
+      {
+        "s": 113.04,
+        "e": 115.46,
+        "en": "I can make all the tables turn",
+        "fa": "می‌توانم اوضاع را کاملاً تغییر دهم",
+        "blank": {
+          "word": "tables",
+          "options": [
+            "write",
+            "tables",
+            "again",
+            "skies"
+          ]
+        }
+      },
+      {
+        "s": 115.51,
+        "e": 118.04,
+        "en": "Rose garden filled with thorns",
+        "fa": "باغ گل رز پر از خار"
+      },
+      {
+        "s": 118.09,
+        "e": 120.6,
+        "en": "Keep you second guessing like",
+        "fa": "همیشه باعث می‌شود شک و تردید داشته باشید، مثلاً",
+        "blank": {
+          "word": "guessing",
+          "options": [
+            "without",
+            "guessing",
+            "second",
+            "thorns"
+          ]
+        }
+      },
+      {
+        "s": 120.65,
+        "e": 122.27,
+        "en": "\"Oh, my God, who is she?\"",
+        "fa": "«وای خدای من، این کیست؟»"
+      },
+      {
+        "s": 122.32,
+        "e": 124.87,
+        "en": "I get drunk on jealousy",
+        "fa": "از حسادت مست می‌شوم"
+      },
+      {
+        "s": 124.92,
+        "e": 128.29,
+        "en": "But you'll come back each time you leave",
+        "fa": "اما هر بار که بروید، برمی‌گردید"
+      },
+      {
+        "s": 128.34,
+        "e": 130.63,
+        "en": "'Cause, darling, I'm a nightmare dressed like a daydream",
+        "fa": "چون عزیزم، من کابوسی هستم که مثل یک رویای بیداری لباس پوشیده است",
+        "blank": {
+          "word": "nightmare",
+          "options": [
+            "together",
+            "nightmare",
+            "madness",
+            "crystal"
+          ]
+        }
+      },
+      {
+        "s": 130.68,
+        "e": 132.39,
+        "en": "So it's gonna be forever",
+        "fa": "پس برای همیشه همین‌طور خواهد بود"
+      },
+      {
+        "s": 132.44,
+        "e": 134.93,
+        "en": "Or it's gonna go down in flames",
+        "fa": "وگرنه در آتش خواهد سوخت",
+        "blank": {
+          "word": "flames",
+          "options": [
+            "flames",
+            "darling",
+            "break",
+            "tell"
+          ]
+        }
+      },
+      {
+        "s": 134.98,
+        "e": 137.6,
+        "en": "You can tell me when it's over, mm",
+        "fa": "می‌توانید به من بگویید که چه زمانی تمام می‌شود،‌ مم"
+      },
+      {
+        "s": 137.65,
+        "e": 139.79,
+        "en": "If the high was worth the pain",
+        "fa": "اگر این لذت ارزش این درد را داشت"
+      },
+      {
+        "s": 139.84,
+        "e": 142.34,
+        "en": "Got a long list of ex-lovers",
+        "fa": "لیست بلندی از معشوقه‌های سابق دارم",
+        "blank": {
+          "word": "lovers",
+          "options": [
+            "tell",
+            "things",
+            "lovers",
+            "gonna"
+          ]
+        }
+      },
+      {
+        "s": 142.39,
+        "e": 145.04,
+        "en": "They'll tell you I'm insane",
+        "fa": "به شما خواهند گفت که من دیوانه‌ام"
+      },
+      {
+        "s": 145.09,
+        "e": 147.5,
+        "en": "'Cause you know I love the players",
+        "fa": "چون می‌دانی که من عاشق بازیکنان هستم",
+        "blank": {
+          "word": "players",
+          "options": [
+            "players",
+            "reason",
+            "drunk",
+            "passport"
+          ]
+        }
+      },
+      {
+        "s": 147.55,
+        "e": 150.09,
+        "en": "And you love the game",
+        "fa": "و شما عاشق بازی هستید"
+      },
+      {
+        "s": 150.14,
+        "e": 152.76,
+        "en": "'Cause we're young, and we're reckless (oh-ooh)",
+        "fa": "چون ما جوونیم و بی‌پروا هستیم (اوه-اوه)",
+        "blank": {
+          "word": "reckless",
+          "options": [
+            "everything",
+            "sister",
+            "reckless",
+            "storms"
+          ]
+        }
+      },
+      {
+        "s": 152.81,
+        "e": 154.98,
+        "en": "We'll take this way too far",
+        "fa": "ما این کار را بیش از حد پیش خواهیم برد"
+      },
+      {
+        "s": 155.03,
+        "e": 158.01,
+        "en": "It'll leave you breathless, mm (oh)",
+        "fa": "نفس‌تون رو بند میاره، مم (اوه)"
+      },
+      {
+        "s": 158.06,
+        "e": 160.21,
+        "en": "Or with a nasty scar",
+        "fa": "یا با یک جای زخم زشت",
+        "blank": {
+          "word": "nasty",
+          "options": [
+            "cover",
+            "dressed",
+            "nasty",
+            "time"
+          ]
+        }
+      },
+      {
+        "s": 160.26,
+        "e": 162.5,
+        "en": "Got a long list of ex-lovers",
+        "fa": "لیست بلندی از معشوقه‌های سابق دارم"
+      },
+      {
+        "s": 162.55,
+        "e": 165.05,
+        "en": "They'll tell you I'm insane (insane)",
+        "fa": "به شما خواهند گفت که من دیوانه‌ام (دیوانه)",
+        "blank": {
+          "word": "insane",
+          "options": [
+            "flames",
+            "free",
+            "sister",
+            "insane"
+          ]
+        }
+      },
+      {
+        "s": 165.1,
+        "e": 168.01,
+        "en": "But I've got a blank space, baby",
+        "fa": "اما من یک فضای خالی دارم، عزیزم"
+      },
+      {
+        "s": 168.06,
+        "e": 170.25,
+        "en": "And I'll write your name",
+        "fa": "و من نام شما را خواهم نوشت"
+      },
+      {
+        "s": 170.3,
+        "e": 175.24,
+        "en": "Boys only want love if it's torture",
+        "fa": "پسرها فقط وقتی عشق می‌خواهند که شکنجه باشد",
+        "blank": {
+          "word": "torture",
+          "options": [
+            "month",
+            "screaming",
+            "torture",
+            "stolen"
+          ]
+        }
+      },
+      {
+        "s": 175.29,
+        "e": 180.21,
+        "en": "Don't say I didn't, say I didn't warn ya",
+        "fa": "نگویید که من نگفتم، نگویید که من به شما هشدار ندادم"
+      },
+      {
+        "s": 180.26,
+        "e": 184.83,
+        "en": "Boys only want love if it's torture",
+        "fa": "پسرها فقط وقتی عشق می‌خواهند که شکنجه باشد",
+        "blank": {
+          "word": "torture",
+          "options": [
+            "torture",
+            "without",
+            "young",
+            "pretty"
+          ]
+        }
+      },
+      {
+        "s": 184.88,
+        "e": 190.32,
+        "en": "Don't say I didn't, say I didn't warn ya",
+        "fa": "نگویید که من نگفتم، نگویید که من به شما هشدار ندادم"
+      },
+      {
+        "s": 190.37,
+        "e": 192.47,
+        "en": "So it's gonna be forever",
+        "fa": "پس برای همیشه همین‌طور خواهد بود"
+      },
+      {
+        "s": 192.52,
+        "e": 194.97,
+        "en": "Or it's gonna go down in flames",
+        "fa": "وگرنه در آتش خواهد سوخت",
+        "blank": {
+          "word": "flames",
+          "options": [
+            "danger",
+            "money",
+            "flames",
+            "weekend"
+          ]
+        }
+      },
+      {
+        "s": 195.02,
+        "e": 197.62,
+        "en": "You can tell me when it's over (over)",
+        "fa": "می‌توانی به من بگویی که چه زمانی تمام می‌شود (تمام می‌شود)"
+      },
+      {
+        "s": 197.67,
+        "e": 199.81,
+        "en": "If the high was worth the pain",
+        "fa": "اگر این لذت ارزش این درد را داشت",
+        "blank": {
+          "word": "worth",
+          "options": [
+            "read",
+            "before",
+            "shadow",
+            "worth"
+          ]
+        }
+      },
+      {
+        "s": 199.86,
+        "e": 202.09,
+        "en": "Got a long list of ex-lovers",
+        "fa": "لیست بلندی از معشوقه‌های سابق دارم"
+      },
+      {
+        "s": 202.14,
+        "e": 205.01,
+        "en": "They'll tell you I'm insane",
+        "fa": "به شما خواهند گفت که من دیوانه‌ام"
+      },
+      {
+        "s": 205.06,
+        "e": 207.56,
+        "en": "'Cause you know I love the players",
+        "fa": "چون می‌دانی که من عاشق بازیکنان هستم",
+        "blank": {
+          "word": "players",
+          "options": [
+            "nothing",
+            "players",
+            "again",
+            "better"
+          ]
+        }
+      },
+      {
+        "s": 207.61,
+        "e": 210.01,
+        "en": "And you love the game",
+        "fa": "و شما عاشق بازی هستید"
+      },
+      {
+        "s": 210.06,
+        "e": 212.83,
+        "en": "'Cause we're young, and we're reckless (yeah)",
+        "fa": "چون ما جوونیم و بی‌فکر (آره)",
+        "blank": {
+          "word": "reckless",
+          "options": [
+            "reckless",
+            "madness",
+            "matter",
+            "reason"
+          ]
+        }
+      },
+      {
+        "s": 212.88,
+        "e": 215.01,
+        "en": "We'll take this way too far (oh)",
+        "fa": "ما این کار رو خیلی دورتر از حدش پیش می‌بریم (اوه)"
+      },
+      {
+        "s": 215.06,
+        "e": 217.6,
+        "en": "It'll leave you breathless, mm",
+        "fa": "نفس‌تان را بند می‌آورد، مم"
+      },
+      {
+        "s": 217.65,
+        "e": 219.88,
+        "en": "Or with a nasty scar (leave a nasty scar)",
+        "fa": "یا با یک جای زخم بد (جای زخم بدی باقی می‌گذارد)",
+        "blank": {
+          "word": "nasty",
+          "options": [
+            "crying",
+            "home",
+            "better",
+            "nasty"
+          ]
+        }
+      },
+      {
+        "s": 219.93,
+        "e": 222.29,
+        "en": "Got a long list of ex-lovers",
+        "fa": "لیست بلندی از معشوقه‌های سابق دارم"
+      },
+      {
+        "s": 222.34,
+        "e": 224.75,
+        "en": "They'll tell you I'm insane",
+        "fa": "به شما خواهند گفت که من دیوانه‌ام",
+        "blank": {
+          "word": "insane",
+          "options": [
+            "laugh",
+            "insane",
+            "guys",
+            "next"
+          ]
+        }
+      },
+      {
+        "s": 224.8,
+        "e": 228.13,
+        "en": "But I've got a blank space, baby",
+        "fa": "اما من یک فضای خالی دارم، عزیزم"
+      },
+      {
+        "s": 228.18,
+        "e": 232.0,
+        "en": "And I'll write your name",
+        "fa": "و من نام شما را خواهم نوشت"
+      }
+    ]
+  },
+  {
+    "id": "song_fix_you",
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "level": "B2",
+    "genre": "Alternative",
+    "genreFa": "آلترناتیو",
+    "audioUrl": "music/song_fix_you.mp3",
+    "coverUrl": "music/song_fix_you.jpg",
+    "durationSec": 291.1,
+    "slang": [
+      {
+        "phrase": "fix you",
+        "meaningFa": "التیام بخشیدن / حالت را خوب کردن",
+        "noteFa": "در اینجا به معنی ترمیم روحیه و کمک به عبور از غم است.",
+        "exampleEn": "And I will try to fix you"
+      },
+      {
+        "phrase": "in love",
+        "meaningFa": "عاشق / دلباخته",
+        "noteFa": "ترکیب پرکاربرد با حرف اضافه in برای توصیف وضعیت عاشقی.",
+        "exampleEn": "When you're too in love to let it go"
+      },
+      {
+        "phrase": "try your best",
+        "meaningFa": "تمام تلاشت را کردن",
+        "noteFa": "کالوکیشن پایه و ضروری برای تشویق دیگران.",
+        "exampleEn": "When you try your best, but you don't succeed"
+      },
+      {
+        "phrase": "stuck in reverse",
+        "meaningFa": "درجا زدن / عقب‌گرد کردن",
+        "noteFa": "استعاره زیبا برای گیر افتادن در گذشته یا پیشرفت نکردن.",
+        "exampleEn": "Stuck in reverse"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0.0,
+        "e": 5.63,
+        "en": "When you try your best, but you don't succeed",
+        "fa": "وقتی تمام تلاشت را می‌کنی، اما موفق نمی‌شوی",
+        "blank": {
+          "word": "succeed",
+          "options": [
+            "replace",
+            "succeed",
+            "everyone",
+            "tears"
+          ]
+        }
+      },
+      {
+        "s": 17.13,
+        "e": 24.23,
+        "en": "When you get what you want, but not what you need",
+        "fa": "وقتی چیزی را که می‌خواهید به دست می‌آورید، اما نه چیزی را که به آن نیاز دارید"
+      },
+      {
+        "s": 24.28,
+        "e": 30.82,
+        "en": "When you feel so tired, but you can't sleep",
+        "fa": "وقتی خیلی خسته هستید، اما نمی‌توانید بخوابید",
+        "blank": {
+          "word": "tired",
+          "options": [
+            "tired",
+            "lose",
+            "nothing",
+            "mind"
+          ]
+        }
+      },
+      {
+        "s": 30.87,
+        "e": 37.9,
+        "en": "Stuck in reverse",
+        "fa": "گیر کردن در دنده عقب"
+      },
+      {
+        "s": 37.95,
+        "e": 45.32,
+        "en": "And the tears come streaming down your face",
+        "fa": "و اشک‌ها از صورتتان جاری می‌شود",
+        "blank": {
+          "word": "streaming",
+          "options": [
+            "reverse",
+            "everyone",
+            "through",
+            "streaming"
+          ]
+        }
+      },
+      {
+        "s": 45.37,
+        "e": 53.27,
+        "en": "When you lose something you can't replace",
+        "fa": "وقتی چیزی را از دست می‌دهید که نمی‌توانید جایگزینش کنید"
+      },
+      {
+        "s": 53.32,
+        "e": 61.32,
+        "en": "When you love someone, but it goes to waste",
+        "fa": "وقتی کسی را دوست داری، اما این عشق به هدر می‌رود",
+        "blank": {
+          "word": "someone",
+          "options": [
+            "around",
+            "stranger",
+            "cover",
+            "someone"
+          ]
+        }
+      },
+      {
+        "s": 66.57,
+        "e": 69.14,
+        "en": "Could it be worse?",
+        "fa": "آیا ممکن است بدتر از این هم باشد؟"
+      },
+      {
+        "s": 69.19,
+        "e": 75.72,
+        "en": "Lights will guide you home",
+        "fa": "چراغ‌ها شما را به خانه هدایت می‌کنند",
+        "blank": {
+          "word": "guide",
+          "options": [
+            "outside",
+            "life",
+            "fear",
+            "guide"
+          ]
+        }
+      },
+      {
+        "s": 75.77,
+        "e": 82.61,
+        "en": "And ignite your bones",
+        "fa": "و استخوان‌هایتان را آتش بزند"
+      },
+      {
+        "s": 82.66,
+        "e": 90.66,
+        "en": "And I will try to fix you",
+        "fa": "و من سعی خواهم کرد شما را درمان کنم"
+      },
+      {
+        "s": 102.44,
+        "e": 109.0,
+        "en": "And high up above, or down below",
+        "fa": "و در بالا، یا در پایین",
+        "blank": {
+          "word": "above",
+          "options": [
+            "hope",
+            "always",
+            "above",
+            "outside"
+          ]
+        }
+      },
+      {
+        "s": 109.05,
+        "e": 112.66,
+        "en": "When you're too in love to let it go",
+        "fa": "وقتی آنقدر عاشق هستید که نمی‌توانید رها کنید"
+      },
+      {
+        "s": 112.71,
+        "e": 120.71,
+        "en": "But if you never try, you'll never know",
+        "fa": "اما اگر هرگز تلاش نکنید، هرگز نخواهید دانست"
+      },
+      {
+        "s": 122.79,
+        "e": 130.79,
+        "en": "Just what you're worth",
+        "fa": "دقیقاً همان چیزی که ارزشش را دارید",
+        "blank": {
+          "word": "worth",
+          "options": [
+            "worth",
+            "tear",
+            "heart",
+            "take"
+          ]
+        }
+      },
+      {
+        "s": 132.55,
+        "e": 139.15,
+        "en": "Lights will guide you home",
+        "fa": "چراغ‌ها شما را به خانه هدایت می‌کنند"
+      },
+      {
+        "s": 139.2,
+        "e": 146.2,
+        "en": "And ignite your bones",
+        "fa": "و استخوان‌هایتان را آتش بزند",
+        "blank": {
+          "word": "bones",
+          "options": [
+            "bones",
+            "save",
+            "find",
+            "reverse"
+          ]
+        }
+      },
+      {
+        "s": 146.25,
+        "e": 154.25,
+        "en": "And I will try to fix you",
+        "fa": "و من سعی خواهم کرد شما را درمان کنم"
+      },
+      {
+        "s": 208.69,
+        "e": 214.57,
+        "en": "Tears stream down your face",
+        "fa": "اشک از چشمانتان سرازیر می‌شود"
+      },
+      {
+        "s": 214.62,
+        "e": 221.22,
+        "en": "When you lose something you cannot replace",
+        "fa": "وقتی چیزی را از دست می‌دهید که نمی‌توانید جایگزینش کنید",
+        "blank": {
+          "word": "something",
+          "options": [
+            "everyone",
+            "brother",
+            "something",
+            "together"
+          ]
+        }
+      },
+      {
+        "s": 221.27,
+        "e": 228.41,
+        "en": "Tears stream down your face, and I",
+        "fa": "اشک از چشمانتان جاری می‌شود و من"
+      },
+      {
+        "s": 228.46,
+        "e": 236.46,
+        "en": "Tears stream down your face",
+        "fa": "اشک از چشمانتان سرازیر می‌شود",
+        "blank": {
+          "word": "stream",
+          "options": [
+            "stream",
+            "song",
+            "hold",
+            "give"
+          ]
+        }
+      },
+      {
+        "s": 242.17,
+        "e": 248.98,
+        "en": "I promise you I will learn from my mistakes",
+        "fa": "به شما قول می‌دهم که از اشتباهاتم درس بگیرم"
+      },
+      {
+        "s": 249.03,
+        "e": 257.03,
+        "en": "Tears stream down your face, and I",
+        "fa": "اشک از چشمانتان جاری می‌شود و من",
+        "blank": {
+          "word": "stream",
+          "options": [
+            "best",
+            "rain",
+            "tear",
+            "stream"
+          ]
+        }
+      },
+      {
+        "s": 259.36,
+        "e": 267.36,
+        "en": "Lights will guide you home",
+        "fa": "چراغ‌ها شما را به خانه هدایت می‌کنند"
+      },
+      {
+        "s": 269.34,
+        "e": 276.39,
+        "en": "And ignite your bones",
+        "fa": "و استخوان‌هایتان را آتش بزند"
+      },
+      {
+        "s": 276.44,
+        "e": 284.44,
+        "en": "And I will try to fix you",
+        "fa": "و من سعی خواهم کرد شما را درمان کنم"
+      }
+    ]
+  },
+  {
+    "id": "song_believer",
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "level": "B2",
+    "genre": "Rock",
+    "genreFa": "راک",
+    "audioUrl": "music/song_believer.mp3",
+    "coverUrl": "music/song_believer.jpg",
+    "durationSec": 173.0,
+    "slang": [
+      {
+        "phrase": "first things first",
+        "meaningFa": "اول از همه / هر چیز به جای خودش",
+        "noteFa": "عبارت بسیار پرکاربرد برای اولویت‌بندی کارها.",
+        "exampleEn": "First things first"
+      },
+      {
+        "phrase": "fired up",
+        "meaningFa": "پر از هیجان و انگیزه / عصبی و مصمم",
+        "noteFa": "اصطلاح محاوره‌ای برای انرژی بالا و آماده بودن برای اقدام.",
+        "exampleEn": "I'm fired up and tired of the way that things have been, oh-ooh"
+      },
+      {
+        "phrase": "tired of",
+        "meaningFa": "خسته از / کلافه از",
+        "noteFa": "ترکیب صفت و حرف اضافه پرکاربرد برای بیان بی‌حوصلگی از یک وضعیت تکراری.",
+        "exampleEn": "I'm fired up and tired of the way that things have been, oh-ooh"
+      },
+      {
+        "phrase": "master of my sea",
+        "meaningFa": "ناخدای سرنوشت خودم",
+        "noteFa": "استعاره ادبی به معنی کنترل کامل بر زندگی خود.",
+        "exampleEn": "I'm the one at the sail, I'm the master of my sea, oh-ooh"
+      }
+    ],
+    "lines": [
+      {
+        "s": 2.98,
+        "e": 4.57,
+        "en": "First things first",
+        "fa": "اولین اولویت .",
+        "blank": {
+          "word": "things",
+          "options": [
+            "head",
+            "things",
+            "veins",
+            "ones"
+          ]
+        }
+      },
+      {
+        "s": 4.62,
+        "e": 7.44,
+        "en": "I'ma say all the words inside my head",
+        "fa": "می‌خوام همه‌ی کلماتی رو که تو ذهنم دارم بگم"
+      },
+      {
+        "s": 7.49,
+        "e": 13.51,
+        "en": "I'm fired up and tired of the way that things have been, oh-ooh",
+        "fa": "من خسته و کلافه‌ام از وضعیتی که پیش آمده، اوه-اوه",
+        "blank": {
+          "word": "things",
+          "options": [
+            "look",
+            "road",
+            "word",
+            "things"
+          ]
+        }
+      },
+      {
+        "s": 13.56,
+        "e": 18.34,
+        "en": "The way that things have been, oh-ooh",
+        "fa": "همانطور که اوضاع بوده است، اوه-اوه"
+      },
+      {
+        "s": 18.39,
+        "e": 19.97,
+        "en": "Second thing second",
+        "fa": "نکته دوم"
+      },
+      {
+        "s": 20.02,
+        "e": 22.96,
+        "en": "Don't you tell me what you think that I could be",
+        "fa": "به من نگو که فکر می‌کنی من می‌توانم چه کسی باشم",
+        "blank": {
+          "word": "think",
+          "options": [
+            "taking",
+            "think",
+            "turn",
+            "heaven"
+          ]
+        }
+      },
+      {
+        "s": 23.01,
+        "e": 28.83,
+        "en": "I'm the one at the sail, I'm the master of my sea, oh-ooh",
+        "fa": "من همان کسی هستم که بادبان را در دست دارد، من ارباب دریای خودم هستم، اوه-اوه"
+      },
+      {
+        "s": 28.88,
+        "e": 33.53,
+        "en": "The master of my sea, oh-ooh",
+        "fa": "ارباب دریای من، اوه-اوه",
+        "blank": {
+          "word": "master",
+          "options": [
+            "master",
+            "taking",
+            "give",
+            "ground"
+          ]
+        }
+      },
+      {
+        "s": 33.58,
+        "e": 35.1,
+        "en": "I was broken from a young age",
+        "fa": "از سنین کودکی شکسته بودم"
+      },
+      {
+        "s": 35.15,
+        "e": 37.27,
+        "en": "Taking my sulking to the masses",
+        "fa": "ترشرویی‌ام را به میان توده‌ها می‌برم"
+      },
+      {
+        "s": 37.32,
+        "e": 39.0,
+        "en": "Writing my poems for the few",
+        "fa": "نوشتن اشعارم برای عده‌ای معدود",
+        "blank": {
+          "word": "poems",
+          "options": [
+            "mind",
+            "miss",
+            "poems",
+            "sleep"
+          ]
+        }
+      },
+      {
+        "s": 39.05,
+        "e": 41.26,
+        "en": "That look at me, took to me, shook to me, feeling me",
+        "fa": "آن نگاه به من، مرا به خود جذب کرد، مرا تکان داد، مرا احساس کرد"
+      },
+      {
+        "s": 41.31,
+        "e": 42.99,
+        "en": "Singing from heartache from the pain",
+        "fa": "آواز خواندن از دل‌شکستگی، از درد",
+        "blank": {
+          "word": "heartache",
+          "options": [
+            "heartache",
+            "bullets",
+            "feeling",
+            "brother"
+          ]
+        }
+      },
+      {
+        "s": 43.04,
+        "e": 44.74,
+        "en": "Taking my message from the veins",
+        "fa": "پیام من را از رگ‌هایم می‌گیرد"
+      },
+      {
+        "s": 44.79,
+        "e": 46.61,
+        "en": "Speaking my lesson from the brain",
+        "fa": "بیان درسی که از مغزم آموخته‌ام"
+      },
+      {
+        "s": 46.66,
+        "e": 50.32,
+        "en": "Seeing the beauty through the...",
+        "fa": "دیدن زیبایی از طریق...",
+        "blank": {
+          "word": "through",
+          "options": [
+            "angel",
+            "through",
+            "feeling",
+            "break"
+          ]
+        }
+      },
+      {
+        "s": 50.37,
+        "e": 50.93,
+        "en": "Pain!",
+        "fa": "درد"
+      },
+      {
+        "s": 50.98,
+        "e": 58.01,
+        "en": "You made me a, you made me a believer, believer",
+        "fa": "تو باعث شدی من، تو باعث شدی من ایمان بیاورم، ایمان بیاورم",
+        "blank": {
+          "word": "believer",
+          "options": [
+            "things",
+            "season",
+            "believer",
+            "minute"
+          ]
+        }
+      },
+      {
+        "s": 58.06,
+        "e": 58.68,
+        "en": "Pain!",
+        "fa": "درد"
+      },
+      {
+        "s": 58.73,
+        "e": 64.61,
+        "en": "You break me down and build me up, believer, believer",
+        "fa": "تو من را می‌شکنی و می‌سازی، ای مؤمن، ای مؤمن"
+      },
+      {
+        "s": 64.66,
+        "e": 66.37,
+        "en": "Pain!",
+        "fa": "درد",
+        "blank": {
+          "word": "Pain",
+          "options": [
+            "Minute",
+            "Pain",
+            "Build",
+            "Mother"
+          ]
+        }
+      },
+      {
+        "s": 66.42,
+        "e": 70.14,
+        "en": "Oh, let the bullets fly, oh, let them rain",
+        "fa": "اوه، بگذارید گلوله‌ها پرواز کنند، اوه، بگذارید مثل باران ببارند"
+      },
+      {
+        "s": 70.19,
+        "e": 73.2,
+        "en": "My life, my love, my drive, it came from...",
+        "fa": "زندگی من، عشق من، انگیزه‌ام، از...",
+        "blank": {
+          "word": "drive",
+          "options": [
+            "drive",
+            "slow",
+            "keep",
+            "pain"
+          ]
+        }
+      },
+      {
+        "s": 73.25,
+        "e": 74.02,
+        "en": "Pain!",
+        "fa": "درد"
+      },
+      {
+        "s": 74.07,
+        "e": 79.88,
+        "en": "You made me a, you made me a believer, believer",
+        "fa": "تو باعث شدی من، تو باعث شدی من ایمان بیاورم، ایمان بیاورم"
+      },
+      {
+        "s": 79.93,
+        "e": 81.43,
+        "en": "Third things third",
+        "fa": "نکته سوم",
+        "blank": {
+          "word": "things",
+          "options": [
+            "things",
+            "lesson",
+            "star",
+            "away"
+          ]
+        }
+      },
+      {
+        "s": 81.48,
+        "e": 84.3,
+        "en": "Send a prayer to the ones up above",
+        "fa": "برای کسانی که در بالا هستند دعا کنید"
+      },
+      {
+        "s": 84.35,
+        "e": 90.11,
+        "en": "All the hate that you've heard has turned your spirit to a dove, oh-ooh",
+        "fa": "تمام نفرت‌هایی که شنیده‌ای روحت را به یک کبوتر تبدیل کرده است، اوه-اوه",
+        "blank": {
+          "word": "turned",
+          "options": [
+            "masses",
+            "around",
+            "turned",
+            "flowin"
+          ]
+        }
+      },
+      {
+        "s": 90.16,
+        "e": 94.76,
+        "en": "Your spirit up above, oh-ooh",
+        "fa": "روح تو در بالا، اوه-اوه"
+      },
+      {
+        "s": 94.81,
+        "e": 96.86,
+        "en": "I was choking in the crowd",
+        "fa": "در میان جمعیت داشتم خفه می‌شدم"
+      },
+      {
+        "s": 96.91,
+        "e": 98.69,
+        "en": "Living my brain up in the cloud",
+        "fa": "مغزم را در ابر نگه می‌دارم",
+        "blank": {
+          "word": "brain",
+          "options": [
+            "brain",
+            "second",
+            "hurt",
+            "hand"
+          ]
+        }
+      },
+      {
+        "s": 98.74,
+        "e": 100.67,
+        "en": "Falling like ashes to the ground",
+        "fa": "مثل خاکستر روی زمین می‌افتم"
+      },
+      {
+        "s": 100.72,
+        "e": 102.61,
+        "en": "Hoping my feelings, they would drown",
+        "fa": "امیدوار بودم که احساساتم غرق شوند",
+        "blank": {
+          "word": "feelings",
+          "options": [
+            "everything",
+            "bullets",
+            "mother",
+            "feelings"
+          ]
+        }
+      },
+      {
+        "s": 102.66,
+        "e": 104.05,
+        "en": "But they never did, ever lived",
+        "fa": "اما هرگز این کار را نکردند، هرگز زندگی نکردند"
+      },
+      {
+        "s": 104.1,
+        "e": 105.87,
+        "en": "Ebbing and flowing, inhibited, limited",
+        "fa": "فروکش‌کننده و جاری، مهارشده، محدود"
+      },
+      {
+        "s": 105.92,
+        "e": 107.91,
+        "en": "Till it broke open and it rained down",
+        "fa": "تا اینکه شکست و بارید",
+        "blank": {
+          "word": "rained",
+          "options": [
+            "rained",
+            "writing",
+            "reason",
+            "heard"
+          ]
+        }
+      },
+      {
+        "s": 107.96,
+        "e": 111.53,
+        "en": "It rained down, like...",
+        "fa": "باران می‌بارید، مثل..."
+      },
+      {
+        "s": 111.58,
+        "e": 112.46,
+        "en": "Pain!",
+        "fa": "درد",
+        "blank": {
+          "word": "Pain",
+          "options": [
+            "Things",
+            "Send",
+            "Pain",
+            "Last"
+          ]
+        }
+      },
+      {
+        "s": 112.51,
+        "e": 119.32,
+        "en": "You made me a, you made me a believer, believer",
+        "fa": "تو باعث شدی من، تو باعث شدی من ایمان بیاورم، ایمان بیاورم"
+      },
+      {
+        "s": 119.37,
+        "e": 120.22,
+        "en": "Pain!",
+        "fa": "درد"
+      },
+      {
+        "s": 120.27,
+        "e": 126.21,
+        "en": "You break me down, you build me up, believer, believer",
+        "fa": "تو منو می‌شکنی، تو منو می‌سازی، ای باورمند، ای باورمند",
+        "blank": {
+          "word": "believer",
+          "options": [
+            "silver",
+            "believer",
+            "nothing",
+            "around"
+          ]
+        }
+      },
+      {
+        "s": 126.26,
+        "e": 131.69,
+        "en": "Pain, oh, let the bullets fly, oh, let them rain",
+        "fa": "درد، آه، بگذار گلوله‌ها پرواز کنند، آه، بگذار مثل باران ببارند"
+      },
+      {
+        "s": 131.74,
+        "e": 134.46,
+        "en": "My life, my love, my drive, it came from",
+        "fa": "زندگی من، عشق من، انگیزه‌ام، همه‌اش از",
+        "blank": {
+          "word": "drive",
+          "options": [
+            "find",
+            "brain",
+            "drive",
+            "paper"
+          ]
+        }
+      },
+      {
+        "s": 134.51,
+        "e": 135.38,
+        "en": "Pain!",
+        "fa": "درد"
+      },
+      {
+        "s": 135.43,
+        "e": 141.35,
+        "en": "You made me a, you made me a believer, believer",
+        "fa": "تو باعث شدی من، تو باعث شدی من ایمان بیاورم، ایمان بیاورم"
+      },
+      {
+        "s": 141.4,
+        "e": 145.82,
+        "en": "Last things last, by the grace of the fire and the flames",
+        "fa": "آخرین چیزها در آخر، به لطف آتش و شعله‌ها",
+        "blank": {
+          "word": "things",
+          "options": [
+            "everyone",
+            "things",
+            "stay",
+            "thing"
+          ]
+        }
+      },
+      {
+        "s": 145.87,
+        "e": 151.53,
+        "en": "You're the face of the future, the blood in my veins, oh-ooh",
+        "fa": "تو چهره آینده‌ای، خون رگ‌های منی، اوه-اوه"
+      },
+      {
+        "s": 151.58,
+        "e": 156.47,
+        "en": "The blood in my veins, oh-ooh",
+        "fa": "خون رگ‌های من، اوه-اوه",
+        "blank": {
+          "word": "veins",
+          "options": [
+            "make",
+            "driver",
+            "veins",
+            "nothing"
+          ]
+        }
+      },
+      {
+        "s": 156.52,
+        "e": 158.58,
+        "en": "But they never did, ever lived, ebbin' and flowin'",
+        "fa": "اما هرگز این کار را نکردند، همیشه زندگی کردند، با فراز و نشیب"
+      },
+      {
+        "s": 158.63,
+        "e": 161.58,
+        "en": "Inhibited, limited 'til it broke open and rained down",
+        "fa": "سرکوب‌شده، محدود، تا اینکه سر باز کرد و بارید"
+      },
+      {
+        "s": 161.63,
+        "e": 165.16,
+        "en": "It rained down like",
+        "fa": "مثل این بود که",
+        "blank": {
+          "word": "rained",
+          "options": [
+            "drive",
+            "hope",
+            "rained",
+            "gold"
+          ]
+        }
+      },
+      {
+        "s": 165.21,
+        "e": 166.18,
+        "en": "Pain!",
+        "fa": "درد"
+      },
+      {
+        "s": 166.23,
+        "e": 172.91,
+        "en": "You made me a, you made me a believer, believer",
+        "fa": "تو باعث شدی من، تو باعث شدی من ایمان بیاورم، ایمان بیاورم",
+        "blank": {
+          "word": "believer",
+          "options": [
+            "masses",
+            "turned",
+            "sulking",
+            "believer"
+          ]
+        }
+      },
+      {
+        "s": 172.96,
+        "e": 173.84,
+        "en": "Pain!",
+        "fa": "درد"
+      },
+      {
+        "s": 173.89,
+        "e": 179.74,
+        "en": "You break me down, you build me up, believer, believer",
+        "fa": "تو منو می‌شکنی، تو منو می‌سازی، ای باورمند، ای باورمند"
+      },
+      {
+        "s": 179.79,
+        "e": 185.19,
+        "en": "Pain, oh, let the bullets fly, oh, let them rain",
+        "fa": "درد، آه، بگذار گلوله‌ها پرواز کنند، آه، بگذار مثل باران ببارند",
+        "blank": {
+          "word": "bullets",
+          "options": [
+            "through",
+            "memory",
+            "again",
+            "bullets"
+          ]
+        }
+      },
+      {
+        "s": 185.24,
+        "e": 188.36,
+        "en": "My life, my love, my drive, it came from",
+        "fa": "زندگی من، عشق من، انگیزه‌ام، همه‌اش از"
+      },
+      {
+        "s": 188.41,
+        "e": 189.14,
+        "en": "Pain!",
+        "fa": "درد"
+      }
+    ]
+  },
+  {
+    "id": "song_counting_stars",
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "level": "B2",
+    "genre": "Pop Rock",
+    "genreFa": "پاپ راک",
+    "audioUrl": "music/song_counting_stars.mp3",
+    "coverUrl": "music/song_counting_stars.jpg",
+    "durationSec": 258.2,
+    "slang": [
+      {
+        "phrase": "no more",
+        "meaningFa": "دیگر بس است / دیگر نه",
+        "noteFa": "عبارت تاکیدی برای پایان دادن به یک وضعیت.",
+        "exampleEn": "Said, no more countin' dollars, we'll be countin' stars"
+      },
+      {
+        "phrase": "losin' sleep",
+        "meaningFa": "بی‌خوابی کشیدن (از فکر و خیال)",
+        "noteFa": "اصطلاح روزمره به معنی نگران یا هیجان‌زده بودن.",
+        "exampleEn": "Lately, I been, I been losin' sleep"
+      },
+      {
+        "phrase": "across the line",
+        "meaningFa": "از خط قرمز گذشتن / فراتر رفتن",
+        "noteFa": "اصطلاحی برای عبور از مرز یا محدودیت.",
+        "exampleEn": "Swing my heart across the line"
+      },
+      {
+        "phrase": "prayin' hard",
+        "meaningFa": "با تمام وجود دعا کردن",
+        "noteFa": "ترکیب محاوره‌ای با قید hard برای تاکید بر شدت تلاش یا دعا.",
+        "exampleEn": "But baby, I been, I been prayin' hard"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0.53,
+        "e": 5.38,
+        "en": "Lately, I been, I been losin' sleep",
+        "fa": "اخیراً، من، من خوابم نمی‌بره",
+        "blank": {
+          "word": "losin",
+          "options": [
+            "friend",
+            "wish",
+            "silver",
+            "losin"
+          ]
+        }
+      },
+      {
+        "s": 5.43,
+        "e": 9.08,
+        "en": "Dreamin' about the things that we could be",
+        "fa": "خواب چیزهایی را می‌بینیم که می‌توانستیم باشیم"
+      },
+      {
+        "s": 9.13,
+        "e": 14.23,
+        "en": "But baby, I been, I been prayin' hard",
+        "fa": "اما عزیزم، من خیلی دعا کرده‌ام",
+        "blank": {
+          "word": "prayin",
+          "options": [
+            "prayin",
+            "lessons",
+            "together",
+            "second"
+          ]
+        }
+      },
+      {
+        "s": 14.28,
+        "e": 19.3,
+        "en": "Said, no more countin' dollars, we'll be countin' stars",
+        "fa": "گفت، دیگر دلار نمی‌شماریم، ستاره می‌شماریم"
+      },
+      {
+        "s": 19.35,
+        "e": 27.35,
+        "en": "Yeah, we'll be countin' stars",
+        "fa": "آره، ما ستاره‌ها رو می‌شماریم",
+        "blank": {
+          "word": "countin",
+          "options": [
+            "laugh",
+            "sister",
+            "countin",
+            "prayin"
+          ]
+        }
+      },
+      {
+        "s": 37.69,
+        "e": 40.49,
+        "en": "I see this life like a swingin' vine",
+        "fa": "این زندگی را مثل یک درخت انگور تاب‌خوران می‌بینم"
+      },
+      {
+        "s": 40.54,
+        "e": 42.34,
+        "en": "Swing my heart across the line",
+        "fa": "قلبم را از خط عبور بده"
+      },
+      {
+        "s": 42.39,
+        "e": 44.62,
+        "en": "In my face is flashin' signs",
+        "fa": "تابلوها جلوی چشمم چشمک می‌زنند",
+        "blank": {
+          "word": "flashin",
+          "options": [
+            "flashin",
+            "another",
+            "minute",
+            "lately"
+          ]
+        }
+      },
+      {
+        "s": 44.67,
+        "e": 46.43,
+        "en": "Seek it out and ye shall find",
+        "fa": "جستجو کنید و خواهید یافت"
+      },
+      {
+        "s": 46.48,
+        "e": 48.23,
+        "en": "Old, but I'm not that old",
+        "fa": "پیر، اما نه آنقدر پیر"
+      },
+      {
+        "s": 48.28,
+        "e": 50.25,
+        "en": "Young, but I'm not that bold",
+        "fa": "جوان هستم، اما آنقدرها هم جسور نیستم",
+        "blank": {
+          "word": "Young",
+          "options": [
+            "Young",
+            "Again",
+            "Name",
+            "Mind"
+          ]
+        }
+      },
+      {
+        "s": 50.3,
+        "e": 52.38,
+        "en": "And I don't think the world is sold",
+        "fa": "و فکر نمی‌کنم دنیا فروخته شده باشد"
+      },
+      {
+        "s": 52.43,
+        "e": 54.62,
+        "en": "On just doin' what we're told",
+        "fa": "درباره اینکه فقط کاری را انجام دهیم که به ما گفته می‌شود",
+        "blank": {
+          "word": "doin",
+          "options": [
+            "heart",
+            "fall",
+            "wish",
+            "doin"
+          ]
+        }
+      },
+      {
+        "s": 54.67,
+        "e": 62.21,
+        "en": "I feel somethin' so right doin' the wrong thing",
+        "fa": "احساس می‌کنم انجام کار اشتباه خیلی هم درست است"
+      },
+      {
+        "s": 62.26,
+        "e": 70.11,
+        "en": "And I feel somethin' so wrong doin' the right thing",
+        "fa": "و احساس می‌کنم انجام کار درست خیلی اشتباه است"
+      },
+      {
+        "s": 70.16,
+        "e": 73.96,
+        "en": "I couldn't lie, couldn't lie, couldn't lie",
+        "fa": "نمی‌توانستم دروغ بگویم، نمی‌توانستم دروغ بگویم، نمی‌توانستم دروغ بگویم",
+        "blank": {
+          "word": "couldn",
+          "options": [
+            "couldn",
+            "break",
+            "second",
+            "four"
+          ]
+        }
+      },
+      {
+        "s": 74.01,
+        "e": 77.89,
+        "en": "Everything that kills me makes me feel alive",
+        "fa": "هر چیزی که مرا می‌کشد، باعث می‌شود احساس کنم زنده‌ام"
+      },
+      {
+        "s": 77.94,
+        "e": 81.87,
+        "en": "Lately, I been, I been losin' sleep",
+        "fa": "اخیراً، من، من خوابم نمی‌بره",
+        "blank": {
+          "word": "losin",
+          "options": [
+            "cry",
+            "losin",
+            "friend",
+            "road"
+          ]
+        }
+      },
+      {
+        "s": 81.92,
+        "e": 85.32,
+        "en": "Dreamin' about the things that we could be",
+        "fa": "خواب چیزهایی را می‌بینیم که می‌توانستیم باشیم"
+      },
+      {
+        "s": 85.37,
+        "e": 89.86,
+        "en": "But baby, I been, I been prayin' hard",
+        "fa": "اما عزیزم، من خیلی دعا کرده‌ام"
+      },
+      {
+        "s": 89.91,
+        "e": 93.5,
+        "en": "Said, no more countin' dollars, we'll be countin' stars",
+        "fa": "گفت، دیگر دلار نمی‌شماریم، ستاره می‌شماریم",
+        "blank": {
+          "word": "countin",
+          "options": [
+            "think",
+            "every",
+            "countin",
+            "alive"
+          ]
+        }
+      },
+      {
+        "s": 93.55,
+        "e": 97.83,
+        "en": "Lately, I been, I been losin' sleep",
+        "fa": "اخیراً، من، من خوابم نمی‌بره"
+      },
+      {
+        "s": 97.88,
+        "e": 101.18,
+        "en": "Dreamin' about the things that we could be",
+        "fa": "خواب چیزهایی را می‌بینیم که می‌توانستیم باشیم",
+        "blank": {
+          "word": "things",
+          "options": [
+            "countin",
+            "apart",
+            "things",
+            "sing"
+          ]
+        }
+      },
+      {
+        "s": 101.23,
+        "e": 105.54,
+        "en": "But baby, I been, I been prayin' hard",
+        "fa": "اما عزیزم، من خیلی دعا کرده‌ام"
+      },
+      {
+        "s": 105.59,
+        "e": 113.59,
+        "en": "Said, no more countin' dollars, we'll be, we'll be countin' stars, yeah",
+        "fa": "گفتم، دیگر دلار نمی‌شماریم، ما، ما ستاره‌ها را خواهیم شمرد، آره",
+        "blank": {
+          "word": "countin",
+          "options": [
+            "winter",
+            "outside",
+            "countin",
+            "heart"
+          ]
+        }
+      },
+      {
+        "s": 116.55,
+        "e": 119.01,
+        "en": "I feel your love, and I feel it burn",
+        "fa": "عشق تو را حس می‌کنم، و حس می‌کنم که می‌سوزد"
+      },
+      {
+        "s": 119.06,
+        "e": 121.06,
+        "en": "Down this river, every turn",
+        "fa": "در امتداد این رودخانه، در هر پیچ و خم"
+      },
+      {
+        "s": 121.11,
+        "e": 123.03,
+        "en": "\"Hope\" is our four-letter word",
+        "fa": "«امید» کلمه‌ای چهارحرفی است",
+        "blank": {
+          "word": "letter",
+          "options": [
+            "four",
+            "hide",
+            "angel",
+            "letter"
+          ]
+        }
+      },
+      {
+        "s": 123.08,
+        "e": 124.92,
+        "en": "Make that money, watch it burn",
+        "fa": "پول درآورید، ببینید چگونه خرج می‌شود"
+      },
+      {
+        "s": 124.97,
+        "e": 127.04,
+        "en": "Old, but I'm not that old",
+        "fa": "پیر، اما نه آنقدر پیر"
+      },
+      {
+        "s": 127.09,
+        "e": 128.96,
+        "en": "Young, but I'm not that bold",
+        "fa": "جوان هستم، اما آنقدرها هم جسور نیستم",
+        "blank": {
+          "word": "Young",
+          "options": [
+            "Word",
+            "Hurt",
+            "Sold",
+            "Young"
+          ]
+        }
+      },
+      {
+        "s": 129.01,
+        "e": 131.05,
+        "en": "And I don't think the world is sold",
+        "fa": "و فکر نمی‌کنم دنیا فروخته شده باشد"
+      },
+      {
+        "s": 131.1,
+        "e": 133.07,
+        "en": "On just doin' what we're told",
+        "fa": "درباره اینکه فقط کاری را انجام دهیم که به ما گفته می‌شود"
+      },
+      {
+        "s": 133.12,
+        "e": 140.94,
+        "en": "And I feel somethin' so wrong doin' the right thing",
+        "fa": "و احساس می‌کنم انجام کار درست خیلی اشتباه است",
+        "blank": {
+          "word": "somethin",
+          "options": [
+            "things",
+            "lessons",
+            "somethin",
+            "outside"
+          ]
+        }
+      },
+      {
+        "s": 140.99,
+        "e": 144.81,
+        "en": "I couldn't lie, couldn't lie, couldn't lie",
+        "fa": "نمی‌توانستم دروغ بگویم، نمی‌توانستم دروغ بگویم، نمی‌توانستم دروغ بگویم"
+      },
+      {
+        "s": 144.86,
+        "e": 148.77,
+        "en": "Everything that drowns me makes me wanna fly",
+        "fa": "هر چیزی که مرا غرق می‌کند، دلم می‌خواهد پرواز کنم",
+        "blank": {
+          "word": "drowns",
+          "options": [
+            "face",
+            "kills",
+            "drowns",
+            "wanna"
+          ]
+        }
+      },
+      {
+        "s": 148.82,
+        "e": 152.78,
+        "en": "Lately, I been, I been losin' sleep",
+        "fa": "اخیراً، من، من خوابم نمی‌بره"
+      },
+      {
+        "s": 152.83,
+        "e": 156.5,
+        "en": "Dreamin' about the things that we could be",
+        "fa": "خواب چیزهایی را می‌بینیم که می‌توانستیم باشیم",
+        "blank": {
+          "word": "things",
+          "options": [
+            "laugh",
+            "call",
+            "things",
+            "across"
+          ]
+        }
+      },
+      {
+        "s": 156.55,
+        "e": 160.55,
+        "en": "Baby, I been, I been prayin' hard",
+        "fa": "عزیزم، من خیلی دعا کرده‌ام"
+      },
+      {
+        "s": 160.6,
+        "e": 164.36,
+        "en": "Said, no more countin' dollars, we'll be countin' stars (ooh, ooh)",
+        "fa": "گفتم، دیگر دلار نمی‌شماریم، ستاره‌ها را خواهیم شمرد (اوه، اوه)"
+      },
+      {
+        "s": 164.41,
+        "e": 168.59,
+        "en": "Lately, I been, I been losin' sleep (ooh, ooh)",
+        "fa": "اخیراً، من، من خوابم نمی‌بره (اوه، اوه)",
+        "blank": {
+          "word": "losin",
+          "options": [
+            "flashin",
+            "walk",
+            "behind",
+            "losin"
+          ]
+        }
+      },
+      {
+        "s": 168.64,
+        "e": 171.95,
+        "en": "Dreamin' about the things that we could be (ooh, ooh)",
+        "fa": "خواب چیزهایی را می‌بینیم که می‌توانستیم باشیم (اوه، اوه)"
+      },
+      {
+        "s": 172.0,
+        "e": 176.29,
+        "en": "But baby, I been, I been prayin' hard (ooh, ooh)",
+        "fa": "اما عزیزم، من خیلی دعا کردم (اوه، اوه)",
+        "blank": {
+          "word": "prayin",
+          "options": [
+            "slow",
+            "prayin",
+            "alone",
+            "wait"
+          ]
+        }
+      },
+      {
+        "s": 176.34,
+        "e": 182.87,
+        "en": "Said, no more countin' dollars, we'll be, we'll be countin' stars (ooh, ooh)",
+        "fa": "گفتم، دیگر دالر نمی‌شماریم، ما، ما ستاره‌ها را خواهیم شمرد (اوه، اوه)"
+      },
+      {
+        "s": 182.92,
+        "e": 185.82,
+        "en": "Oh, take that money, watch it burn",
+        "fa": "اوه، آن پول را بگیر، ببین چگونه می‌سوزد"
+      },
+      {
+        "s": 185.87,
+        "e": 187.86,
+        "en": "Sink in the river the lessons I learned",
+        "fa": "درس‌هایی را که آموختم در رودخانه غرق کن",
+        "blank": {
+          "word": "lessons",
+          "options": [
+            "lessons",
+            "think",
+            "break",
+            "cover"
+          ]
+        }
+      },
+      {
+        "s": 187.91,
+        "e": 189.68,
+        "en": "Take that money, watch it burn",
+        "fa": "آن پول را بردارید، ببینید چگونه می‌سوزد"
+      },
+      {
+        "s": 189.73,
+        "e": 191.77,
+        "en": "Sink in the river the lessons I learned",
+        "fa": "درس‌هایی را که آموختم در رودخانه غرق کن",
+        "blank": {
+          "word": "lessons",
+          "options": [
+            "mother",
+            "lessons",
+            "sister",
+            "drowns"
+          ]
+        }
+      },
+      {
+        "s": 191.82,
+        "e": 193.68,
+        "en": "Take that money, watch it burn",
+        "fa": "آن پول را بردارید، ببینید چگونه می‌سوزد"
+      },
+      {
+        "s": 193.73,
+        "e": 195.76,
+        "en": "Sink in the river the lessons I learned",
+        "fa": "درس‌هایی را که آموختم در رودخانه غرق کن",
+        "blank": {
+          "word": "lessons",
+          "options": [
+            "mother",
+            "watch",
+            "lessons",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "s": 195.81,
+        "e": 197.59,
+        "en": "Take that money, watch it burn",
+        "fa": "آن پول را بردارید، ببینید چگونه می‌سوزد"
+      },
+      {
+        "s": 197.64,
+        "e": 199.93,
+        "en": "Sink in the river the lessons I learned",
+        "fa": "درس‌هایی را که آموختم در رودخانه غرق کن"
+      },
+      {
+        "s": 199.98,
+        "e": 206.65,
+        "en": "Everything that kills me makes me feel alive",
+        "fa": "هر چیزی که مرا می‌کشد، باعث می‌شود احساس کنم زنده‌ام",
+        "blank": {
+          "word": "kills",
+          "options": [
+            "kills",
+            "moon",
+            "light",
+            "couldn"
+          ]
+        }
+      },
+      {
+        "s": 206.7,
+        "e": 210.83,
+        "en": "Lately, I been, I been losin' sleep",
+        "fa": "اخیراً، من، من خوابم نمی‌بره"
+      },
+      {
+        "s": 210.88,
+        "e": 214.73,
+        "en": "Dreamin' about the things that we could be",
+        "fa": "خواب چیزهایی را می‌بینیم که می‌توانستیم باشیم",
+        "blank": {
+          "word": "things",
+          "options": [
+            "line",
+            "winter",
+            "things",
+            "star"
+          ]
+        }
+      },
+      {
+        "s": 214.78,
+        "e": 218.5,
+        "en": "Baby, I been, I been prayin' hard",
+        "fa": "عزیزم، من خیلی دعا کرده‌ام"
+      },
+      {
+        "s": 218.55,
+        "e": 222.49,
+        "en": "Said, no more countin' dollars, we'll be countin' stars (ooh, ooh)",
+        "fa": "گفتم، دیگر دلار نمی‌شماریم، ستاره‌ها را خواهیم شمرد (اوه، اوه)"
+      },
+      {
+        "s": 222.54,
+        "e": 226.64,
+        "en": "Lately, I been, I been losin' sleep (ooh, ooh)",
+        "fa": "اخیراً، من، من خوابم نمی‌بره (اوه، اوه)",
+        "blank": {
+          "word": "losin",
+          "options": [
+            "prayin",
+            "losin",
+            "need",
+            "heart"
+          ]
+        }
+      },
+      {
+        "s": 226.69,
+        "e": 230.09,
+        "en": "Dreamin' about the things that we could be (ooh, ooh)",
+        "fa": "خواب چیزهایی را می‌بینیم که می‌توانستیم باشیم (اوه، اوه)"
+      },
+      {
+        "s": 230.14,
+        "e": 234.36,
+        "en": "But baby, I been, I been prayin' hard (ooh, ooh)",
+        "fa": "اما عزیزم، من خیلی دعا کردم (اوه، اوه)",
+        "blank": {
+          "word": "prayin",
+          "options": [
+            "prayin",
+            "slow",
+            "outside",
+            "heal"
+          ]
+        }
+      },
+      {
+        "s": 234.41,
+        "e": 238.24,
+        "en": "Said, no more countin' dollars, we'll be, we'll be countin' stars (ooh, ooh)",
+        "fa": "گفتم، دیگر دالر نمی‌شماریم، ما، ما ستاره‌ها را خواهیم شمرد (اوه، اوه)"
+      },
+      {
+        "s": 238.29,
+        "e": 239.9,
+        "en": "Take that money, watch it burn (ooh)",
+        "fa": "اون پول رو بگیر، ببین چطور می‌سوزه (اوه)",
+        "blank": {
+          "word": "money",
+          "options": [
+            "want",
+            "money",
+            "fade",
+            "think"
+          ]
+        }
+      },
+      {
+        "s": 239.95,
+        "e": 241.87,
+        "en": "Sink in the river, the lessons I learned (ooh)",
+        "fa": "در رودخانه غرق شو، درس‌هایی که گرفتم (اوه)"
+      },
+      {
+        "s": 241.92,
+        "e": 243.77,
+        "en": "Take that money, watch it burn (ooh)",
+        "fa": "اون پول رو بگیر، ببین چطور می‌سوزه (اوه)"
+      },
+      {
+        "s": 243.82,
+        "e": 245.89,
+        "en": "Sink in the river, the lessons I learned (ooh)",
+        "fa": "در رودخانه غرق شو، درس‌هایی که گرفتم (اوه)",
+        "blank": {
+          "word": "lessons",
+          "options": [
+            "lessons",
+            "makes",
+            "inside",
+            "anyone"
+          ]
+        }
+      },
+      {
+        "s": 245.94,
+        "e": 247.83,
+        "en": "Take that money, watch it burn (ooh)",
+        "fa": "اون پول رو بگیر، ببین چطور می‌سوزه (اوه)"
+      },
+      {
+        "s": 247.88,
+        "e": 249.79,
+        "en": "Sink in the river, the lessons I learned (ooh)",
+        "fa": "در رودخانه غرق شو، درس‌هایی که گرفتم (اوه)",
+        "blank": {
+          "word": "lessons",
+          "options": [
+            "think",
+            "never",
+            "moment",
+            "lessons"
+          ]
+        }
+      },
+      {
+        "s": 249.84,
+        "e": 251.63,
+        "en": "Take that money, watch it burn (ooh)",
+        "fa": "اون پول رو بگیر، ببین چطور می‌سوزه (اوه)"
+      },
+      {
+        "s": 251.68,
+        "e": 257.0,
+        "en": "Sink in the river, the lessons I learned",
+        "fa": "در رودخانه غرق شو، درس‌هایی که گرفتم"
+      }
+    ]
+  }
+]

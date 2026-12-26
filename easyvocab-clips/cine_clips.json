@@ -8923,6 +8923,294 @@
             "e": 5.69
           }
         ]
+      },
+      {
+        "id": "sit_suits_1",
+        "videoUrl": "clips/sit_suits_1.mp4",
+        "posterUrl": "clips/sit_suits_1.jpg",
+        "movie": "Suits",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 5.25,
+        "focusWord": "mediocre",
+        "focusMeaningFa": "معمولی / متوسط رو به پایین",
+        "text": "I have to say delicious dinner, fantastic wine, almost enough to make up for the mediocre",
+        "fa": "باید بگم شام فوق‌العاده و نوشیدنی عالی بود، تقریباً کافی بود تا کیفیت معمولیِ بقیه چیزها رو جبران کنه.",
+        "blankPhrase": "mediocre",
+        "distractors": [
+          "ordinary",
+          "inferior"
+        ],
+        "wordTimings": [
+          {
+            "w": "I",
+            "s": 0.15,
+            "e": 0.55
+          },
+          {
+            "w": "have",
+            "s": 0.55,
+            "e": 0.65
+          },
+          {
+            "w": "to",
+            "s": 0.65,
+            "e": 0.73
+          },
+          {
+            "w": "say",
+            "s": 0.73,
+            "e": 0.91
+          },
+          {
+            "w": "delicious",
+            "s": 0.91,
+            "e": 1.31
+          },
+          {
+            "w": "dinner,",
+            "s": 1.31,
+            "e": 1.63
+          },
+          {
+            "w": "fantastic",
+            "s": 1.89,
+            "e": 2.51
+          },
+          {
+            "w": "wine,",
+            "s": 2.51,
+            "e": 3.09
+          },
+          {
+            "w": "almost",
+            "s": 3.65,
+            "e": 3.83
+          },
+          {
+            "w": "enough",
+            "s": 3.83,
+            "e": 4.23
+          },
+          {
+            "w": "to",
+            "s": 4.23,
+            "e": 4.43
+          },
+          {
+            "w": "make",
+            "s": 4.43,
+            "e": 4.57
+          },
+          {
+            "w": "up",
+            "s": 4.57,
+            "e": 4.71
+          },
+          {
+            "w": "for",
+            "s": 4.71,
+            "e": 4.85
+          },
+          {
+            "w": "the",
+            "s": 4.85,
+            "e": 4.91
+          },
+          {
+            "w": "mediocre",
+            "s": 4.91,
+            "e": 5.05
+          }
+        ],
+        "topic": "work"
+      },
+      {
+        "id": "sit_sherlock_1",
+        "videoUrl": "clips/sit_sherlock_1.mp4",
+        "posterUrl": "clips/sit_sherlock_1.jpg",
+        "movie": "Sherlock",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 5.01,
+        "focusWord": "incredibly",
+        "focusMeaningFa": "به شکل باورنکردنی / فوق‌العاده",
+        "text": "Fans are incredibly excited as well to see you and Martin back on screen together in the new Sherlock.",
+        "fa": "طرفدارها هم فوق‌العاده هیجان‌زده‌اند که دوباره تو و مارتین رو کنار هم توی شرلوک جدید روی صفحه ببینند.",
+        "blankPhrase": "incredibly",
+        "distractors": [
+          "remarkably",
+          "exceedingly"
+        ],
+        "wordTimings": [
+          {
+            "w": "Fans",
+            "s": 0.15,
+            "e": 0.65
+          },
+          {
+            "w": "are",
+            "s": 0.65,
+            "e": 0.81
+          },
+          {
+            "w": "incredibly",
+            "s": 0.81,
+            "e": 0.97
+          },
+          {
+            "w": "excited",
+            "s": 0.97,
+            "e": 1.39
+          },
+          {
+            "w": "as",
+            "s": 1.39,
+            "e": 1.61
+          },
+          {
+            "w": "well",
+            "s": 1.61,
+            "e": 1.75
+          },
+          {
+            "w": "to",
+            "s": 1.75,
+            "e": 1.91
+          },
+          {
+            "w": "see",
+            "s": 1.91,
+            "e": 2.11
+          },
+          {
+            "w": "you",
+            "s": 2.11,
+            "e": 2.43
+          },
+          {
+            "w": "and",
+            "s": 2.43,
+            "e": 2.57
+          },
+          {
+            "w": "Martin",
+            "s": 2.57,
+            "e": 2.71
+          },
+          {
+            "w": "back",
+            "s": 2.71,
+            "e": 3.15
+          },
+          {
+            "w": "on",
+            "s": 3.15,
+            "e": 3.27
+          },
+          {
+            "w": "screen",
+            "s": 3.27,
+            "e": 3.51
+          },
+          {
+            "w": "together",
+            "s": 3.51,
+            "e": 3.83
+          },
+          {
+            "w": "in",
+            "s": 3.83,
+            "e": 4.27
+          },
+          {
+            "w": "the",
+            "s": 4.27,
+            "e": 4.41
+          },
+          {
+            "w": "new",
+            "s": 4.41,
+            "e": 4.55
+          },
+          {
+            "w": "Sherlock.",
+            "s": 4.55,
+            "e": 4.81
+          }
+        ],
+        "topic": "work"
+      },
+      {
+        "id": "sit_house_1",
+        "videoUrl": "clips/sit_house_1.mp4",
+        "posterUrl": "clips/sit_house_1.jpg",
+        "movie": "House M.D.",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 6.79,
+        "focusWord": "parents",
+        "focusMeaningFa": "والدین / پدر و مادر",
+        "text": "My parents, but things are not going too well anyway.",
+        "fa": "پدر و مادرم، ولی خب اوضاع اصلاً آن‌طور که باید پیش نمی‌رود.",
+        "blankPhrase": "parents",
+        "distractors": [
+          "relatives",
+          "colleagues"
+        ],
+        "wordTimings": [
+          {
+            "w": "My",
+            "s": 0.15,
+            "e": 0.71
+          },
+          {
+            "w": "parents,",
+            "s": 0.71,
+            "e": 1.07
+          },
+          {
+            "w": "but",
+            "s": 1.07,
+            "e": 1.49
+          },
+          {
+            "w": "things",
+            "s": 1.49,
+            "e": 3.59
+          },
+          {
+            "w": "are",
+            "s": 3.59,
+            "e": 3.77
+          },
+          {
+            "w": "not",
+            "s": 3.77,
+            "e": 3.89
+          },
+          {
+            "w": "going",
+            "s": 3.89,
+            "e": 4.09
+          },
+          {
+            "w": "too",
+            "s": 4.09,
+            "e": 4.73
+          },
+          {
+            "w": "well",
+            "s": 4.73,
+            "e": 4.89
+          },
+          {
+            "w": "anyway.",
+            "s": 4.89,
+            "e": 6.59
+          }
+        ],
+        "topic": "work"
       }
     ]
   },
@@ -9805,6 +10093,905 @@
           }
         ],
         "topic": "work"
+      },
+      {
+        "id": "mov_social_network_1",
+        "videoUrl": "clips/mov_social_network_1.mp4",
+        "posterUrl": "clips/mov_social_network_1.jpg",
+        "movie": "The Social Network",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 7.03,
+        "focusWord": "perfection",
+        "focusMeaningFa": "کمال / بی‌نقص بودن",
+        "text": "For Max Zuckerberg, the social network is used in perfection. For the premiere of the first book,",
+        "fa": "برای مارک زاکربرگ، شبکه اجتماعی با کمال و دقت بی‌نقص استفاده می‌شد؛ برای رونمایی اولین نسخه.",
+        "blankPhrase": "perfection",
+        "distractors": [
+          "precision",
+          "excellence"
+        ],
+        "wordTimings": [
+          {
+            "w": "For",
+            "s": 0.15,
+            "e": 0.59
+          },
+          {
+            "w": "Max",
+            "s": 0.59,
+            "e": 0.79
+          },
+          {
+            "w": "Zuckerberg,",
+            "s": 0.79,
+            "e": 1.19
+          },
+          {
+            "w": "the",
+            "s": 1.75,
+            "e": 1.87
+          },
+          {
+            "w": "social",
+            "s": 1.87,
+            "e": 2.07
+          },
+          {
+            "w": "network",
+            "s": 2.07,
+            "e": 2.73
+          },
+          {
+            "w": "is",
+            "s": 2.73,
+            "e": 3.19
+          },
+          {
+            "w": "used",
+            "s": 3.19,
+            "e": 3.43
+          },
+          {
+            "w": "in",
+            "s": 3.43,
+            "e": 3.73
+          },
+          {
+            "w": "perfection.",
+            "s": 3.73,
+            "e": 4.17
+          },
+          {
+            "w": "For",
+            "s": 5.09,
+            "e": 5.14
+          },
+          {
+            "w": "the",
+            "s": 5.11,
+            "e": 5.21
+          },
+          {
+            "w": "premiere",
+            "s": 5.21,
+            "e": 5.49
+          },
+          {
+            "w": "of",
+            "s": 5.49,
+            "e": 5.63
+          },
+          {
+            "w": "the",
+            "s": 5.63,
+            "e": 6.35
+          },
+          {
+            "w": "first",
+            "s": 6.35,
+            "e": 6.55
+          },
+          {
+            "w": "book,",
+            "s": 6.55,
+            "e": 6.83
+          }
+        ],
+        "topic": "work"
+      },
+      {
+        "id": "mov_interstellar_1",
+        "videoUrl": "clips/mov_interstellar_1.mp4",
+        "posterUrl": "clips/mov_interstellar_1.jpg",
+        "movie": "Interstellar",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 5.25,
+        "focusWord": "time",
+        "focusMeaningFa": "وقت / زمان",
+        "text": "Try your best, Murph. Murph, we don't have time for this.",
+        "fa": "تمام تلاشت رو بکن مورف. مورف، ما برای این کار وقت نداریم.",
+        "blankPhrase": "time",
+        "distractors": [
+          "patience",
+          "room"
+        ],
+        "wordTimings": [
+          {
+            "w": "Try",
+            "s": 0.15,
+            "e": 0.41
+          },
+          {
+            "w": "your",
+            "s": 0.41,
+            "e": 0.59
+          },
+          {
+            "w": "best,",
+            "s": 0.59,
+            "e": 0.75
+          },
+          {
+            "w": "Murph.",
+            "s": 0.93,
+            "e": 1.13
+          },
+          {
+            "w": "Murph,",
+            "s": 3.81,
+            "e": 4.11
+          },
+          {
+            "w": "we",
+            "s": 4.15,
+            "e": 4.27
+          },
+          {
+            "w": "don't",
+            "s": 4.27,
+            "e": 4.41
+          },
+          {
+            "w": "have",
+            "s": 4.41,
+            "e": 4.53
+          },
+          {
+            "w": "time",
+            "s": 4.53,
+            "e": 4.75
+          },
+          {
+            "w": "for",
+            "s": 4.75,
+            "e": 4.93
+          },
+          {
+            "w": "this.",
+            "s": 4.93,
+            "e": 5.05
+          }
+        ],
+        "topic": "drama"
+      },
+      {
+        "id": "mov_dark_knight_1",
+        "videoUrl": "clips/mov_dark_knight_1.mp4",
+        "posterUrl": "clips/mov_dark_knight_1.jpg",
+        "movie": "The Dark Knight",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 7.55,
+        "focusWord": "energy",
+        "focusMeaningFa": "انرژی / جوش‌وخروش",
+        "text": "Now for a city watch news brief here on GCN. You see the energy on the streets of Gotham.",
+        "fa": "حالا می‌ریم سراغ یک خبر کوتاه از گاتهام. خودتون جوش‌وخروش توی خیابان‌های گاتهام رو می‌بینید.",
+        "blankPhrase": "energy",
+        "distractors": [
+          "tension",
+          "chaos"
+        ],
+        "wordTimings": [
+          {
+            "w": "Now",
+            "s": 0.15,
+            "e": 0.67
+          },
+          {
+            "w": "for",
+            "s": 0.67,
+            "e": 0.93
+          },
+          {
+            "w": "a",
+            "s": 0.93,
+            "e": 1.05
+          },
+          {
+            "w": "city",
+            "s": 1.05,
+            "e": 1.23
+          },
+          {
+            "w": "watch",
+            "s": 1.23,
+            "e": 1.49
+          },
+          {
+            "w": "news",
+            "s": 1.49,
+            "e": 1.81
+          },
+          {
+            "w": "brief",
+            "s": 1.81,
+            "e": 2.15
+          },
+          {
+            "w": "here",
+            "s": 2.15,
+            "e": 2.57
+          },
+          {
+            "w": "on",
+            "s": 2.57,
+            "e": 2.71
+          },
+          {
+            "w": "GCN.",
+            "s": 2.71,
+            "e": 3.43
+          },
+          {
+            "w": "You",
+            "s": 4.95,
+            "e": 5.55
+          },
+          {
+            "w": "see",
+            "s": 5.55,
+            "e": 5.83
+          },
+          {
+            "w": "the",
+            "s": 5.83,
+            "e": 6.05
+          },
+          {
+            "w": "energy",
+            "s": 6.05,
+            "e": 6.33
+          },
+          {
+            "w": "on",
+            "s": 6.33,
+            "e": 6.65
+          },
+          {
+            "w": "the",
+            "s": 6.65,
+            "e": 6.73
+          },
+          {
+            "w": "streets",
+            "s": 6.73,
+            "e": 6.95
+          },
+          {
+            "w": "of",
+            "s": 6.95,
+            "e": 7.17
+          },
+          {
+            "w": "Gotham.",
+            "s": 7.17,
+            "e": 7.35
+          }
+        ],
+        "topic": "drama"
+      },
+      {
+        "id": "mov_shawshank_1",
+        "videoUrl": "clips/mov_shawshank_1.mp4",
+        "posterUrl": "clips/mov_shawshank_1.jpg",
+        "movie": "The Shawshank Redemption",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 5.59,
+        "focusWord": "idea",
+        "focusMeaningFa": "ایده / درک و تصور",
+        "text": "Well, now let me see. You know, I don't have any idea what that means.",
+        "fa": "خب، بذار ببینم. می‌دونی، هیچ ایده‌ای ندارم که این یعنی چی.",
+        "blankPhrase": "idea",
+        "distractors": [
+          "clue",
+          "opinion"
+        ],
+        "wordTimings": [
+          {
+            "w": "Well,",
+            "s": 0.15,
+            "e": 0.59
+          },
+          {
+            "w": "now",
+            "s": 0.65,
+            "e": 0.81
+          },
+          {
+            "w": "let",
+            "s": 0.81,
+            "e": 0.99
+          },
+          {
+            "w": "me",
+            "s": 0.99,
+            "e": 1.11
+          },
+          {
+            "w": "see.",
+            "s": 1.11,
+            "e": 1.39
+          },
+          {
+            "w": "You",
+            "s": 3.07,
+            "e": 3.51
+          },
+          {
+            "w": "know,",
+            "s": 3.51,
+            "e": 3.63
+          },
+          {
+            "w": "I",
+            "s": 3.75,
+            "e": 3.8
+          },
+          {
+            "w": "don't",
+            "s": 3.79,
+            "e": 3.89
+          },
+          {
+            "w": "have",
+            "s": 3.89,
+            "e": 4.05
+          },
+          {
+            "w": "any",
+            "s": 4.05,
+            "e": 4.17
+          },
+          {
+            "w": "idea",
+            "s": 4.17,
+            "e": 4.57
+          },
+          {
+            "w": "what",
+            "s": 4.57,
+            "e": 4.83
+          },
+          {
+            "w": "that",
+            "s": 4.83,
+            "e": 4.99
+          },
+          {
+            "w": "means.",
+            "s": 4.99,
+            "e": 5.39
+          }
+        ],
+        "topic": "drama"
+      },
+      {
+        "id": "mov_imitation_1",
+        "videoUrl": "clips/mov_imitation_1.mp4",
+        "posterUrl": "clips/mov_imitation_1.jpg",
+        "movie": "The Imitation Game",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 7.12,
+        "focusWord": "attention",
+        "focusMeaningFa": "توجه / دقت",
+        "text": "Are you paying attention? If you speak a word of what I'm about to show you,",
+        "fa": "داری خوب گوش می‌دی؟ اگر یک کلمه از چیزی که الان می‌خوام نشونت بدم به کسی بگی...",
+        "blankPhrase": "attention",
+        "distractors": [
+          "interest",
+          "notice"
+        ],
+        "wordTimings": [
+          {
+            "w": "Are",
+            "s": 0.15,
+            "e": 0.43
+          },
+          {
+            "w": "you",
+            "s": 0.43,
+            "e": 0.51
+          },
+          {
+            "w": "paying",
+            "s": 0.51,
+            "e": 0.67
+          },
+          {
+            "w": "attention?",
+            "s": 0.67,
+            "e": 0.93
+          },
+          {
+            "w": "If",
+            "s": 4.42,
+            "e": 4.84
+          },
+          {
+            "w": "you",
+            "s": 4.84,
+            "e": 4.92
+          },
+          {
+            "w": "speak",
+            "s": 4.92,
+            "e": 5.14
+          },
+          {
+            "w": "a",
+            "s": 5.14,
+            "e": 5.32
+          },
+          {
+            "w": "word",
+            "s": 5.32,
+            "e": 5.66
+          },
+          {
+            "w": "of",
+            "s": 5.66,
+            "e": 5.92
+          },
+          {
+            "w": "what",
+            "s": 5.92,
+            "e": 6.08
+          },
+          {
+            "w": "I'm",
+            "s": 6.08,
+            "e": 6.18
+          },
+          {
+            "w": "about",
+            "s": 6.18,
+            "e": 6.36
+          },
+          {
+            "w": "to",
+            "s": 6.36,
+            "e": 6.54
+          },
+          {
+            "w": "show",
+            "s": 6.54,
+            "e": 6.72
+          },
+          {
+            "w": "you,",
+            "s": 6.72,
+            "e": 6.92
+          }
+        ],
+        "topic": "work"
+      },
+      {
+        "id": "mov_moneyball_1",
+        "videoUrl": "clips/mov_moneyball_1.mp4",
+        "posterUrl": "clips/mov_moneyball_1.jpg",
+        "movie": "Moneyball",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 6.47,
+        "focusWord": "graduate",
+        "focusMeaningFa": "فارغ‌التحصیل",
+        "text": "but now you can find me a good friend. I'm a graduate of Fortune's School now.",
+        "fa": "ولی الان می‌تونی برام یک دوست خوب پیدا کنی. من الان فارغ‌التحصیل دانشکده فورچون هستم.",
+        "blankPhrase": "graduate",
+        "distractors": [
+          "student",
+          "director"
+        ],
+        "wordTimings": [
+          {
+            "w": "but",
+            "s": 0.15,
+            "e": 0.65
+          },
+          {
+            "w": "now",
+            "s": 0.65,
+            "e": 0.83
+          },
+          {
+            "w": "you",
+            "s": 0.83,
+            "e": 1.07
+          },
+          {
+            "w": "can",
+            "s": 1.07,
+            "e": 1.12
+          },
+          {
+            "w": "find",
+            "s": 1.07,
+            "e": 1.12
+          },
+          {
+            "w": "me",
+            "s": 1.07,
+            "e": 1.23
+          },
+          {
+            "w": "a",
+            "s": 1.23,
+            "e": 1.37
+          },
+          {
+            "w": "good",
+            "s": 1.37,
+            "e": 1.79
+          },
+          {
+            "w": "friend.",
+            "s": 1.79,
+            "e": 1.84
+          },
+          {
+            "w": "I'm",
+            "s": 2.81,
+            "e": 2.86
+          },
+          {
+            "w": "a",
+            "s": 2.81,
+            "e": 2.86
+          },
+          {
+            "w": "graduate",
+            "s": 2.81,
+            "e": 3.05
+          },
+          {
+            "w": "of",
+            "s": 3.05,
+            "e": 3.1
+          },
+          {
+            "w": "Fortune's",
+            "s": 3.07,
+            "e": 3.12
+          },
+          {
+            "w": "School",
+            "s": 3.07,
+            "e": 3.12
+          },
+          {
+            "w": "now.",
+            "s": 3.07,
+            "e": 6.27
+          }
+        ],
+        "topic": "work"
+      },
+      {
+        "id": "mov_catch_me_1",
+        "videoUrl": "clips/mov_catch_me_1.mp4",
+        "posterUrl": "clips/mov_catch_me_1.jpg",
+        "movie": "Catch Me If You Can",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 8.64,
+        "focusWord": "Tell",
+        "focusMeaningFa": "گفتن / خبر دادن",
+        "text": "Tell him that's not all. That's his mid -abstance.",
+        "fa": "بهش بگو همه چیز این نیست؛ این تازه بخشی از ماجراست.",
+        "blankPhrase": "Tell",
+        "distractors": [
+          "Warn",
+          "Remind"
+        ],
+        "wordTimings": [
+          {
+            "w": "Tell",
+            "s": 0.15,
+            "e": 0.29
+          },
+          {
+            "w": "him",
+            "s": 0.29,
+            "e": 0.45
+          },
+          {
+            "w": "that's",
+            "s": 0.45,
+            "e": 0.65
+          },
+          {
+            "w": "not",
+            "s": 0.65,
+            "e": 0.75
+          },
+          {
+            "w": "all.",
+            "s": 0.75,
+            "e": 0.99
+          },
+          {
+            "w": "That's",
+            "s": 7.46,
+            "e": 7.74
+          },
+          {
+            "w": "his",
+            "s": 7.74,
+            "e": 7.82
+          },
+          {
+            "w": "mid",
+            "s": 7.82,
+            "e": 8.0
+          },
+          {
+            "w": "-abstance.",
+            "s": 8.0,
+            "e": 8.44
+          }
+        ],
+        "topic": "work"
+      },
+      {
+        "id": "mov_oppenheimer_1",
+        "videoUrl": "clips/mov_oppenheimer_1.mp4",
+        "posterUrl": "clips/mov_oppenheimer_1.jpg",
+        "movie": "Oppenheimer",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 6.69,
+        "focusWord": "empathy",
+        "focusMeaningFa": "همدلی",
+        "text": "I think it's important not to judge the characters you're playing. I think it to have a sense of empathy is important, definitely.",
+        "fa": "به نظرم مهمه که شخصیت‌هایی رو که بازی می‌کنی قضاوت نکنی؛ داشتن حس همدلی قطعاً خیلی مهمه.",
+        "blankPhrase": "empathy",
+        "distractors": [
+          "sympathy",
+          "compassion"
+        ],
+        "wordTimings": [
+          {
+            "w": "I",
+            "s": 0.15,
+            "e": 0.51
+          },
+          {
+            "w": "think",
+            "s": 0.51,
+            "e": 0.65
+          },
+          {
+            "w": "it's",
+            "s": 0.65,
+            "e": 0.75
+          },
+          {
+            "w": "important",
+            "s": 0.75,
+            "e": 0.95
+          },
+          {
+            "w": "not",
+            "s": 0.95,
+            "e": 1.37
+          },
+          {
+            "w": "to",
+            "s": 1.37,
+            "e": 1.55
+          },
+          {
+            "w": "judge",
+            "s": 1.55,
+            "e": 1.75
+          },
+          {
+            "w": "the",
+            "s": 1.75,
+            "e": 1.99
+          },
+          {
+            "w": "characters",
+            "s": 1.99,
+            "e": 2.27
+          },
+          {
+            "w": "you're",
+            "s": 2.27,
+            "e": 2.63
+          },
+          {
+            "w": "playing.",
+            "s": 2.63,
+            "e": 3.13
+          },
+          {
+            "w": "I",
+            "s": 3.69,
+            "e": 3.74
+          },
+          {
+            "w": "think",
+            "s": 3.69,
+            "e": 3.79
+          },
+          {
+            "w": "it",
+            "s": 3.79,
+            "e": 3.95
+          },
+          {
+            "w": "to",
+            "s": 3.95,
+            "e": 4.35
+          },
+          {
+            "w": "have",
+            "s": 4.35,
+            "e": 4.43
+          },
+          {
+            "w": "a",
+            "s": 4.43,
+            "e": 4.51
+          },
+          {
+            "w": "sense",
+            "s": 4.51,
+            "e": 4.67
+          },
+          {
+            "w": "of",
+            "s": 4.67,
+            "e": 4.79
+          },
+          {
+            "w": "empathy",
+            "s": 4.79,
+            "e": 4.97
+          },
+          {
+            "w": "is",
+            "s": 4.97,
+            "e": 5.35
+          },
+          {
+            "w": "important,",
+            "s": 5.35,
+            "e": 5.63
+          },
+          {
+            "w": "definitely.",
+            "s": 5.63,
+            "e": 6.49
+          }
+        ],
+        "topic": "work"
+      },
+      {
+        "id": "mov_forrest_gump_b2",
+        "videoUrl": "clips/mov_forrest_gump_b2.mp4",
+        "posterUrl": "clips/mov_forrest_gump_b2.jpg",
+        "movie": "Forrest Gump",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 7.12,
+        "focusWord": "million",
+        "focusMeaningFa": "میلیون / بی‌نهایت زیاد",
+        "text": "Do you want a chocolate? I could eat about a million and a half of these.",
+        "fa": "شکلات می‌خوای؟ من می‌تونم حدود یک میلیون و نیم از این‌ها رو بخورم.",
+        "blankPhrase": "million",
+        "distractors": [
+          "dozen",
+          "thousand"
+        ],
+        "wordTimings": [
+          {
+            "w": "Do",
+            "s": 0.15,
+            "e": 0.27
+          },
+          {
+            "w": "you",
+            "s": 0.27,
+            "e": 0.35
+          },
+          {
+            "w": "want",
+            "s": 0.35,
+            "e": 0.47
+          },
+          {
+            "w": "a",
+            "s": 0.47,
+            "e": 0.61
+          },
+          {
+            "w": "chocolate?",
+            "s": 0.61,
+            "e": 0.93
+          },
+          {
+            "w": "I",
+            "s": 4.74,
+            "e": 5.0
+          },
+          {
+            "w": "could",
+            "s": 5.0,
+            "e": 5.16
+          },
+          {
+            "w": "eat",
+            "s": 5.16,
+            "e": 5.3
+          },
+          {
+            "w": "about",
+            "s": 5.3,
+            "e": 5.52
+          },
+          {
+            "w": "a",
+            "s": 5.52,
+            "e": 5.7
+          },
+          {
+            "w": "million",
+            "s": 5.7,
+            "e": 6.0
+          },
+          {
+            "w": "and",
+            "s": 6.0,
+            "e": 6.22
+          },
+          {
+            "w": "a",
+            "s": 6.22,
+            "e": 6.27
+          },
+          {
+            "w": "half",
+            "s": 6.26,
+            "e": 6.5
+          },
+          {
+            "w": "of",
+            "s": 6.5,
+            "e": 6.7
+          },
+          {
+            "w": "these.",
+            "s": 6.7,
+            "e": 6.92
+          }
+        ],
+        "topic": "drama"
       }
     ]
   },
@@ -11782,6 +12969,501 @@
             "e": 9.85,
             "text": "I really am just a dumb bunny.",
             "fa": "من واقعاً فقط یک خرگوش احمق هستم."
+          }
+        ]
+      },
+      {
+        "id": "rp_suits_harvey_mike",
+        "videoUrl": "clips/rp_suits_harvey_mike.mp4",
+        "posterUrl": "clips/rp_suits_harvey_mike.jpg",
+        "movie": "Suits",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 14.05,
+        "focusWord": "pretending",
+        "focusMeaningFa": "وانمود کردن",
+        "text": "I've got my old apartment that you're pretending to rent for me Rick Sorkin You've gone soft. I was using it as a tax shelter. What's the name of that tax shelter? I'm a softie. Maybe I've always been a softie What happened to caring makes you weak?",
+        "fa": "آپارتمان قدیمیم رو دارم که تو وانمود می‌کنی داری ازم اجاره می‌کنی. دیگه زیادی نرم و احساساتی شدی؛ من ازش برای معافیت مالیاتی استفاده می‌کردم.",
+        "blankPhrase": "pretending",
+        "distractors": [
+          "claiming",
+          "assuming"
+        ],
+        "wordTimings": [
+          {
+            "w": "I've",
+            "s": 0.15,
+            "e": 0.2
+          },
+          {
+            "w": "got",
+            "s": 0.15,
+            "e": 0.29
+          },
+          {
+            "w": "my",
+            "s": 0.29,
+            "e": 0.41
+          },
+          {
+            "w": "old",
+            "s": 0.41,
+            "e": 0.59
+          },
+          {
+            "w": "apartment",
+            "s": 0.59,
+            "e": 0.89
+          },
+          {
+            "w": "that",
+            "s": 0.89,
+            "e": 1.21
+          },
+          {
+            "w": "you're",
+            "s": 1.21,
+            "e": 1.35
+          },
+          {
+            "w": "pretending",
+            "s": 1.35,
+            "e": 1.71
+          },
+          {
+            "w": "to",
+            "s": 1.71,
+            "e": 2.05
+          },
+          {
+            "w": "rent",
+            "s": 2.05,
+            "e": 2.21
+          },
+          {
+            "w": "for",
+            "s": 2.21,
+            "e": 2.51
+          },
+          {
+            "w": "me",
+            "s": 2.51,
+            "e": 2.71
+          },
+          {
+            "w": "Rick",
+            "s": 3.71,
+            "e": 4.15
+          },
+          {
+            "w": "Sorkin",
+            "s": 4.15,
+            "e": 4.59
+          },
+          {
+            "w": "You've",
+            "s": 4.59,
+            "e": 5.01
+          },
+          {
+            "w": "gone",
+            "s": 5.01,
+            "e": 5.75
+          },
+          {
+            "w": "soft.",
+            "s": 5.75,
+            "e": 6.05
+          },
+          {
+            "w": "I",
+            "s": 6.27,
+            "e": 6.33
+          },
+          {
+            "w": "was",
+            "s": 6.33,
+            "e": 6.45
+          },
+          {
+            "w": "using",
+            "s": 6.45,
+            "e": 6.59
+          },
+          {
+            "w": "it",
+            "s": 6.59,
+            "e": 6.79
+          },
+          {
+            "w": "as",
+            "s": 6.79,
+            "e": 6.89
+          },
+          {
+            "w": "a",
+            "s": 6.89,
+            "e": 7.03
+          },
+          {
+            "w": "tax",
+            "s": 7.03,
+            "e": 7.19
+          },
+          {
+            "w": "shelter.",
+            "s": 7.19,
+            "e": 7.41
+          },
+          {
+            "w": "What's",
+            "s": 7.63,
+            "e": 7.85
+          },
+          {
+            "w": "the",
+            "s": 7.85,
+            "e": 7.97
+          },
+          {
+            "w": "name",
+            "s": 7.97,
+            "e": 8.25
+          },
+          {
+            "w": "of",
+            "s": 8.25,
+            "e": 8.37
+          },
+          {
+            "w": "that",
+            "s": 8.37,
+            "e": 8.45
+          },
+          {
+            "w": "tax",
+            "s": 8.45,
+            "e": 8.65
+          },
+          {
+            "w": "shelter?",
+            "s": 8.65,
+            "e": 8.97
+          },
+          {
+            "w": "I'm",
+            "s": 9.33,
+            "e": 9.43
+          },
+          {
+            "w": "a",
+            "s": 9.43,
+            "e": 9.48
+          },
+          {
+            "w": "softie.",
+            "s": 9.47,
+            "e": 9.93
+          },
+          {
+            "w": "Maybe",
+            "s": 10.11,
+            "e": 10.37
+          },
+          {
+            "w": "I've",
+            "s": 10.37,
+            "e": 10.61
+          },
+          {
+            "w": "always",
+            "s": 10.61,
+            "e": 10.75
+          },
+          {
+            "w": "been",
+            "s": 10.75,
+            "e": 10.97
+          },
+          {
+            "w": "a",
+            "s": 10.97,
+            "e": 11.09
+          },
+          {
+            "w": "softie",
+            "s": 11.09,
+            "e": 11.55
+          },
+          {
+            "w": "What",
+            "s": 11.55,
+            "e": 11.85
+          },
+          {
+            "w": "happened",
+            "s": 11.85,
+            "e": 12.17
+          },
+          {
+            "w": "to",
+            "s": 12.17,
+            "e": 12.45
+          },
+          {
+            "w": "caring",
+            "s": 12.45,
+            "e": 13.05
+          },
+          {
+            "w": "makes",
+            "s": 13.05,
+            "e": 13.43
+          },
+          {
+            "w": "you",
+            "s": 13.43,
+            "e": 13.61
+          },
+          {
+            "w": "weak?",
+            "s": 13.61,
+            "e": 13.85
+          }
+        ],
+        "topic": "work",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Harvey",
+            "s": 0.15,
+            "e": 2.71,
+            "text": "I've got my old apartment that you're pretending to rent for me",
+            "fa": "آپارتمان قدیمیم رو دارم که تو وانمود می‌کنی ازم اجاره می‌کنی."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Mike",
+            "s": 3.71,
+            "e": 4.59,
+            "text": "Rick Sorkin",
+            "fa": "ریک سورکین!"
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Harvey",
+            "s": 4.59,
+            "e": 11.55,
+            "text": "You've gone soft. I was using it as a tax shelter. What's the name of that tax shelter? I'm a softie. Maybe I've always been a softie",
+            "fa": "زیادی دل‌رحم شدی. ازش به‌عنوان سپر مالیاتی استفاده می‌کردم. اسم اون شرکت چی بود؟ من آدم مهربونیم، شاید همیشه همین‌طور بودم."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Mike",
+            "s": 11.55,
+            "e": 13.85,
+            "text": "What happened to caring makes you weak?",
+            "fa": "پس چی شد اون حرفت که می‌گفتی اهمیت دادن آدم رو ضعیف می‌کنه؟"
+          }
+        ]
+      },
+      {
+        "id": "rp_good_will_sean",
+        "videoUrl": "clips/rp_good_will_sean.mp4",
+        "posterUrl": "clips/rp_good_will_sean.jpg",
+        "movie": "Good Will Hunting",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 12.03,
+        "focusWord": "anniversary",
+        "focusMeaningFa": "سالگرد",
+        "text": "There's an old couple in bed. Mary and Patti. And they wake up on the morning of that 50th anniversary. And Mary looks over and gazes adoring late Patti.",
+        "fa": "یک زوج پیر توی تخت هستند؛ مری و پتی. صبح پنجاهمین سالگرد ازدواجشون بیدار می‌شن و مری با عشق به پتی نگاه می‌کنه.",
+        "blankPhrase": "anniversary",
+        "distractors": [
+          "ceremony",
+          "celebration"
+        ],
+        "wordTimings": [
+          {
+            "w": "There's",
+            "s": 0.15,
+            "e": 0.43
+          },
+          {
+            "w": "an",
+            "s": 0.43,
+            "e": 0.53
+          },
+          {
+            "w": "old",
+            "s": 0.53,
+            "e": 0.65
+          },
+          {
+            "w": "couple",
+            "s": 0.65,
+            "e": 0.89
+          },
+          {
+            "w": "in",
+            "s": 0.89,
+            "e": 1.21
+          },
+          {
+            "w": "bed.",
+            "s": 1.21,
+            "e": 1.43
+          },
+          {
+            "w": "Mary",
+            "s": 2.67,
+            "e": 2.72
+          },
+          {
+            "w": "and",
+            "s": 2.69,
+            "e": 3.15
+          },
+          {
+            "w": "Patti.",
+            "s": 3.15,
+            "e": 3.59
+          },
+          {
+            "w": "And",
+            "s": 4.23,
+            "e": 4.57
+          },
+          {
+            "w": "they",
+            "s": 4.57,
+            "e": 4.67
+          },
+          {
+            "w": "wake",
+            "s": 4.67,
+            "e": 4.81
+          },
+          {
+            "w": "up",
+            "s": 4.81,
+            "e": 5.07
+          },
+          {
+            "w": "on",
+            "s": 5.07,
+            "e": 5.23
+          },
+          {
+            "w": "the",
+            "s": 5.23,
+            "e": 5.35
+          },
+          {
+            "w": "morning",
+            "s": 5.35,
+            "e": 5.57
+          },
+          {
+            "w": "of",
+            "s": 5.57,
+            "e": 6.03
+          },
+          {
+            "w": "that",
+            "s": 6.03,
+            "e": 6.37
+          },
+          {
+            "w": "50th",
+            "s": 6.37,
+            "e": 7.65
+          },
+          {
+            "w": "anniversary.",
+            "s": 7.65,
+            "e": 7.81
+          },
+          {
+            "w": "And",
+            "s": 9.55,
+            "e": 9.6
+          },
+          {
+            "w": "Mary",
+            "s": 9.59,
+            "e": 9.79
+          },
+          {
+            "w": "looks",
+            "s": 9.79,
+            "e": 10.03
+          },
+          {
+            "w": "over",
+            "s": 10.03,
+            "e": 10.19
+          },
+          {
+            "w": "and",
+            "s": 10.19,
+            "e": 10.43
+          },
+          {
+            "w": "gazes",
+            "s": 10.43,
+            "e": 10.83
+          },
+          {
+            "w": "adoring",
+            "s": 10.83,
+            "e": 11.29
+          },
+          {
+            "w": "late",
+            "s": 11.29,
+            "e": 11.47
+          },
+          {
+            "w": "Patti.",
+            "s": 11.47,
+            "e": 11.83
+          }
+        ],
+        "topic": "drama",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Sean",
+            "s": 0.15,
+            "e": 1.43,
+            "text": "There's an old couple in bed.",
+            "fa": "یک زوج پیر توی تخت هستند."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Will",
+            "s": 2.67,
+            "e": 3.59,
+            "text": "Mary and Patti.",
+            "fa": "مری و پتی."
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Sean",
+            "s": 4.23,
+            "e": 7.81,
+            "text": "And they wake up on the morning of that 50th anniversary.",
+            "fa": "و صبح پنجاهمین سالگرد ازدواجشون بیدار می‌شن."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Will",
+            "s": 9.55,
+            "e": 11.83,
+            "text": "And Mary looks over and gazes adoring late Patti.",
+            "fa": "و مری برمی‌گرده و با عشق به پتی نگاه می‌کنه."
           }
         ]
       }

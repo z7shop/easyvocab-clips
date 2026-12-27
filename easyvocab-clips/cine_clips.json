@@ -10207,6 +10207,162 @@
           }
         ],
         "topic": "work"
+      },
+      {
+        "id": "sit_b4_parks_april",
+        "videoUrl": "clips/sit_b4_parks_april.mp4",
+        "posterUrl": "clips/sit_b4_parks_april.jpg",
+        "movie": "Parks and Recreation",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 8.73,
+        "focusWord": "bacon",
+        "focusMeaningFa": "ژامبون.",
+        "text": "Just give me all the bacon and eggs you have Wait, wait, I worry what you just heard was give me a lot of bacon and eggs",
+        "fa": "فقط هر چقدر بیکن و تخم‌مرغ که دارید به من بدهید. صبر کنید، صبر کنید، نگرانم که آنچه شنیدید این بود که مقدار زیادی بیکن و تخم‌مرغ به من بدهید.",
+        "blankPhrase": "bacon",
+        "distractors": [
+          "find",
+          "start"
+        ],
+        "wordTimings": [
+          {
+            "w": "Just",
+            "s": 0.15,
+            "e": 0.59
+          },
+          {
+            "w": "give",
+            "s": 0.59,
+            "e": 0.87
+          },
+          {
+            "w": "me",
+            "s": 0.87,
+            "e": 1.07
+          },
+          {
+            "w": "all",
+            "s": 1.07,
+            "e": 1.53
+          },
+          {
+            "w": "the",
+            "s": 1.53,
+            "e": 1.69
+          },
+          {
+            "w": "bacon",
+            "s": 1.69,
+            "e": 1.93
+          },
+          {
+            "w": "and",
+            "s": 1.93,
+            "e": 2.11
+          },
+          {
+            "w": "eggs",
+            "s": 2.11,
+            "e": 2.25
+          },
+          {
+            "w": "you",
+            "s": 2.25,
+            "e": 2.47
+          },
+          {
+            "w": "have",
+            "s": 2.47,
+            "e": 2.71
+          },
+          {
+            "w": "Wait,",
+            "s": 3.57,
+            "e": 4.01
+          },
+          {
+            "w": "wait,",
+            "s": 4.33,
+            "e": 4.63
+          },
+          {
+            "w": "I",
+            "s": 5.17,
+            "e": 5.22
+          },
+          {
+            "w": "worry",
+            "s": 5.19,
+            "e": 5.33
+          },
+          {
+            "w": "what",
+            "s": 5.33,
+            "e": 5.61
+          },
+          {
+            "w": "you",
+            "s": 5.61,
+            "e": 5.73
+          },
+          {
+            "w": "just",
+            "s": 5.73,
+            "e": 5.91
+          },
+          {
+            "w": "heard",
+            "s": 5.91,
+            "e": 6.15
+          },
+          {
+            "w": "was",
+            "s": 6.15,
+            "e": 6.53
+          },
+          {
+            "w": "give",
+            "s": 6.53,
+            "e": 7.23
+          },
+          {
+            "w": "me",
+            "s": 7.23,
+            "e": 7.43
+          },
+          {
+            "w": "a",
+            "s": 7.43,
+            "e": 7.55
+          },
+          {
+            "w": "lot",
+            "s": 7.55,
+            "e": 7.71
+          },
+          {
+            "w": "of",
+            "s": 7.71,
+            "e": 7.83
+          },
+          {
+            "w": "bacon",
+            "s": 7.83,
+            "e": 8.09
+          },
+          {
+            "w": "and",
+            "s": 8.09,
+            "e": 8.31
+          },
+          {
+            "w": "eggs",
+            "s": 8.31,
+            "e": 8.53
+          }
+        ],
+        "topic": "comedy"
       }
     ]
   },
@@ -12557,6 +12713,238 @@
           }
         ],
         "topic": "drama"
+      },
+      {
+        "id": "mov_b4_beautiful_mind",
+        "videoUrl": "clips/mov_b4_beautiful_mind.mp4",
+        "posterUrl": "clips/mov_b4_beautiful_mind.jpg",
+        "movie": "A Beautiful Mind",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 9.61,
+        "focusWord": "beautiful",
+        "focusMeaningFa": "زیبا",
+        "text": "More today, we are going to film a beautiful mind from Russell Crowe.",
+        "fa": "امروز بیشتر، قرار است فیلم «یک ذهن زیبا» با بازی راسل کرو را ببینیم.",
+        "blankPhrase": "beautiful",
+        "distractors": [
+          "seem",
+          "never"
+        ],
+        "wordTimings": [
+          {
+            "w": "More",
+            "s": 0.15,
+            "e": 0.65
+          },
+          {
+            "w": "today,",
+            "s": 0.65,
+            "e": 0.85
+          },
+          {
+            "w": "we",
+            "s": 1.13,
+            "e": 1.18
+          },
+          {
+            "w": "are",
+            "s": 1.13,
+            "e": 1.18
+          },
+          {
+            "w": "going",
+            "s": 1.15,
+            "e": 1.2
+          },
+          {
+            "w": "to",
+            "s": 1.15,
+            "e": 6.87
+          },
+          {
+            "w": "film",
+            "s": 6.87,
+            "e": 6.92
+          },
+          {
+            "w": "a",
+            "s": 6.87,
+            "e": 7.69
+          },
+          {
+            "w": "beautiful",
+            "s": 7.69,
+            "e": 7.93
+          },
+          {
+            "w": "mind",
+            "s": 7.93,
+            "e": 8.33
+          },
+          {
+            "w": "from",
+            "s": 8.33,
+            "e": 8.63
+          },
+          {
+            "w": "Russell",
+            "s": 8.63,
+            "e": 8.97
+          },
+          {
+            "w": "Crowe.",
+            "s": 8.97,
+            "e": 9.41
+          }
+        ],
+        "topic": "work"
+      },
+      {
+        "id": "mov_b4_paddington_1",
+        "videoUrl": "clips/mov_b4_paddington_1.mp4",
+        "posterUrl": "clips/mov_b4_paddington_1.jpg",
+        "movie": "Paddington",
+        "level": "A2",
+        "startSec": 0,
+        "endSec": 7.19,
+        "focusWord": "wondering",
+        "focusMeaningFa": "تعجب کردم",
+        "text": "Well, no, said Mr. Brown, we were wondering if we could help you. You're a very small bear, said Mrs. Brown, where are you from?",
+        "fa": "آقای براون گفت: خب، نه، ما می‌خواستیم بدانیم آیا می‌توانیم به شما کمک کنیم. خانم براون گفت: تو یک خرس خیلی کوچولو هستی، اهل کجایی؟",
+        "blankPhrase": "wondering",
+        "distractors": [
+          "crazy",
+          "life"
+        ],
+        "wordTimings": [
+          {
+            "w": "Well,",
+            "s": 0.15,
+            "e": 0.51
+          },
+          {
+            "w": "no,",
+            "s": 0.75,
+            "e": 0.91
+          },
+          {
+            "w": "said",
+            "s": 1.35,
+            "e": 1.49
+          },
+          {
+            "w": "Mr.",
+            "s": 1.49,
+            "e": 1.63
+          },
+          {
+            "w": "Brown,",
+            "s": 1.89,
+            "e": 1.94
+          },
+          {
+            "w": "we",
+            "s": 2.13,
+            "e": 2.31
+          },
+          {
+            "w": "were",
+            "s": 2.31,
+            "e": 2.49
+          },
+          {
+            "w": "wondering",
+            "s": 2.49,
+            "e": 2.73
+          },
+          {
+            "w": "if",
+            "s": 2.73,
+            "e": 3.01
+          },
+          {
+            "w": "we",
+            "s": 3.01,
+            "e": 3.13
+          },
+          {
+            "w": "could",
+            "s": 3.13,
+            "e": 3.33
+          },
+          {
+            "w": "help",
+            "s": 3.33,
+            "e": 3.51
+          },
+          {
+            "w": "you.",
+            "s": 3.51,
+            "e": 3.73
+          },
+          {
+            "w": "You're",
+            "s": 4.19,
+            "e": 4.41
+          },
+          {
+            "w": "a",
+            "s": 4.41,
+            "e": 4.49
+          },
+          {
+            "w": "very",
+            "s": 4.49,
+            "e": 4.63
+          },
+          {
+            "w": "small",
+            "s": 4.63,
+            "e": 4.99
+          },
+          {
+            "w": "bear,",
+            "s": 4.99,
+            "e": 5.47
+          },
+          {
+            "w": "said",
+            "s": 5.69,
+            "e": 5.79
+          },
+          {
+            "w": "Mrs.",
+            "s": 5.79,
+            "e": 5.97
+          },
+          {
+            "w": "Brown,",
+            "s": 6.25,
+            "e": 6.3
+          },
+          {
+            "w": "where",
+            "s": 6.43,
+            "e": 6.53
+          },
+          {
+            "w": "are",
+            "s": 6.53,
+            "e": 6.61
+          },
+          {
+            "w": "you",
+            "s": 6.61,
+            "e": 6.71
+          },
+          {
+            "w": "from?",
+            "s": 6.71,
+            "e": 6.99
+          }
+        ],
+        "topic": "daily"
       }
     ]
   },
@@ -16953,6 +17341,373 @@
             "e": 14.25,
             "text": "an institution dedicated to achievement, virtue, and conformity,",
             "fa": "مؤسسه‌ای که به موفقیت، فضیلت و انطباق اختصاص دارد،"
+          }
+        ]
+      },
+      {
+        "id": "rp_b4_office_pam_michael",
+        "videoUrl": "clips/rp_b4_office_pam_michael.mp4",
+        "posterUrl": "clips/rp_b4_office_pam_michael.jpg",
+        "movie": "The Office",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 12.1,
+        "focusWord": "direction",
+        "focusMeaningFa": "اداره جهت.",
+        "text": "All right, everybody. Oh my god Pam Those make you look so ugly Pam in order to get hotter you take glasses off. You're moving in the wrong direction. I",
+        "fa": "خیلی خب، بچه‌ها. وای خدای من پم، اینها باعث می‌شوند خیلی زشت به نظر برسی پم، برای اینکه جذاب‌تر شوی، عینک را بردار. داری در جهت اشتباه حرکت می‌کنی. من",
+        "blankPhrase": "direction",
+        "distractors": [
+          "tell",
+          "plan"
+        ],
+        "wordTimings": [
+          {
+            "w": "All",
+            "s": 0.08,
+            "e": 0.6
+          },
+          {
+            "w": "right,",
+            "s": 0.6,
+            "e": 0.82
+          },
+          {
+            "w": "everybody.",
+            "s": 0.82,
+            "e": 1.66
+          },
+          {
+            "w": "Oh",
+            "s": 2.18,
+            "e": 2.42
+          },
+          {
+            "w": "my",
+            "s": 2.42,
+            "e": 2.88
+          },
+          {
+            "w": "god",
+            "s": 2.88,
+            "e": 3.28
+          },
+          {
+            "w": "Pam",
+            "s": 3.28,
+            "e": 3.56
+          },
+          {
+            "w": "Those",
+            "s": 4.46,
+            "e": 4.94
+          },
+          {
+            "w": "make",
+            "s": 4.94,
+            "e": 5.22
+          },
+          {
+            "w": "you",
+            "s": 5.22,
+            "e": 5.42
+          },
+          {
+            "w": "look",
+            "s": 5.42,
+            "e": 5.58
+          },
+          {
+            "w": "so",
+            "s": 5.58,
+            "e": 5.82
+          },
+          {
+            "w": "ugly",
+            "s": 5.82,
+            "e": 6.18
+          },
+          {
+            "w": "Pam",
+            "s": 6.9,
+            "e": 7.38
+          },
+          {
+            "w": "in",
+            "s": 7.38,
+            "e": 7.58
+          },
+          {
+            "w": "order",
+            "s": 7.58,
+            "e": 7.72
+          },
+          {
+            "w": "to",
+            "s": 7.72,
+            "e": 7.8
+          },
+          {
+            "w": "get",
+            "s": 7.8,
+            "e": 7.94
+          },
+          {
+            "w": "hotter",
+            "s": 7.94,
+            "e": 8.16
+          },
+          {
+            "w": "you",
+            "s": 8.16,
+            "e": 8.42
+          },
+          {
+            "w": "take",
+            "s": 8.42,
+            "e": 8.6
+          },
+          {
+            "w": "glasses",
+            "s": 8.6,
+            "e": 8.9
+          },
+          {
+            "w": "off.",
+            "s": 8.9,
+            "e": 9.34
+          },
+          {
+            "w": "You're",
+            "s": 9.4,
+            "e": 9.88
+          },
+          {
+            "w": "moving",
+            "s": 9.88,
+            "e": 10.1
+          },
+          {
+            "w": "in",
+            "s": 10.1,
+            "e": 10.28
+          },
+          {
+            "w": "the",
+            "s": 10.28,
+            "e": 10.34
+          },
+          {
+            "w": "wrong",
+            "s": 10.34,
+            "e": 10.5
+          },
+          {
+            "w": "direction.",
+            "s": 10.5,
+            "e": 11.02
+          },
+          {
+            "w": "I",
+            "s": 11.42,
+            "e": 11.9
+          }
+        ],
+        "topic": "work",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Michael",
+            "s": 0.08,
+            "e": 3.56,
+            "text": "All right, everybody. Oh my god Pam",
+            "fa": "خیلی خب، بچه‌ها. اوه خدای من پم"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Pam",
+            "s": 4.46,
+            "e": 6.18,
+            "text": "Those make you look so ugly",
+            "fa": "اینها باعث می‌شوند خیلی زشت به نظر برسی"
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Michael",
+            "s": 6.9,
+            "e": 11.9,
+            "text": "Pam in order to get hotter you take glasses off. You're moving in the wrong direction. I",
+            "fa": "پم، برای اینکه جذاب‌تر شوی، عینک را برمی‌داری. شما در جهت اشتباه حرکت می‌کنید. من"
+          }
+        ]
+      },
+      {
+        "id": "rp_b4_suits_donna_harvey",
+        "videoUrl": "clips/rp_b4_suits_donna_harvey.mp4",
+        "posterUrl": "clips/rp_b4_suits_donna_harvey.jpg",
+        "movie": "Suits",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 8.07,
+        "focusWord": "anticipated",
+        "focusMeaningFa": "پیش‌بینی‌شده",
+        "text": "That's what I do. There's only one problem. Jessica just told me to look into him one second ago. I anticipated her needs.",
+        "fa": "این کاری است که من انجام می‌دهم. فقط یک مشکل وجود دارد. جسیکا همین یک ثانیه پیش به من گفت که او را بررسی کنم. من نیازهای او را پیش‌بینی کردم.",
+        "blankPhrase": "anticipated",
+        "distractors": [
+          "early",
+          "work"
+        ],
+        "wordTimings": [
+          {
+            "w": "That's",
+            "s": 0.15,
+            "e": 0.31
+          },
+          {
+            "w": "what",
+            "s": 0.31,
+            "e": 0.41
+          },
+          {
+            "w": "I",
+            "s": 0.41,
+            "e": 0.59
+          },
+          {
+            "w": "do.",
+            "s": 0.59,
+            "e": 0.75
+          },
+          {
+            "w": "There's",
+            "s": 1.15,
+            "e": 1.39
+          },
+          {
+            "w": "only",
+            "s": 1.39,
+            "e": 1.44
+          },
+          {
+            "w": "one",
+            "s": 1.43,
+            "e": 1.59
+          },
+          {
+            "w": "problem.",
+            "s": 1.59,
+            "e": 1.95
+          },
+          {
+            "w": "Jessica",
+            "s": 2.67,
+            "e": 2.93
+          },
+          {
+            "w": "just",
+            "s": 2.93,
+            "e": 3.25
+          },
+          {
+            "w": "told",
+            "s": 3.25,
+            "e": 3.39
+          },
+          {
+            "w": "me",
+            "s": 3.39,
+            "e": 3.49
+          },
+          {
+            "w": "to",
+            "s": 3.49,
+            "e": 3.57
+          },
+          {
+            "w": "look",
+            "s": 3.57,
+            "e": 3.71
+          },
+          {
+            "w": "into",
+            "s": 3.71,
+            "e": 3.91
+          },
+          {
+            "w": "him",
+            "s": 3.91,
+            "e": 4.09
+          },
+          {
+            "w": "one",
+            "s": 4.09,
+            "e": 4.29
+          },
+          {
+            "w": "second",
+            "s": 4.29,
+            "e": 4.65
+          },
+          {
+            "w": "ago.",
+            "s": 4.65,
+            "e": 4.93
+          },
+          {
+            "w": "I",
+            "s": 6.63,
+            "e": 7.03
+          },
+          {
+            "w": "anticipated",
+            "s": 7.03,
+            "e": 7.31
+          },
+          {
+            "w": "her",
+            "s": 7.31,
+            "e": 7.69
+          },
+          {
+            "w": "needs.",
+            "s": 7.69,
+            "e": 7.87
+          }
+        ],
+        "topic": "work",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Donna",
+            "s": 0.15,
+            "e": 0.75,
+            "text": "That's what I do.",
+            "fa": "این کاریه که می کنم."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Harvey",
+            "s": 1.15,
+            "e": 1.95,
+            "text": "There's only one problem.",
+            "fa": "فقط یک مشکل وجود دارد."
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Donna",
+            "s": 2.67,
+            "e": 4.93,
+            "text": "Jessica just told me to look into him one second ago.",
+            "fa": "جسیکا همین یک ثانیه پیش به من گفت که او را بررسی کنم."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Harvey",
+            "s": 6.63,
+            "e": 7.87,
+            "text": "I anticipated her needs.",
+            "fa": "من نیازهای او را پیش‌بینی می‌کردم."
           }
         ]
       }

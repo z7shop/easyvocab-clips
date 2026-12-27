@@ -6149,6 +6149,572 @@
             "fa": "اون هرگز تصمیمی نبود که من اتخاذ کنم ا."
           }
         ]
+      },
+      {
+        "id": "ani_b3_moana_maui",
+        "videoUrl": "clips/ani_b3_moana_maui.mp4",
+        "posterUrl": "clips/ani_b3_moana_maui.jpg",
+        "movie": "Moana",
+        "level": "A2",
+        "startSec": 0,
+        "endSec": 7.13,
+        "focusWord": "interrupted",
+        "focusMeaningFa": "وقفه",
+        "text": "It's actually Maui Shape Shifter, demigod of the wind and sea, Hero of men. I interrupted from the top, Hero of men.",
+        "fa": "در واقع ماویی تغییرشکل‌دهنده، نیمه‌خدای باد و دریا، قهرمان انسان‌هاست. من از بالا حرفش را قطع کردم، ای قهرمان انسان‌ها.",
+        "blankPhrase": "interrupted",
+        "distractors": [
+          "never",
+          "keep"
+        ],
+        "wordTimings": [
+          {
+            "w": "It's",
+            "s": 0.15,
+            "e": 0.37
+          },
+          {
+            "w": "actually",
+            "s": 0.37,
+            "e": 0.47
+          },
+          {
+            "w": "Maui",
+            "s": 0.47,
+            "e": 1.09
+          },
+          {
+            "w": "Shape",
+            "s": 1.09,
+            "e": 1.33
+          },
+          {
+            "w": "Shifter,",
+            "s": 1.33,
+            "e": 1.65
+          },
+          {
+            "w": "demigod",
+            "s": 1.89,
+            "e": 2.27
+          },
+          {
+            "w": "of",
+            "s": 2.27,
+            "e": 2.41
+          },
+          {
+            "w": "the",
+            "s": 2.41,
+            "e": 2.53
+          },
+          {
+            "w": "wind",
+            "s": 2.53,
+            "e": 2.65
+          },
+          {
+            "w": "and",
+            "s": 2.65,
+            "e": 2.79
+          },
+          {
+            "w": "sea,",
+            "s": 2.79,
+            "e": 3.05
+          },
+          {
+            "w": "Hero",
+            "s": 3.51,
+            "e": 3.67
+          },
+          {
+            "w": "of",
+            "s": 3.67,
+            "e": 4.01
+          },
+          {
+            "w": "men.",
+            "s": 4.01,
+            "e": 4.23
+          },
+          {
+            "w": "I",
+            "s": 4.75,
+            "e": 4.93
+          },
+          {
+            "w": "interrupted",
+            "s": 4.93,
+            "e": 5.13
+          },
+          {
+            "w": "from",
+            "s": 5.13,
+            "e": 5.67
+          },
+          {
+            "w": "the",
+            "s": 5.67,
+            "e": 5.81
+          },
+          {
+            "w": "top,",
+            "s": 5.81,
+            "e": 5.97
+          },
+          {
+            "w": "Hero",
+            "s": 6.53,
+            "e": 6.63
+          },
+          {
+            "w": "of",
+            "s": 6.63,
+            "e": 6.81
+          },
+          {
+            "w": "men.",
+            "s": 6.81,
+            "e": 6.93
+          }
+        ],
+        "topic": "comedy"
+      },
+      {
+        "id": "ani_b3_soul_joe",
+        "videoUrl": "clips/ani_b3_soul_joe.mp4",
+        "posterUrl": "clips/ani_b3_soul_joe.jpg",
+        "movie": "Soul",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 12.78,
+        "focusWord": "during",
+        "focusMeaningFa": "درمدت",
+        "text": "And the other day, it's during this war. And we're going to have to stop the planet.",
+        "fa": "و آن روز دیگر، در طول این جنگ است. و ما مجبور خواهیم بود که سیاره را متوقف کنیم.",
+        "blankPhrase": "during",
+        "distractors": [
+          "talk",
+          "home"
+        ],
+        "wordTimings": [
+          {
+            "w": "And",
+            "s": 0.15,
+            "e": 0.61
+          },
+          {
+            "w": "the",
+            "s": 0.61,
+            "e": 0.85
+          },
+          {
+            "w": "other",
+            "s": 0.85,
+            "e": 1.17
+          },
+          {
+            "w": "day,",
+            "s": 1.17,
+            "e": 1.22
+          },
+          {
+            "w": "it's",
+            "s": 1.69,
+            "e": 1.97
+          },
+          {
+            "w": "during",
+            "s": 1.97,
+            "e": 2.02
+          },
+          {
+            "w": "this",
+            "s": 1.97,
+            "e": 2.63
+          },
+          {
+            "w": "war.",
+            "s": 2.63,
+            "e": 2.93
+          },
+          {
+            "w": "And",
+            "s": 10.22,
+            "e": 10.9
+          },
+          {
+            "w": "we're",
+            "s": 10.9,
+            "e": 11.24
+          },
+          {
+            "w": "going",
+            "s": 11.24,
+            "e": 11.29
+          },
+          {
+            "w": "to",
+            "s": 11.24,
+            "e": 11.29
+          },
+          {
+            "w": "have",
+            "s": 11.24,
+            "e": 11.29
+          },
+          {
+            "w": "to",
+            "s": 11.28,
+            "e": 11.38
+          },
+          {
+            "w": "stop",
+            "s": 11.38,
+            "e": 11.78
+          },
+          {
+            "w": "the",
+            "s": 11.78,
+            "e": 11.83
+          },
+          {
+            "w": "planet.",
+            "s": 11.78,
+            "e": 12.58
+          }
+        ],
+        "topic": "drama"
+      },
+      {
+        "id": "ani_b3_ratatouille_ego",
+        "videoUrl": "clips/ani_b3_ratatouille_ego.mp4",
+        "posterUrl": "clips/ani_b3_ratatouille_ego.jpg",
+        "movie": "Ratatouille",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 16.87,
+        "focusWord": "first",
+        "focusMeaningFa": "اولین",
+        "text": "And then, the first game in a few weeks,",
+        "fa": "و سپس، اولین بازی پس از چند هفته،",
+        "blankPhrase": "first",
+        "distractors": [
+          "find",
+          "ready"
+        ],
+        "wordTimings": [
+          {
+            "w": "And",
+            "s": 0.15,
+            "e": 0.43
+          },
+          {
+            "w": "then,",
+            "s": 0.43,
+            "e": 0.73
+          },
+          {
+            "w": "the",
+            "s": 0.73,
+            "e": 1.29
+          },
+          {
+            "w": "first",
+            "s": 1.29,
+            "e": 1.43
+          },
+          {
+            "w": "game",
+            "s": 1.43,
+            "e": 1.48
+          },
+          {
+            "w": "in",
+            "s": 1.43,
+            "e": 1.95
+          },
+          {
+            "w": "a",
+            "s": 1.95,
+            "e": 2.63
+          },
+          {
+            "w": "few",
+            "s": 2.63,
+            "e": 2.87
+          },
+          {
+            "w": "weeks,",
+            "s": 2.87,
+            "e": 16.67
+          }
+        ],
+        "topic": "work"
+      },
+      {
+        "id": "ani_b3_lionking_mufasa",
+        "videoUrl": "clips/ani_b3_lionking_mufasa.mp4",
+        "posterUrl": "clips/ani_b3_lionking_mufasa.jpg",
+        "movie": "The Lion King",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 8.27,
+        "focusWord": "lesson",
+        "focusMeaningFa": "درس",
+        "text": "I've got to teach my son a lesson. Come, Nala.",
+        "fa": "باید به پسرم درسی بدم. بیا، نالا.",
+        "blankPhrase": "lesson",
+        "distractors": [
+          "later",
+          "turn"
+        ],
+        "wordTimings": [
+          {
+            "w": "I've",
+            "s": 0.15,
+            "e": 0.35
+          },
+          {
+            "w": "got",
+            "s": 0.35,
+            "e": 0.47
+          },
+          {
+            "w": "to",
+            "s": 0.47,
+            "e": 0.63
+          },
+          {
+            "w": "teach",
+            "s": 0.63,
+            "e": 0.87
+          },
+          {
+            "w": "my",
+            "s": 0.87,
+            "e": 1.15
+          },
+          {
+            "w": "son",
+            "s": 1.15,
+            "e": 1.69
+          },
+          {
+            "w": "a",
+            "s": 1.69,
+            "e": 2.01
+          },
+          {
+            "w": "lesson.",
+            "s": 2.01,
+            "e": 2.33
+          },
+          {
+            "w": "Come,",
+            "s": 7.37,
+            "e": 7.73
+          },
+          {
+            "w": "Nala.",
+            "s": 7.93,
+            "e": 8.07
+          }
+        ],
+        "topic": "drama"
+      },
+      {
+        "id": "ani_b3_bighero6_baymax",
+        "videoUrl": "clips/ani_b3_bighero6_baymax.mp4",
+        "posterUrl": "clips/ani_b3_bighero6_baymax.jpg",
+        "movie": "Big Hero 6",
+        "level": "A2",
+        "startSec": 0,
+        "endSec": 9.69,
+        "focusWord": "healthcare",
+        "focusMeaningFa": "بهداشت صحی",
+        "text": "Hello, I am Baymax, your personal healthcare companion. Uh, hey, Baymax, I didn't know you were still active.",
+        "fa": "سلام، من بیب‌مکس هستم، همراه شخصی مراقبت‌های بهداشتی شما. اوه، هی، بیبیمکس، نمی‌دونستم هنوز فعال هستی.",
+        "blankPhrase": "healthcare",
+        "distractors": [
+          "wait",
+          "turn"
+        ],
+        "wordTimings": [
+          {
+            "w": "Hello,",
+            "s": 0.15,
+            "e": 0.65
+          },
+          {
+            "w": "I",
+            "s": 1.25,
+            "e": 1.69
+          },
+          {
+            "w": "am",
+            "s": 1.69,
+            "e": 1.91
+          },
+          {
+            "w": "Baymax,",
+            "s": 1.91,
+            "e": 2.27
+          },
+          {
+            "w": "your",
+            "s": 2.83,
+            "e": 2.93
+          },
+          {
+            "w": "personal",
+            "s": 2.93,
+            "e": 3.33
+          },
+          {
+            "w": "healthcare",
+            "s": 3.33,
+            "e": 4.03
+          },
+          {
+            "w": "companion.",
+            "s": 4.03,
+            "e": 4.53
+          },
+          {
+            "w": "Uh,",
+            "s": 5.03,
+            "e": 5.13
+          },
+          {
+            "w": "hey,",
+            "s": 5.39,
+            "e": 5.63
+          },
+          {
+            "w": "Baymax,",
+            "s": 6.63,
+            "e": 7.15
+          },
+          {
+            "w": "I",
+            "s": 7.41,
+            "e": 7.46
+          },
+          {
+            "w": "didn't",
+            "s": 7.41,
+            "e": 7.65
+          },
+          {
+            "w": "know",
+            "s": 7.65,
+            "e": 7.95
+          },
+          {
+            "w": "you",
+            "s": 7.95,
+            "e": 8.11
+          },
+          {
+            "w": "were",
+            "s": 8.11,
+            "e": 8.21
+          },
+          {
+            "w": "still",
+            "s": 8.21,
+            "e": 8.69
+          },
+          {
+            "w": "active.",
+            "s": 8.69,
+            "e": 9.49
+          }
+        ],
+        "topic": "comedy"
+      },
+      {
+        "id": "ani_b3_tangled_flynn",
+        "videoUrl": "clips/ani_b3_tangled_flynn.mp4",
+        "posterUrl": "clips/ani_b3_tangled_flynn.jpg",
+        "movie": "Tangled",
+        "level": "A2",
+        "startSec": 0,
+        "endSec": 13.95,
+        "focusWord": "please",
+        "focusMeaningFa": "... خواهش می کنم",
+        "text": "They just can't get my nose right. You're fine as table, please.",
+        "fa": "آنها نمی‌توانند بینی‌ام را درست در بیاورند. شما به عنوان میز خوب هستید، لطفاً.",
+        "blankPhrase": "please",
+        "distractors": [
+          "mind",
+          "work"
+        ],
+        "wordTimings": [
+          {
+            "w": "They",
+            "s": 0.15,
+            "e": 0.47
+          },
+          {
+            "w": "just",
+            "s": 0.47,
+            "e": 0.63
+          },
+          {
+            "w": "can't",
+            "s": 0.63,
+            "e": 0.93
+          },
+          {
+            "w": "get",
+            "s": 0.93,
+            "e": 1.03
+          },
+          {
+            "w": "my",
+            "s": 1.03,
+            "e": 1.21
+          },
+          {
+            "w": "nose",
+            "s": 1.21,
+            "e": 1.45
+          },
+          {
+            "w": "right.",
+            "s": 1.45,
+            "e": 1.85
+          },
+          {
+            "w": "You're",
+            "s": 12.41,
+            "e": 12.69
+          },
+          {
+            "w": "fine",
+            "s": 12.69,
+            "e": 12.97
+          },
+          {
+            "w": "as",
+            "s": 12.97,
+            "e": 13.15
+          },
+          {
+            "w": "table,",
+            "s": 13.15,
+            "e": 13.35
+          },
+          {
+            "w": "please.",
+            "s": 13.73,
+            "e": 13.78
+          }
+        ],
+        "topic": "comedy"
       }
     ]
   },
@@ -9211,6 +9777,436 @@
           }
         ],
         "topic": "work"
+      },
+      {
+        "id": "sit_b3_office_jim_dwight",
+        "videoUrl": "clips/sit_b3_office_jim_dwight.mp4",
+        "posterUrl": "clips/sit_b3_office_jim_dwight.jpg",
+        "movie": "The Office",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 13.17,
+        "focusWord": "Question",
+        "focusMeaningFa": "سؤال",
+        "text": "It's kind of blurry, and it's better. Question.",
+        "fa": "کمی تار است، و بهتر است. سؤال.",
+        "blankPhrase": "Question",
+        "distractors": [
+          "check",
+          "lucky"
+        ],
+        "wordTimings": [
+          {
+            "w": "It's",
+            "s": 0.15,
+            "e": 0.45
+          },
+          {
+            "w": "kind",
+            "s": 0.45,
+            "e": 0.57
+          },
+          {
+            "w": "of",
+            "s": 0.57,
+            "e": 0.71
+          },
+          {
+            "w": "blurry,",
+            "s": 0.71,
+            "e": 0.99
+          },
+          {
+            "w": "and",
+            "s": 1.45,
+            "e": 1.81
+          },
+          {
+            "w": "it's",
+            "s": 5.93,
+            "e": 6.03
+          },
+          {
+            "w": "better.",
+            "s": 6.03,
+            "e": 6.23
+          },
+          {
+            "w": "Question.",
+            "s": 12.49,
+            "e": 12.97
+          }
+        ],
+        "topic": "comedy"
+      },
+      {
+        "id": "sit_b3_friends_ross_pivot",
+        "videoUrl": "clips/sit_b3_friends_ross_pivot.mp4",
+        "posterUrl": "clips/sit_b3_friends_ross_pivot.jpg",
+        "movie": "Friends",
+        "level": "A2",
+        "startSec": 0,
+        "endSec": 8.72,
+        "focusWord": "you're",
+        "focusMeaningFa": "شما هستید",
+        "text": "What are you guys doing here? Okay, you're on.",
+        "fa": "شما بچه‌ها اینجا چه می‌کنید؟ باشه، نوبت شماست.",
+        "blankPhrase": "you're",
+        "distractors": [
+          "find",
+          "look"
+        ],
+        "wordTimings": [
+          {
+            "w": "What",
+            "s": 0.15,
+            "e": 0.63
+          },
+          {
+            "w": "are",
+            "s": 5.56,
+            "e": 5.66
+          },
+          {
+            "w": "you",
+            "s": 5.66,
+            "e": 5.74
+          },
+          {
+            "w": "guys",
+            "s": 5.74,
+            "e": 5.86
+          },
+          {
+            "w": "doing",
+            "s": 5.86,
+            "e": 6.1
+          },
+          {
+            "w": "here?",
+            "s": 6.1,
+            "e": 6.42
+          },
+          {
+            "w": "Okay,",
+            "s": 7.48,
+            "e": 7.96
+          },
+          {
+            "w": "you're",
+            "s": 7.96,
+            "e": 8.44
+          },
+          {
+            "w": "on.",
+            "s": 8.44,
+            "e": 8.52
+          }
+        ],
+        "topic": "comedy"
+      },
+      {
+        "id": "sit_b3_modern_jay_manny",
+        "videoUrl": "clips/sit_b3_modern_jay_manny.mp4",
+        "posterUrl": "clips/sit_b3_modern_jay_manny.jpg",
+        "movie": "Modern Family",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 9.12,
+        "focusWord": "wouldn't",
+        "focusMeaningFa": "نمی‌شد",
+        "text": "You know, to see that one with Sheila Boof. And why wouldn't she like you, baby, of course?",
+        "fa": "می‌دونی، برای دیدن اون یکی با شیلا بوف. و چرا نباید از تو خوشش بیاد، عزیزم، معلومه که خوشش میاد؟",
+        "blankPhrase": "wouldn't",
+        "distractors": [
+          "maybe",
+          "stop"
+        ],
+        "wordTimings": [
+          {
+            "w": "You",
+            "s": 0.15,
+            "e": 0.39
+          },
+          {
+            "w": "know,",
+            "s": 0.39,
+            "e": 0.53
+          },
+          {
+            "w": "to",
+            "s": 0.67,
+            "e": 0.73
+          },
+          {
+            "w": "see",
+            "s": 0.73,
+            "e": 0.87
+          },
+          {
+            "w": "that",
+            "s": 0.87,
+            "e": 1.01
+          },
+          {
+            "w": "one",
+            "s": 1.01,
+            "e": 1.19
+          },
+          {
+            "w": "with",
+            "s": 1.19,
+            "e": 1.35
+          },
+          {
+            "w": "Sheila",
+            "s": 1.35,
+            "e": 1.57
+          },
+          {
+            "w": "Boof.",
+            "s": 1.57,
+            "e": 2.19
+          },
+          {
+            "w": "And",
+            "s": 5.05,
+            "e": 5.49
+          },
+          {
+            "w": "why",
+            "s": 6.96,
+            "e": 7.4
+          },
+          {
+            "w": "wouldn't",
+            "s": 7.4,
+            "e": 7.7
+          },
+          {
+            "w": "she",
+            "s": 7.7,
+            "e": 7.84
+          },
+          {
+            "w": "like",
+            "s": 7.84,
+            "e": 8.04
+          },
+          {
+            "w": "you,",
+            "s": 8.04,
+            "e": 8.26
+          },
+          {
+            "w": "baby,",
+            "s": 8.36,
+            "e": 8.46
+          },
+          {
+            "w": "of",
+            "s": 8.46,
+            "e": 8.76
+          },
+          {
+            "w": "course?",
+            "s": 8.76,
+            "e": 8.92
+          }
+        ],
+        "topic": "daily"
+      },
+      {
+        "id": "sit_b3_b99_terry",
+        "videoUrl": "clips/sit_b3_b99_terry.mp4",
+        "posterUrl": "clips/sit_b3_b99_terry.jpg",
+        "movie": "Brooklyn Nine-Nine",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 7.29,
+        "focusWord": "Halloween",
+        "focusMeaningFa": "هالووین",
+        "text": "Yes! I have a question! Captain Jeffers, are you ready for the Halloween heist?",
+        "fa": "بله! من یک سؤال دارم! کاپیتان جفرز، برای سرقت هالووین آماده‌اید؟",
+        "blankPhrase": "Halloween",
+        "distractors": [
+          "later",
+          "head"
+        ],
+        "wordTimings": [
+          {
+            "w": "Yes!",
+            "s": 0.15,
+            "e": 0.41
+          },
+          {
+            "w": "I",
+            "s": 0.83,
+            "e": 1.05
+          },
+          {
+            "w": "have",
+            "s": 1.05,
+            "e": 1.39
+          },
+          {
+            "w": "a",
+            "s": 1.39,
+            "e": 1.45
+          },
+          {
+            "w": "question!",
+            "s": 1.45,
+            "e": 1.85
+          },
+          {
+            "w": "Captain",
+            "s": 3.71,
+            "e": 3.76
+          },
+          {
+            "w": "Jeffers,",
+            "s": 3.71,
+            "e": 4.27
+          },
+          {
+            "w": "are",
+            "s": 4.99,
+            "e": 5.23
+          },
+          {
+            "w": "you",
+            "s": 5.23,
+            "e": 5.43
+          },
+          {
+            "w": "ready",
+            "s": 5.43,
+            "e": 5.75
+          },
+          {
+            "w": "for",
+            "s": 5.75,
+            "e": 5.95
+          },
+          {
+            "w": "the",
+            "s": 5.95,
+            "e": 6.07
+          },
+          {
+            "w": "Halloween",
+            "s": 6.07,
+            "e": 6.49
+          },
+          {
+            "w": "heist?",
+            "s": 6.49,
+            "e": 7.09
+          }
+        ],
+        "topic": "comedy"
+      },
+      {
+        "id": "sit_b3_tedlasso_bel",
+        "videoUrl": "clips/sit_b3_tedlasso_bel.mp4",
+        "posterUrl": "clips/sit_b3_tedlasso_bel.jpg",
+        "movie": "Ted Lasso",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 10.72,
+        "focusWord": "difficult",
+        "focusMeaningFa": "سخت",
+        "text": "to submit. Have you chosen your episode? It's difficult. It's, well, again, it's difficult. I mean,",
+        "fa": "برای ارسال. آیا قسمت خود را انتخاب کرده‌اید؟ سخته. خب، باز هم می‌گم، سخته. منظورم اینه که،",
+        "blankPhrase": "difficult",
+        "distractors": [
+          "quiet",
+          "life"
+        ],
+        "wordTimings": [
+          {
+            "w": "to",
+            "s": 0.15,
+            "e": 0.67
+          },
+          {
+            "w": "submit.",
+            "s": 0.67,
+            "e": 1.03
+          },
+          {
+            "w": "Have",
+            "s": 1.25,
+            "e": 1.37
+          },
+          {
+            "w": "you",
+            "s": 1.37,
+            "e": 1.49
+          },
+          {
+            "w": "chosen",
+            "s": 1.49,
+            "e": 2.69
+          },
+          {
+            "w": "your",
+            "s": 2.69,
+            "e": 3.05
+          },
+          {
+            "w": "episode?",
+            "s": 3.05,
+            "e": 3.49
+          },
+          {
+            "w": "It's",
+            "s": 6.86,
+            "e": 7.22
+          },
+          {
+            "w": "difficult.",
+            "s": 7.22,
+            "e": 7.48
+          },
+          {
+            "w": "It's,",
+            "s": 7.9,
+            "e": 8.02
+          },
+          {
+            "w": "well,",
+            "s": 8.1,
+            "e": 8.44
+          },
+          {
+            "w": "again,",
+            "s": 8.72,
+            "e": 9.1
+          },
+          {
+            "w": "it's",
+            "s": 9.36,
+            "e": 9.72
+          },
+          {
+            "w": "difficult.",
+            "s": 9.72,
+            "e": 9.98
+          },
+          {
+            "w": "I",
+            "s": 10.34,
+            "e": 10.39
+          },
+          {
+            "w": "mean,",
+            "s": 10.36,
+            "e": 10.52
+          }
+        ],
+        "topic": "work"
       }
     ]
   },
@@ -10989,6 +11985,575 @@
             "w": "these.",
             "s": 6.7,
             "e": 6.92
+          }
+        ],
+        "topic": "drama"
+      },
+      {
+        "id": "mov_b3_martian_mark",
+        "videoUrl": "clips/mov_b3_martian_mark.mp4",
+        "posterUrl": "clips/mov_b3_martian_mark.jpg",
+        "movie": "The Martian",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 8.75,
+        "focusWord": "Saltwater",
+        "focusMeaningFa": "آب شور",
+        "text": "Saltwater on Mars a new study provides the strongest evidence yet just in time for Matt Damon's latest movie the Martian in your face",
+        "fa": "آب شور در مریخ یک مطالعه جدید قوی‌ترین شواهد را ارائه می‌دهد، درست به موقع برای آخرین فیلم مت دیمون، «مریخی»، که به شما نشان می‌دهد.",
+        "blankPhrase": "Saltwater",
+        "distractors": [
+          "funny",
+          "hope"
+        ],
+        "wordTimings": [
+          {
+            "w": "Saltwater",
+            "s": 0.15,
+            "e": 0.93
+          },
+          {
+            "w": "on",
+            "s": 0.93,
+            "e": 1.25
+          },
+          {
+            "w": "Mars",
+            "s": 1.25,
+            "e": 1.57
+          },
+          {
+            "w": "a",
+            "s": 1.57,
+            "e": 2.15
+          },
+          {
+            "w": "new",
+            "s": 2.15,
+            "e": 2.29
+          },
+          {
+            "w": "study",
+            "s": 2.29,
+            "e": 2.59
+          },
+          {
+            "w": "provides",
+            "s": 2.59,
+            "e": 2.91
+          },
+          {
+            "w": "the",
+            "s": 2.91,
+            "e": 3.21
+          },
+          {
+            "w": "strongest",
+            "s": 3.21,
+            "e": 3.61
+          },
+          {
+            "w": "evidence",
+            "s": 3.61,
+            "e": 4.17
+          },
+          {
+            "w": "yet",
+            "s": 4.17,
+            "e": 4.65
+          },
+          {
+            "w": "just",
+            "s": 4.65,
+            "e": 5.07
+          },
+          {
+            "w": "in",
+            "s": 5.07,
+            "e": 5.27
+          },
+          {
+            "w": "time",
+            "s": 5.27,
+            "e": 5.51
+          },
+          {
+            "w": "for",
+            "s": 5.51,
+            "e": 5.69
+          },
+          {
+            "w": "Matt",
+            "s": 5.69,
+            "e": 5.85
+          },
+          {
+            "w": "Damon's",
+            "s": 5.85,
+            "e": 6.27
+          },
+          {
+            "w": "latest",
+            "s": 6.27,
+            "e": 6.51
+          },
+          {
+            "w": "movie",
+            "s": 6.51,
+            "e": 6.91
+          },
+          {
+            "w": "the",
+            "s": 6.91,
+            "e": 7.27
+          },
+          {
+            "w": "Martian",
+            "s": 7.27,
+            "e": 7.71
+          },
+          {
+            "w": "in",
+            "s": 7.71,
+            "e": 8.17
+          },
+          {
+            "w": "your",
+            "s": 8.17,
+            "e": 8.31
+          },
+          {
+            "w": "face",
+            "s": 8.31,
+            "e": 8.55
+          }
+        ],
+        "topic": "work"
+      },
+      {
+        "id": "mov_b3_hidden_fig",
+        "videoUrl": "clips/mov_b3_hidden_fig.mp4",
+        "posterUrl": "clips/mov_b3_hidden_fig.jpg",
+        "movie": "Hidden Figures",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 10.55,
+        "focusWord": "calculating",
+        "focusMeaningFa": "محاسبه ...",
+        "text": "We are living in a present that they willed into existence with their pencils, their slide rules, their mechanical calculating machines, and of course their brilliant minds.",
+        "fa": "ما در زمان حال زندگی می‌کنیم که آنها با مدادهایشان، خط‌کش‌های محاسباتی‌شان، ماشین‌های حساب مکانیکی‌شان و البته ذهن‌های درخشان‌شان آن را به وجود آوردند.",
+        "blankPhrase": "calculating",
+        "distractors": [
+          "early",
+          "ready"
+        ],
+        "wordTimings": [
+          {
+            "w": "We",
+            "s": 0.15,
+            "e": 0.63
+          },
+          {
+            "w": "are",
+            "s": 0.63,
+            "e": 0.73
+          },
+          {
+            "w": "living",
+            "s": 0.73,
+            "e": 1.03
+          },
+          {
+            "w": "in",
+            "s": 1.03,
+            "e": 1.35
+          },
+          {
+            "w": "a",
+            "s": 1.35,
+            "e": 1.41
+          },
+          {
+            "w": "present",
+            "s": 1.41,
+            "e": 1.87
+          },
+          {
+            "w": "that",
+            "s": 1.87,
+            "e": 2.27
+          },
+          {
+            "w": "they",
+            "s": 2.27,
+            "e": 2.59
+          },
+          {
+            "w": "willed",
+            "s": 2.59,
+            "e": 3.21
+          },
+          {
+            "w": "into",
+            "s": 3.21,
+            "e": 3.49
+          },
+          {
+            "w": "existence",
+            "s": 3.49,
+            "e": 3.91
+          },
+          {
+            "w": "with",
+            "s": 3.91,
+            "e": 4.51
+          },
+          {
+            "w": "their",
+            "s": 4.51,
+            "e": 4.67
+          },
+          {
+            "w": "pencils,",
+            "s": 4.67,
+            "e": 5.47
+          },
+          {
+            "w": "their",
+            "s": 5.65,
+            "e": 5.7
+          },
+          {
+            "w": "slide",
+            "s": 5.67,
+            "e": 6.03
+          },
+          {
+            "w": "rules,",
+            "s": 6.03,
+            "e": 6.47
+          },
+          {
+            "w": "their",
+            "s": 7.01,
+            "e": 7.09
+          },
+          {
+            "w": "mechanical",
+            "s": 7.09,
+            "e": 7.43
+          },
+          {
+            "w": "calculating",
+            "s": 7.43,
+            "e": 8.07
+          },
+          {
+            "w": "machines,",
+            "s": 8.07,
+            "e": 8.45
+          },
+          {
+            "w": "and",
+            "s": 8.95,
+            "e": 9.0
+          },
+          {
+            "w": "of",
+            "s": 8.97,
+            "e": 9.05
+          },
+          {
+            "w": "course",
+            "s": 9.05,
+            "e": 9.29
+          },
+          {
+            "w": "their",
+            "s": 9.29,
+            "e": 9.69
+          },
+          {
+            "w": "brilliant",
+            "s": 9.69,
+            "e": 10.01
+          },
+          {
+            "w": "minds.",
+            "s": 10.01,
+            "e": 10.35
+          }
+        ],
+        "topic": "work"
+      },
+      {
+        "id": "mov_b3_greenbook_1",
+        "videoUrl": "clips/mov_b3_greenbook_1.mp4",
+        "posterUrl": "clips/mov_b3_greenbook_1.jpg",
+        "movie": "Green Book",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 8.97,
+        "focusWord": "Dolores",
+        "focusMeaningFa": "دولورس",
+        "text": "Dear Dolores, D -E -A -R, this is an animal. As I'm writing this letter, I'm eating potato chips,",
+        "fa": "دولورس عزیز، د-و-ل-و-ر-س، این یک حیوان است. همینطور که دارم این نامه را می‌نویسم، دارم چیپس سیب‌زمینی می‌خورم،",
+        "blankPhrase": "Dolores",
+        "distractors": [
+          "right",
+          "check"
+        ],
+        "wordTimings": [
+          {
+            "w": "Dear",
+            "s": 0.15,
+            "e": 0.85
+          },
+          {
+            "w": "Dolores,",
+            "s": 0.85,
+            "e": 1.91
+          },
+          {
+            "w": "D",
+            "s": 2.51,
+            "e": 3.07
+          },
+          {
+            "w": "-E",
+            "s": 3.07,
+            "e": 3.23
+          },
+          {
+            "w": "-A",
+            "s": 3.23,
+            "e": 3.41
+          },
+          {
+            "w": "-R,",
+            "s": 3.41,
+            "e": 3.67
+          },
+          {
+            "w": "this",
+            "s": 3.93,
+            "e": 4.19
+          },
+          {
+            "w": "is",
+            "s": 4.19,
+            "e": 4.31
+          },
+          {
+            "w": "an",
+            "s": 4.31,
+            "e": 4.43
+          },
+          {
+            "w": "animal.",
+            "s": 4.43,
+            "e": 4.73
+          },
+          {
+            "w": "As",
+            "s": 5.81,
+            "e": 6.11
+          },
+          {
+            "w": "I'm",
+            "s": 6.11,
+            "e": 6.47
+          },
+          {
+            "w": "writing",
+            "s": 6.47,
+            "e": 6.69
+          },
+          {
+            "w": "this",
+            "s": 6.69,
+            "e": 7.05
+          },
+          {
+            "w": "letter,",
+            "s": 7.05,
+            "e": 7.47
+          },
+          {
+            "w": "I'm",
+            "s": 7.79,
+            "e": 7.91
+          },
+          {
+            "w": "eating",
+            "s": 7.91,
+            "e": 8.09
+          },
+          {
+            "w": "potato",
+            "s": 8.09,
+            "e": 8.31
+          },
+          {
+            "w": "chips,",
+            "s": 8.31,
+            "e": 8.77
+          }
+        ],
+        "topic": "drama"
+      },
+      {
+        "id": "mov_b3_cast_away",
+        "videoUrl": "clips/mov_b3_cast_away.mp4",
+        "posterUrl": "clips/mov_b3_cast_away.jpg",
+        "movie": "Cast Away",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 10.61,
+        "focusWord": "airport",
+        "focusMeaningFa": "فرودگاه .",
+        "text": "We live or we die by the clock. That's how long we have Two lines two lines one to the airport truck one to the Moscow truck",
+        "fa": "ما با ساعت زندگی می‌کنیم یا می‌میریم. این همان زمانی است که داریم. دو خط، دو خط، یکی به سمت کامیون فرودگاه و یکی به سمت کامیون مسکو.",
+        "blankPhrase": "airport",
+        "distractors": [
+          "lucky",
+          "never"
+        ],
+        "wordTimings": [
+          {
+            "w": "We",
+            "s": 0.15,
+            "e": 0.63
+          },
+          {
+            "w": "live",
+            "s": 0.63,
+            "e": 0.87
+          },
+          {
+            "w": "or",
+            "s": 0.87,
+            "e": 1.59
+          },
+          {
+            "w": "we",
+            "s": 1.59,
+            "e": 1.75
+          },
+          {
+            "w": "die",
+            "s": 1.75,
+            "e": 2.07
+          },
+          {
+            "w": "by",
+            "s": 2.07,
+            "e": 2.49
+          },
+          {
+            "w": "the",
+            "s": 2.49,
+            "e": 2.63
+          },
+          {
+            "w": "clock.",
+            "s": 2.63,
+            "e": 2.87
+          },
+          {
+            "w": "That's",
+            "s": 3.29,
+            "e": 3.71
+          },
+          {
+            "w": "how",
+            "s": 3.71,
+            "e": 3.83
+          },
+          {
+            "w": "long",
+            "s": 3.83,
+            "e": 4.01
+          },
+          {
+            "w": "we",
+            "s": 4.01,
+            "e": 4.19
+          },
+          {
+            "w": "have",
+            "s": 4.19,
+            "e": 4.43
+          },
+          {
+            "w": "Two",
+            "s": 6.19,
+            "e": 6.67
+          },
+          {
+            "w": "lines",
+            "s": 6.67,
+            "e": 7.11
+          },
+          {
+            "w": "two",
+            "s": 7.11,
+            "e": 7.43
+          },
+          {
+            "w": "lines",
+            "s": 7.43,
+            "e": 7.77
+          },
+          {
+            "w": "one",
+            "s": 7.77,
+            "e": 8.03
+          },
+          {
+            "w": "to",
+            "s": 8.03,
+            "e": 8.21
+          },
+          {
+            "w": "the",
+            "s": 8.21,
+            "e": 8.27
+          },
+          {
+            "w": "airport",
+            "s": 8.27,
+            "e": 8.53
+          },
+          {
+            "w": "truck",
+            "s": 8.53,
+            "e": 8.91
+          },
+          {
+            "w": "one",
+            "s": 8.91,
+            "e": 9.37
+          },
+          {
+            "w": "to",
+            "s": 9.37,
+            "e": 9.51
+          },
+          {
+            "w": "the",
+            "s": 9.51,
+            "e": 9.59
+          },
+          {
+            "w": "Moscow",
+            "s": 9.59,
+            "e": 9.77
+          },
+          {
+            "w": "truck",
+            "s": 9.77,
+            "e": 10.41
           }
         ],
         "topic": "drama"
@@ -13464,6 +15029,1930 @@
             "e": 11.83,
             "text": "And Mary looks over and gazes adoring late Patti.",
             "fa": "و مری برمی‌گرده و با عشق به پتی نگاه می‌کنه."
+          }
+        ]
+      },
+      {
+        "id": "rp_b3_office_interview",
+        "videoUrl": "clips/rp_b3_office_interview.mp4",
+        "posterUrl": "clips/rp_b3_office_interview.jpg",
+        "movie": "The Office",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 12.1,
+        "focusWord": "direction",
+        "focusMeaningFa": "اداره جهت.",
+        "text": "All right, everybody. Oh my god Pam Those make you look so ugly Pam in order to get hotter you take glasses off. You're moving in the wrong direction. I",
+        "fa": "خیلی خب، بچه‌ها. وای خدای من پم، اینها باعث می‌شوند خیلی زشت به نظر برسی پم، برای اینکه جذاب‌تر شوی، عینک را بردار. داری در جهت اشتباه حرکت می‌کنی. من",
+        "blankPhrase": "direction",
+        "distractors": [
+          "tell",
+          "plan"
+        ],
+        "wordTimings": [
+          {
+            "w": "All",
+            "s": 0.08,
+            "e": 0.6
+          },
+          {
+            "w": "right,",
+            "s": 0.6,
+            "e": 0.82
+          },
+          {
+            "w": "everybody.",
+            "s": 0.82,
+            "e": 1.66
+          },
+          {
+            "w": "Oh",
+            "s": 2.18,
+            "e": 2.42
+          },
+          {
+            "w": "my",
+            "s": 2.42,
+            "e": 2.88
+          },
+          {
+            "w": "god",
+            "s": 2.88,
+            "e": 3.28
+          },
+          {
+            "w": "Pam",
+            "s": 3.28,
+            "e": 3.56
+          },
+          {
+            "w": "Those",
+            "s": 4.46,
+            "e": 4.94
+          },
+          {
+            "w": "make",
+            "s": 4.94,
+            "e": 5.22
+          },
+          {
+            "w": "you",
+            "s": 5.22,
+            "e": 5.42
+          },
+          {
+            "w": "look",
+            "s": 5.42,
+            "e": 5.58
+          },
+          {
+            "w": "so",
+            "s": 5.58,
+            "e": 5.82
+          },
+          {
+            "w": "ugly",
+            "s": 5.82,
+            "e": 6.18
+          },
+          {
+            "w": "Pam",
+            "s": 6.9,
+            "e": 7.38
+          },
+          {
+            "w": "in",
+            "s": 7.38,
+            "e": 7.58
+          },
+          {
+            "w": "order",
+            "s": 7.58,
+            "e": 7.72
+          },
+          {
+            "w": "to",
+            "s": 7.72,
+            "e": 7.8
+          },
+          {
+            "w": "get",
+            "s": 7.8,
+            "e": 7.94
+          },
+          {
+            "w": "hotter",
+            "s": 7.94,
+            "e": 8.16
+          },
+          {
+            "w": "you",
+            "s": 8.16,
+            "e": 8.42
+          },
+          {
+            "w": "take",
+            "s": 8.42,
+            "e": 8.6
+          },
+          {
+            "w": "glasses",
+            "s": 8.6,
+            "e": 8.9
+          },
+          {
+            "w": "off.",
+            "s": 8.9,
+            "e": 9.34
+          },
+          {
+            "w": "You're",
+            "s": 9.4,
+            "e": 9.88
+          },
+          {
+            "w": "moving",
+            "s": 9.88,
+            "e": 10.1
+          },
+          {
+            "w": "in",
+            "s": 10.1,
+            "e": 10.28
+          },
+          {
+            "w": "the",
+            "s": 10.28,
+            "e": 10.34
+          },
+          {
+            "w": "wrong",
+            "s": 10.34,
+            "e": 10.5
+          },
+          {
+            "w": "direction.",
+            "s": 10.5,
+            "e": 11.02
+          },
+          {
+            "w": "I",
+            "s": 11.42,
+            "e": 11.9
+          }
+        ],
+        "topic": "work",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Michael",
+            "s": 0.08,
+            "e": 3.56,
+            "text": "All right, everybody. Oh my god Pam",
+            "fa": "خیلی خب، بچه‌ها. اوه خدای من، پم"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Candidate",
+            "s": 4.46,
+            "e": 6.18,
+            "text": "Those make you look so ugly",
+            "fa": "اینها باعث می‌شوند خیلی زشت به نظر برسی"
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Michael",
+            "s": 6.9,
+            "e": 11.9,
+            "text": "Pam in order to get hotter you take glasses off. You're moving in the wrong direction. I",
+            "fa": "پم، برای اینکه جذاب‌تر شوی، عینکت را بردار. داری در جهت اشتباه حرکت می‌کنی. من"
+          }
+        ]
+      },
+      {
+        "id": "rp_b3_friends_coffee",
+        "videoUrl": "clips/rp_b3_friends_coffee.mp4",
+        "posterUrl": "clips/rp_b3_friends_coffee.jpg",
+        "movie": "Friends",
+        "level": "A2",
+        "startSec": 0,
+        "endSec": 13.87,
+        "focusWord": "remember",
+        "focusMeaningFa": "، یادت باشه.",
+        "text": "You said I was boring. Oh When did I say you were boring? Oh my god, I remember now. We were playing chess. Phoebe, you and I have never played chess. Okay, there's a chance this may have been a dream.",
+        "fa": "گفتی که من کسل‌کننده هستم. اوه، کی گفتم که کسل‌کننده هستی؟ وای خدای من، حالا یادم آمد. ما داشتیم شطرنج بازی می‌کردیم. فیبی، من و تو هیچ‌وقت شطرنج بازی نکرده‌ایم. باشه، این احتمال وجود داره که این یک خواب بوده باشه.",
+        "blankPhrase": "remember",
+        "distractors": [
+          "deal",
+          "head"
+        ],
+        "wordTimings": [
+          {
+            "w": "You",
+            "s": 0.15,
+            "e": 0.2
+          },
+          {
+            "w": "said",
+            "s": 0.15,
+            "e": 0.33
+          },
+          {
+            "w": "I",
+            "s": 0.33,
+            "e": 0.43
+          },
+          {
+            "w": "was",
+            "s": 0.43,
+            "e": 0.55
+          },
+          {
+            "w": "boring.",
+            "s": 0.55,
+            "e": 0.79
+          },
+          {
+            "w": "Oh",
+            "s": 1.19,
+            "e": 1.33
+          },
+          {
+            "w": "When",
+            "s": 2.87,
+            "e": 3.27
+          },
+          {
+            "w": "did",
+            "s": 3.27,
+            "e": 3.51
+          },
+          {
+            "w": "I",
+            "s": 3.51,
+            "e": 3.65
+          },
+          {
+            "w": "say",
+            "s": 3.65,
+            "e": 3.87
+          },
+          {
+            "w": "you",
+            "s": 3.87,
+            "e": 4.05
+          },
+          {
+            "w": "were",
+            "s": 4.05,
+            "e": 4.19
+          },
+          {
+            "w": "boring?",
+            "s": 4.19,
+            "e": 4.61
+          },
+          {
+            "w": "Oh",
+            "s": 4.75,
+            "e": 4.87
+          },
+          {
+            "w": "my",
+            "s": 4.87,
+            "e": 5.09
+          },
+          {
+            "w": "god,",
+            "s": 5.09,
+            "e": 5.31
+          },
+          {
+            "w": "I",
+            "s": 5.43,
+            "e": 5.49
+          },
+          {
+            "w": "remember",
+            "s": 5.49,
+            "e": 5.63
+          },
+          {
+            "w": "now.",
+            "s": 5.63,
+            "e": 6.23
+          },
+          {
+            "w": "We",
+            "s": 6.57,
+            "e": 6.75
+          },
+          {
+            "w": "were",
+            "s": 6.75,
+            "e": 6.87
+          },
+          {
+            "w": "playing",
+            "s": 6.87,
+            "e": 7.13
+          },
+          {
+            "w": "chess.",
+            "s": 7.13,
+            "e": 7.45
+          },
+          {
+            "w": "Phoebe,",
+            "s": 8.03,
+            "e": 8.25
+          },
+          {
+            "w": "you",
+            "s": 8.65,
+            "e": 9.01
+          },
+          {
+            "w": "and",
+            "s": 9.01,
+            "e": 9.19
+          },
+          {
+            "w": "I",
+            "s": 9.19,
+            "e": 9.33
+          },
+          {
+            "w": "have",
+            "s": 9.33,
+            "e": 9.53
+          },
+          {
+            "w": "never",
+            "s": 9.53,
+            "e": 9.93
+          },
+          {
+            "w": "played",
+            "s": 9.93,
+            "e": 10.51
+          },
+          {
+            "w": "chess.",
+            "s": 10.51,
+            "e": 10.87
+          },
+          {
+            "w": "Okay,",
+            "s": 11.61,
+            "e": 12.01
+          },
+          {
+            "w": "there's",
+            "s": 12.09,
+            "e": 12.27
+          },
+          {
+            "w": "a",
+            "s": 12.27,
+            "e": 12.35
+          },
+          {
+            "w": "chance",
+            "s": 12.35,
+            "e": 12.63
+          },
+          {
+            "w": "this",
+            "s": 12.63,
+            "e": 12.95
+          },
+          {
+            "w": "may",
+            "s": 12.95,
+            "e": 13.13
+          },
+          {
+            "w": "have",
+            "s": 13.13,
+            "e": 13.25
+          },
+          {
+            "w": "been",
+            "s": 13.25,
+            "e": 13.39
+          },
+          {
+            "w": "a",
+            "s": 13.39,
+            "e": 13.47
+          },
+          {
+            "w": "dream.",
+            "s": 13.47,
+            "e": 13.67
+          }
+        ],
+        "topic": "daily",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Joey",
+            "s": 0.15,
+            "e": 1.33,
+            "text": "You said I was boring. Oh",
+            "fa": "گفتی که من کسل‌کننده هستم. اوه"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Phoebe",
+            "s": 2.87,
+            "e": 10.87,
+            "text": "When did I say you were boring? Oh my god, I remember now. We were playing chess. Phoebe, you and I have never played chess.",
+            "fa": "چه زمانی گفتم که شما کسل‌کننده هستید؟ وای خدای من، حالا یادم آمد. ما داشتیم شطرنج بازی می‌کردیم. فیبی، من و تو هیچ‌وقت شطرنج بازی نکردیم."
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Joey",
+            "s": 11.61,
+            "e": 13.67,
+            "text": "Okay, there's a chance this may have been a dream.",
+            "fa": "خب، این احتمال وجود دارد که این یک خواب بوده باشد."
+          }
+        ]
+      },
+      {
+        "id": "rp_b3_b99_jake_amy",
+        "videoUrl": "clips/rp_b3_b99_jake_amy.mp4",
+        "posterUrl": "clips/rp_b3_b99_jake_amy.jpg",
+        "movie": "Brooklyn Nine-Nine",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 9.6,
+        "focusWord": "something",
+        "focusMeaningFa": "چیزی",
+        "text": "She said yes! Ready? Uh -huh. I kind of wish something could happen between us.",
+        "fa": "او گفت بله! آماده‌ای؟ آها. من یه جورایی آرزو می‌کنم که بین ما اتفاقی بیفته.",
+        "blankPhrase": "something",
+        "distractors": [
+          "home",
+          "great"
+        ],
+        "wordTimings": [
+          {
+            "w": "She",
+            "s": 0.15,
+            "e": 0.45
+          },
+          {
+            "w": "said",
+            "s": 0.45,
+            "e": 0.73
+          },
+          {
+            "w": "yes!",
+            "s": 0.73,
+            "e": 1.09
+          },
+          {
+            "w": "Ready?",
+            "s": 1.71,
+            "e": 1.93
+          },
+          {
+            "w": "Uh",
+            "s": 2.31,
+            "e": 2.37
+          },
+          {
+            "w": "-huh.",
+            "s": 2.37,
+            "e": 2.73
+          },
+          {
+            "w": "I",
+            "s": 5.88,
+            "e": 6.28
+          },
+          {
+            "w": "kind",
+            "s": 6.28,
+            "e": 6.6
+          },
+          {
+            "w": "of",
+            "s": 6.6,
+            "e": 6.76
+          },
+          {
+            "w": "wish",
+            "s": 6.76,
+            "e": 6.84
+          },
+          {
+            "w": "something",
+            "s": 6.84,
+            "e": 7.06
+          },
+          {
+            "w": "could",
+            "s": 7.06,
+            "e": 7.6
+          },
+          {
+            "w": "happen",
+            "s": 7.6,
+            "e": 7.88
+          },
+          {
+            "w": "between",
+            "s": 7.88,
+            "e": 8.54
+          },
+          {
+            "w": "us.",
+            "s": 8.54,
+            "e": 9.4
+          }
+        ],
+        "topic": "comedy",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Jake",
+            "s": 0.15,
+            "e": 1.09,
+            "text": "She said yes!",
+            "fa": "جواب او مثبت بود!"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Amy",
+            "s": 1.71,
+            "e": 1.93,
+            "text": "Ready?",
+            "fa": "آماده‌اید؟"
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Jake",
+            "s": 2.31,
+            "e": 2.73,
+            "text": "Uh -huh.",
+            "fa": "اینم از این."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Amy",
+            "s": 5.88,
+            "e": 9.4,
+            "text": "I kind of wish something could happen between us.",
+            "fa": "آرزو می‌کنم کاش اتفاقی بین ما بیفتد."
+          }
+        ]
+      },
+      {
+        "id": "rp_b3_modern_phil_claire",
+        "videoUrl": "clips/rp_b3_modern_phil_claire.mp4",
+        "posterUrl": "clips/rp_b3_modern_phil_claire.jpg",
+        "movie": "Modern Family",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 8.94,
+        "focusWord": "clarification",
+        "focusMeaningFa": "روشنی.",
+        "text": "Every summer we spend a week at family camp. It's just like regular camp, but with the family. Uh, I don't think that needed any clarification, though.",
+        "fa": "هر تابستان یک هفته را در اردوگاه خانوادگی می‌گذرانیم. دقیقاً مثل اردوهای معمولی است، اما با خانواده. البته، فکر نمی‌کنم این موضوع نیاز به توضیح داشته باشد.",
+        "blankPhrase": "clarification",
+        "distractors": [
+          "great",
+          "idea"
+        ],
+        "wordTimings": [
+          {
+            "w": "Every",
+            "s": 0.0,
+            "e": 0.48
+          },
+          {
+            "w": "summer",
+            "s": 0.48,
+            "e": 0.66
+          },
+          {
+            "w": "we",
+            "s": 0.66,
+            "e": 0.86
+          },
+          {
+            "w": "spend",
+            "s": 0.86,
+            "e": 1.04
+          },
+          {
+            "w": "a",
+            "s": 1.04,
+            "e": 1.22
+          },
+          {
+            "w": "week",
+            "s": 1.22,
+            "e": 1.38
+          },
+          {
+            "w": "at",
+            "s": 1.38,
+            "e": 1.54
+          },
+          {
+            "w": "family",
+            "s": 1.54,
+            "e": 1.84
+          },
+          {
+            "w": "camp.",
+            "s": 1.84,
+            "e": 2.22
+          },
+          {
+            "w": "It's",
+            "s": 2.64,
+            "e": 2.74
+          },
+          {
+            "w": "just",
+            "s": 2.74,
+            "e": 3.4
+          },
+          {
+            "w": "like",
+            "s": 3.4,
+            "e": 3.68
+          },
+          {
+            "w": "regular",
+            "s": 3.68,
+            "e": 3.9
+          },
+          {
+            "w": "camp,",
+            "s": 3.9,
+            "e": 4.42
+          },
+          {
+            "w": "but",
+            "s": 4.48,
+            "e": 4.8
+          },
+          {
+            "w": "with",
+            "s": 4.8,
+            "e": 4.9
+          },
+          {
+            "w": "the",
+            "s": 4.9,
+            "e": 5.04
+          },
+          {
+            "w": "family.",
+            "s": 5.04,
+            "e": 5.34
+          },
+          {
+            "w": "Uh,",
+            "s": 5.94,
+            "e": 6.2
+          },
+          {
+            "w": "I",
+            "s": 6.58,
+            "e": 6.82
+          },
+          {
+            "w": "don't",
+            "s": 6.82,
+            "e": 7.06
+          },
+          {
+            "w": "think",
+            "s": 7.06,
+            "e": 7.34
+          },
+          {
+            "w": "that",
+            "s": 7.34,
+            "e": 7.52
+          },
+          {
+            "w": "needed",
+            "s": 7.52,
+            "e": 7.7
+          },
+          {
+            "w": "any",
+            "s": 7.7,
+            "e": 7.9
+          },
+          {
+            "w": "clarification,",
+            "s": 7.9,
+            "e": 8.26
+          },
+          {
+            "w": "though.",
+            "s": 8.26,
+            "e": 8.74
+          }
+        ],
+        "topic": "daily",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Phil",
+            "s": 0.0,
+            "e": 2.22,
+            "text": "Every summer we spend a week at family camp.",
+            "fa": "هر تابستان یک هفته را در اردوگاه خانوادگی می‌گذرانیم."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Claire",
+            "s": 2.64,
+            "e": 5.34,
+            "text": "It's just like regular camp, but with the family.",
+            "fa": "دقیقاً مثل اردوهای معمولی است، اما با خانواده."
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Phil",
+            "s": 5.94,
+            "e": 8.74,
+            "text": "Uh, I don't think that needed any clarification, though.",
+            "fa": "البته فکر نمی‌کنم نیازی به توضیح بیشتر باشد."
+          }
+        ]
+      },
+      {
+        "id": "rp_b3_zootopia_judy_nick",
+        "videoUrl": "clips/rp_b3_zootopia_judy_nick.mp4",
+        "posterUrl": "clips/rp_b3_zootopia_judy_nick.jpg",
+        "movie": "Zootopia",
+        "level": "A2",
+        "startSec": 0,
+        "endSec": 14.1,
+        "focusWord": "emotional",
+        "focusMeaningFa": "احساسی",
+        "text": "I'll let you race it, in 48 hours. All right, get in here. Okay, oh you bunnies, you're so emotional.",
+        "fa": "اجازه می‌دهم 48 ساعت دیگر با آن مسابقه بدهید. خیلی خب، بیا اینجا. باشه، اوه خرگوش‌های من، شما خیلی احساساتی هستید.",
+        "blankPhrase": "emotional",
+        "distractors": [
+          "turn",
+          "hope"
+        ],
+        "wordTimings": [
+          {
+            "w": "I'll",
+            "s": 0.15,
+            "e": 0.67
+          },
+          {
+            "w": "let",
+            "s": 0.67,
+            "e": 0.81
+          },
+          {
+            "w": "you",
+            "s": 0.81,
+            "e": 0.97
+          },
+          {
+            "w": "race",
+            "s": 0.97,
+            "e": 1.17
+          },
+          {
+            "w": "it,",
+            "s": 1.17,
+            "e": 1.37
+          },
+          {
+            "w": "in",
+            "s": 2.19,
+            "e": 2.43
+          },
+          {
+            "w": "48",
+            "s": 2.43,
+            "e": 2.77
+          },
+          {
+            "w": "hours.",
+            "s": 2.77,
+            "e": 3.21
+          },
+          {
+            "w": "All",
+            "s": 5.91,
+            "e": 6.35
+          },
+          {
+            "w": "right,",
+            "s": 6.35,
+            "e": 6.65
+          },
+          {
+            "w": "get",
+            "s": 6.85,
+            "e": 6.97
+          },
+          {
+            "w": "in",
+            "s": 6.97,
+            "e": 7.33
+          },
+          {
+            "w": "here.",
+            "s": 7.33,
+            "e": 7.57
+          },
+          {
+            "w": "Okay,",
+            "s": 10.84,
+            "e": 11.28
+          },
+          {
+            "w": "oh",
+            "s": 11.6,
+            "e": 11.74
+          },
+          {
+            "w": "you",
+            "s": 11.74,
+            "e": 12.0
+          },
+          {
+            "w": "bunnies,",
+            "s": 12.0,
+            "e": 12.56
+          },
+          {
+            "w": "you're",
+            "s": 12.86,
+            "e": 13.04
+          },
+          {
+            "w": "so",
+            "s": 13.04,
+            "e": 13.46
+          },
+          {
+            "w": "emotional.",
+            "s": 13.46,
+            "e": 13.9
+          }
+        ],
+        "topic": "work",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Judy",
+            "s": 0.15,
+            "e": 3.21,
+            "text": "I'll let you race it, in 48 hours.",
+            "fa": "اجازه می‌دهم با آن مسابقه بدهید، ظرف ۴۸ ساعت."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Nick",
+            "s": 5.91,
+            "e": 7.57,
+            "text": "All right, get in here.",
+            "fa": "خیلی خب، بیاین داخل."
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Judy",
+            "s": 10.84,
+            "e": 13.9,
+            "text": "Okay, oh you bunnies, you're so emotional.",
+            "fa": "باشه، اوه خرگوش‌های من، شما خیلی احساساتی هستید."
+          }
+        ]
+      },
+      {
+        "id": "rp_b3_shrek_donkey",
+        "videoUrl": "clips/rp_b3_shrek_donkey.mp4",
+        "posterUrl": "clips/rp_b3_shrek_donkey.jpg",
+        "movie": "Shrek",
+        "level": "A2",
+        "startSec": 0,
+        "endSec": 9.79,
+        "focusWord": "awaiting",
+        "focusMeaningFa": "شروع نشده",
+        "text": "Coming to you live from far far away at Swamp Talk with Shrek and Donkey. Today on Swamp Talk, Donkey is out on the street awaiting the reveal of the witch's new apple.",
+        "fa": "به صورت زنده از جایی خیلی دور، در برنامه «گفتگوی باتلاقی» با شرک و خر همراه شما هستیم. امروز در ، الاغ در خیابان منتظر رونمایی از سیب جدید جادوگر است.",
+        "blankPhrase": "awaiting",
+        "distractors": [
+          "later",
+          "care"
+        ],
+        "wordTimings": [
+          {
+            "w": "Coming",
+            "s": 0.15,
+            "e": 0.69
+          },
+          {
+            "w": "to",
+            "s": 0.69,
+            "e": 0.83
+          },
+          {
+            "w": "you",
+            "s": 0.83,
+            "e": 0.91
+          },
+          {
+            "w": "live",
+            "s": 0.91,
+            "e": 1.09
+          },
+          {
+            "w": "from",
+            "s": 1.09,
+            "e": 1.33
+          },
+          {
+            "w": "far",
+            "s": 1.33,
+            "e": 1.49
+          },
+          {
+            "w": "far",
+            "s": 1.49,
+            "e": 1.69
+          },
+          {
+            "w": "away",
+            "s": 1.69,
+            "e": 1.97
+          },
+          {
+            "w": "at",
+            "s": 1.97,
+            "e": 2.15
+          },
+          {
+            "w": "Swamp",
+            "s": 2.15,
+            "e": 2.33
+          },
+          {
+            "w": "Talk",
+            "s": 2.33,
+            "e": 2.61
+          },
+          {
+            "w": "with",
+            "s": 2.61,
+            "e": 2.85
+          },
+          {
+            "w": "Shrek",
+            "s": 2.85,
+            "e": 3.13
+          },
+          {
+            "w": "and",
+            "s": 3.13,
+            "e": 3.31
+          },
+          {
+            "w": "Donkey.",
+            "s": 3.31,
+            "e": 3.49
+          },
+          {
+            "w": "Today",
+            "s": 3.95,
+            "e": 4.41
+          },
+          {
+            "w": "on",
+            "s": 4.41,
+            "e": 4.59
+          },
+          {
+            "w": "Swamp",
+            "s": 4.59,
+            "e": 4.89
+          },
+          {
+            "w": "Talk,",
+            "s": 4.89,
+            "e": 5.31
+          },
+          {
+            "w": "Donkey",
+            "s": 5.61,
+            "e": 6.07
+          },
+          {
+            "w": "is",
+            "s": 6.07,
+            "e": 6.21
+          },
+          {
+            "w": "out",
+            "s": 6.21,
+            "e": 6.35
+          },
+          {
+            "w": "on",
+            "s": 6.35,
+            "e": 6.55
+          },
+          {
+            "w": "the",
+            "s": 6.55,
+            "e": 6.63
+          },
+          {
+            "w": "street",
+            "s": 6.63,
+            "e": 6.93
+          },
+          {
+            "w": "awaiting",
+            "s": 6.93,
+            "e": 7.17
+          },
+          {
+            "w": "the",
+            "s": 7.17,
+            "e": 7.61
+          },
+          {
+            "w": "reveal",
+            "s": 7.61,
+            "e": 8.05
+          },
+          {
+            "w": "of",
+            "s": 8.05,
+            "e": 8.35
+          },
+          {
+            "w": "the",
+            "s": 8.35,
+            "e": 8.45
+          },
+          {
+            "w": "witch's",
+            "s": 8.45,
+            "e": 8.87
+          },
+          {
+            "w": "new",
+            "s": 8.87,
+            "e": 9.13
+          },
+          {
+            "w": "apple.",
+            "s": 9.13,
+            "e": 9.59
+          }
+        ],
+        "topic": "comedy",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Shrek",
+            "s": 0.15,
+            "e": 3.49,
+            "text": "Coming to you live from far far away at Swamp Talk with Shrek and Donkey.",
+            "fa": "به صورت زنده از مکانی بسیار دور در برنامه «گفتگوی باتلاقی» با شرک و الاغ با شما هستیم."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Donkey",
+            "s": 3.95,
+            "e": 9.59,
+            "text": "Today on Swamp Talk, Donkey is out on the street awaiting the reveal of the witch's new apple.",
+            "fa": "امروز در برنامه ، الاغ در خیابان منتظر رونمایی از سیب جدید جادوگر است."
+          }
+        ]
+      },
+      {
+        "id": "rp_b3_toy_story_woody",
+        "videoUrl": "clips/rp_b3_toy_story_woody.mp4",
+        "posterUrl": "clips/rp_b3_toy_story_woody.jpg",
+        "movie": "Toy Story",
+        "level": "A2",
+        "startSec": 0,
+        "endSec": 9.21,
+        "focusWord": "intergalactic",
+        "focusMeaningFa": "بین کهکشانی.",
+        "text": "From Disney Pixar, Toy Story. This is an intergalactic emergency talking Buzz Lightyear. I'm Buzz Lightyear, Space Ranger. Pop out his wings.",
+        "fa": "از دیزنی پیکسار، داستان اسباب‌بازی. این یک وضعیت اضطراری بین‌کهکشانی است، با شما باز لایتیر صحبت می‌کند. من باز لایتیر، رِنجِر فضایی هستم. بال‌هایش را بیرون بیاورید.",
+        "blankPhrase": "intergalactic",
+        "distractors": [
+          "home",
+          "smart"
+        ],
+        "wordTimings": [
+          {
+            "w": "From",
+            "s": 0.15,
+            "e": 0.41
+          },
+          {
+            "w": "Disney",
+            "s": 0.41,
+            "e": 0.67
+          },
+          {
+            "w": "Pixar,",
+            "s": 0.67,
+            "e": 1.11
+          },
+          {
+            "w": "Toy",
+            "s": 1.43,
+            "e": 1.51
+          },
+          {
+            "w": "Story.",
+            "s": 1.51,
+            "e": 1.77
+          },
+          {
+            "w": "This",
+            "s": 2.07,
+            "e": 2.21
+          },
+          {
+            "w": "is",
+            "s": 2.21,
+            "e": 2.39
+          },
+          {
+            "w": "an",
+            "s": 2.39,
+            "e": 2.53
+          },
+          {
+            "w": "intergalactic",
+            "s": 2.53,
+            "e": 3.07
+          },
+          {
+            "w": "emergency",
+            "s": 3.07,
+            "e": 3.37
+          },
+          {
+            "w": "talking",
+            "s": 3.37,
+            "e": 4.07
+          },
+          {
+            "w": "Buzz",
+            "s": 4.07,
+            "e": 4.33
+          },
+          {
+            "w": "Lightyear.",
+            "s": 4.33,
+            "e": 4.93
+          },
+          {
+            "w": "I'm",
+            "s": 5.79,
+            "e": 6.35
+          },
+          {
+            "w": "Buzz",
+            "s": 6.35,
+            "e": 6.53
+          },
+          {
+            "w": "Lightyear,",
+            "s": 6.53,
+            "e": 6.97
+          },
+          {
+            "w": "Space",
+            "s": 7.23,
+            "e": 7.33
+          },
+          {
+            "w": "Ranger.",
+            "s": 7.33,
+            "e": 7.61
+          },
+          {
+            "w": "Pop",
+            "s": 8.41,
+            "e": 8.51
+          },
+          {
+            "w": "out",
+            "s": 8.51,
+            "e": 8.61
+          },
+          {
+            "w": "his",
+            "s": 8.61,
+            "e": 8.77
+          },
+          {
+            "w": "wings.",
+            "s": 8.77,
+            "e": 9.01
+          }
+        ],
+        "topic": "daily",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Woody",
+            "s": 0.15,
+            "e": 1.77,
+            "text": "From Disney Pixar, Toy Story.",
+            "fa": "از دیزنی پیکسار، داستان اسباب‌بازی."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Buzz",
+            "s": 2.07,
+            "e": 4.93,
+            "text": "This is an intergalactic emergency talking Buzz Lightyear.",
+            "fa": "این یک وضعیت اضطراری بین‌کهکشانی است، با شما باز لایتیر صحبت می‌کند."
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Woody",
+            "s": 5.79,
+            "e": 7.61,
+            "text": "I'm Buzz Lightyear, Space Ranger.",
+            "fa": "من باز لایت‌یر، رِنجِر فضایی هستم."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Buzz",
+            "s": 8.41,
+            "e": 9.01,
+            "text": "Pop out his wings.",
+            "fa": "بال‌هایش را بیرون بیاورید."
+          }
+        ]
+      },
+      {
+        "id": "rp_b3_intern_ben_jules",
+        "videoUrl": "clips/rp_b3_intern_ben_jules.mp4",
+        "posterUrl": "clips/rp_b3_intern_ben_jules.jpg",
+        "movie": "The Intern",
+        "level": "B1",
+        "startSec": 0,
+        "endSec": 12.29,
+        "focusWord": "friends",
+        "focusMeaningFa": "دوستان",
+        "text": "This is a world, this is a world, time to go round man, so many open you when you wanna tell me. And now we're gonna take her out of way for friends",
+        "fa": "این یک دنیاست، این یک دنیاست، وقتشه که بگردی رفیق، خیلی‌ها برات باز می‌شوند وقتی بخواهی به من بگویی. و حالا می‌خوایم او را برای دوستان کنار بزنیم.",
+        "blankPhrase": "friends",
+        "distractors": [
+          "check",
+          "sorry"
+        ],
+        "wordTimings": [
+          {
+            "w": "This",
+            "s": 0.15,
+            "e": 0.37
+          },
+          {
+            "w": "is",
+            "s": 0.37,
+            "e": 0.47
+          },
+          {
+            "w": "a",
+            "s": 0.47,
+            "e": 0.63
+          },
+          {
+            "w": "world,",
+            "s": 0.63,
+            "e": 0.83
+          },
+          {
+            "w": "this",
+            "s": 1.09,
+            "e": 1.25
+          },
+          {
+            "w": "is",
+            "s": 1.25,
+            "e": 1.43
+          },
+          {
+            "w": "a",
+            "s": 1.43,
+            "e": 1.51
+          },
+          {
+            "w": "world,",
+            "s": 1.51,
+            "e": 1.77
+          },
+          {
+            "w": "time",
+            "s": 4.76,
+            "e": 4.94
+          },
+          {
+            "w": "to",
+            "s": 4.94,
+            "e": 5.06
+          },
+          {
+            "w": "go",
+            "s": 5.06,
+            "e": 5.18
+          },
+          {
+            "w": "round",
+            "s": 5.18,
+            "e": 5.36
+          },
+          {
+            "w": "man,",
+            "s": 5.36,
+            "e": 5.66
+          },
+          {
+            "w": "so",
+            "s": 5.96,
+            "e": 6.16
+          },
+          {
+            "w": "many",
+            "s": 6.16,
+            "e": 6.34
+          },
+          {
+            "w": "open",
+            "s": 6.34,
+            "e": 6.54
+          },
+          {
+            "w": "you",
+            "s": 6.54,
+            "e": 6.7
+          },
+          {
+            "w": "when",
+            "s": 6.7,
+            "e": 6.82
+          },
+          {
+            "w": "you",
+            "s": 6.82,
+            "e": 6.94
+          },
+          {
+            "w": "wanna",
+            "s": 6.94,
+            "e": 7.08
+          },
+          {
+            "w": "tell",
+            "s": 7.08,
+            "e": 7.36
+          },
+          {
+            "w": "me.",
+            "s": 7.36,
+            "e": 7.6
+          },
+          {
+            "w": "And",
+            "s": 7.98,
+            "e": 8.06
+          },
+          {
+            "w": "now",
+            "s": 8.06,
+            "e": 8.2
+          },
+          {
+            "w": "we're",
+            "s": 8.2,
+            "e": 8.38
+          },
+          {
+            "w": "gonna",
+            "s": 11.23,
+            "e": 11.28
+          },
+          {
+            "w": "take",
+            "s": 11.23,
+            "e": 11.39
+          },
+          {
+            "w": "her",
+            "s": 11.39,
+            "e": 11.45
+          },
+          {
+            "w": "out",
+            "s": 11.45,
+            "e": 11.57
+          },
+          {
+            "w": "of",
+            "s": 11.57,
+            "e": 11.65
+          },
+          {
+            "w": "way",
+            "s": 11.65,
+            "e": 11.73
+          },
+          {
+            "w": "for",
+            "s": 11.73,
+            "e": 11.87
+          },
+          {
+            "w": "friends",
+            "s": 11.87,
+            "e": 12.09
+          }
+        ],
+        "topic": "work",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Ben",
+            "s": 0.15,
+            "e": 1.77,
+            "text": "This is a world, this is a world,",
+            "fa": "این یک دنیاست، این یک دنیاست،"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Jules",
+            "s": 4.76,
+            "e": 5.66,
+            "text": "time to go round man,",
+            "fa": "وقتشه که دور بزنیم رفیق،"
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Ben",
+            "s": 5.96,
+            "e": 7.6,
+            "text": "so many open you when you wanna tell me.",
+            "fa": "بسیاری از آنها وقتی می‌خواهید به من بگویید باز می‌شوند."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Jules",
+            "s": 7.98,
+            "e": 12.09,
+            "text": "And now we're gonna take her out of way for friends",
+            "fa": "و حالا می‌خواهیم او را از سر راه دوستانش برداریم"
+          }
+        ]
+      },
+      {
+        "id": "rp_b3_prada_andy_miranda",
+        "videoUrl": "clips/rp_b3_prada_andy_miranda.mp4",
+        "posterUrl": "clips/rp_b3_prada_andy_miranda.jpg",
+        "movie": "The Devil Wears Prada",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 8.85,
+        "focusWord": "difficult",
+        "focusMeaningFa": "سخت",
+        "text": "I hope you know that this is a very difficult job for which you are totally wrong, and if you mess up, my head is on the chopping block. Now hang that up, don't just fling it anywhere.",
+        "fa": "امیدوارم بدانی که این کار بسیار دشواری است که تو اصلاً برای آن مناسب نیستی، و اگر خرابکاری کنی، سر من روی طَبَق است. حالا آن را آویزان کن، فقط آن را هر جایی پرت نکن.",
+        "blankPhrase": "difficult",
+        "distractors": [
+          "head",
+          "plan"
+        ],
+        "wordTimings": [
+          {
+            "w": "I",
+            "s": 0.15,
+            "e": 0.51
+          },
+          {
+            "w": "hope",
+            "s": 0.51,
+            "e": 0.87
+          },
+          {
+            "w": "you",
+            "s": 0.87,
+            "e": 1.07
+          },
+          {
+            "w": "know",
+            "s": 1.07,
+            "e": 1.25
+          },
+          {
+            "w": "that",
+            "s": 1.25,
+            "e": 1.41
+          },
+          {
+            "w": "this",
+            "s": 1.41,
+            "e": 1.55
+          },
+          {
+            "w": "is",
+            "s": 1.55,
+            "e": 1.71
+          },
+          {
+            "w": "a",
+            "s": 1.71,
+            "e": 1.87
+          },
+          {
+            "w": "very",
+            "s": 1.87,
+            "e": 2.11
+          },
+          {
+            "w": "difficult",
+            "s": 2.11,
+            "e": 2.45
+          },
+          {
+            "w": "job",
+            "s": 2.45,
+            "e": 2.75
+          },
+          {
+            "w": "for",
+            "s": 2.75,
+            "e": 2.93
+          },
+          {
+            "w": "which",
+            "s": 2.93,
+            "e": 3.09
+          },
+          {
+            "w": "you",
+            "s": 3.09,
+            "e": 3.21
+          },
+          {
+            "w": "are",
+            "s": 3.21,
+            "e": 3.33
+          },
+          {
+            "w": "totally",
+            "s": 3.33,
+            "e": 3.49
+          },
+          {
+            "w": "wrong,",
+            "s": 3.49,
+            "e": 3.93
+          },
+          {
+            "w": "and",
+            "s": 3.93,
+            "e": 4.37
+          },
+          {
+            "w": "if",
+            "s": 4.37,
+            "e": 4.55
+          },
+          {
+            "w": "you",
+            "s": 4.55,
+            "e": 4.71
+          },
+          {
+            "w": "mess",
+            "s": 4.71,
+            "e": 4.87
+          },
+          {
+            "w": "up,",
+            "s": 4.87,
+            "e": 5.11
+          },
+          {
+            "w": "my",
+            "s": 5.29,
+            "e": 5.53
+          },
+          {
+            "w": "head",
+            "s": 5.53,
+            "e": 5.75
+          },
+          {
+            "w": "is",
+            "s": 5.75,
+            "e": 5.85
+          },
+          {
+            "w": "on",
+            "s": 5.85,
+            "e": 5.95
+          },
+          {
+            "w": "the",
+            "s": 5.95,
+            "e": 6.07
+          },
+          {
+            "w": "chopping",
+            "s": 6.07,
+            "e": 6.21
+          },
+          {
+            "w": "block.",
+            "s": 6.21,
+            "e": 6.63
+          },
+          {
+            "w": "Now",
+            "s": 6.97,
+            "e": 7.03
+          },
+          {
+            "w": "hang",
+            "s": 7.03,
+            "e": 7.25
+          },
+          {
+            "w": "that",
+            "s": 7.25,
+            "e": 7.43
+          },
+          {
+            "w": "up,",
+            "s": 7.43,
+            "e": 7.55
+          },
+          {
+            "w": "don't",
+            "s": 7.67,
+            "e": 7.81
+          },
+          {
+            "w": "just",
+            "s": 7.81,
+            "e": 7.95
+          },
+          {
+            "w": "fling",
+            "s": 7.95,
+            "e": 8.23
+          },
+          {
+            "w": "it",
+            "s": 8.23,
+            "e": 8.35
+          },
+          {
+            "w": "anywhere.",
+            "s": 8.35,
+            "e": 8.65
+          }
+        ],
+        "topic": "work",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Miranda",
+            "s": 0.15,
+            "e": 4.55,
+            "text": "I hope you know that this is a very difficult job for which you are totally wrong, and if",
+            "fa": "امیدوارم بدانید که این کار بسیار دشواری است که شما اصلاً برای آن مناسب نیستید، و اگر"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Andy",
+            "s": 4.55,
+            "e": 6.63,
+            "text": "you mess up, my head is on the chopping block.",
+            "fa": "اگر شما خرابکاری کنید، سر من روی تخته‌ی اعدام قرار می‌گیرد."
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Miranda",
+            "s": 6.97,
+            "e": 8.65,
+            "text": "Now hang that up, don't just fling it anywhere.",
+            "fa": "حالا آن را آویزان کن، همین‌جوری هر جایی پرت نکن."
+          }
+        ]
+      },
+      {
+        "id": "rp_b3_dead_poets_talk",
+        "videoUrl": "clips/rp_b3_dead_poets_talk.mp4",
+        "posterUrl": "clips/rp_b3_dead_poets_talk.jpg",
+        "movie": "Dead Poets Society",
+        "level": "B2",
+        "startSec": 0,
+        "endSec": 14.45,
+        "focusWord": "achievement",
+        "focusMeaningFa": "دست یابی.",
+        "text": "Graduation, honor, discipline, excellence, matters of... Welton Academy for Boys, a breeding ground for the future leaders of America, an institution dedicated to achievement, virtue, and conformity,",
+        "fa": "فارغ‌التحصیلی، افتخار، نظم، تعالی، مسائل مربوط به... آکادمی پسرانه ولتون، محل پرورش رهبران آینده آمریکا، مؤسسه‌ای که به موفقیت، فضیلت و انطباق اختصاص دارد،",
+        "blankPhrase": "achievement",
+        "distractors": [
+          "lucky",
+          "seem"
+        ],
+        "wordTimings": [
+          {
+            "w": "Graduation,",
+            "s": 0.15,
+            "e": 0.65
+          },
+          {
+            "w": "honor,",
+            "s": 1.25,
+            "e": 1.37
+          },
+          {
+            "w": "discipline,",
+            "s": 2.21,
+            "e": 2.37
+          },
+          {
+            "w": "excellence,",
+            "s": 3.17,
+            "e": 3.35
+          },
+          {
+            "w": "matters",
+            "s": 4.07,
+            "e": 4.13
+          },
+          {
+            "w": "of...",
+            "s": 4.13,
+            "e": 4.91
+          },
+          {
+            "w": "Welton",
+            "s": 4.91,
+            "e": 5.47
+          },
+          {
+            "w": "Academy",
+            "s": 5.47,
+            "e": 5.85
+          },
+          {
+            "w": "for",
+            "s": 5.85,
+            "e": 6.43
+          },
+          {
+            "w": "Boys,",
+            "s": 6.43,
+            "e": 6.67
+          },
+          {
+            "w": "a",
+            "s": 7.29,
+            "e": 7.47
+          },
+          {
+            "w": "breeding",
+            "s": 7.47,
+            "e": 7.67
+          },
+          {
+            "w": "ground",
+            "s": 7.67,
+            "e": 8.15
+          },
+          {
+            "w": "for",
+            "s": 8.15,
+            "e": 8.47
+          },
+          {
+            "w": "the",
+            "s": 8.47,
+            "e": 8.59
+          },
+          {
+            "w": "future",
+            "s": 8.59,
+            "e": 8.87
+          },
+          {
+            "w": "leaders",
+            "s": 8.87,
+            "e": 9.25
+          },
+          {
+            "w": "of",
+            "s": 9.25,
+            "e": 9.63
+          },
+          {
+            "w": "America,",
+            "s": 9.63,
+            "e": 9.89
+          },
+          {
+            "w": "an",
+            "s": 10.67,
+            "e": 10.77
+          },
+          {
+            "w": "institution",
+            "s": 10.77,
+            "e": 11.35
+          },
+          {
+            "w": "dedicated",
+            "s": 11.35,
+            "e": 11.91
+          },
+          {
+            "w": "to",
+            "s": 11.91,
+            "e": 12.47
+          },
+          {
+            "w": "achievement,",
+            "s": 12.47,
+            "e": 12.95
+          },
+          {
+            "w": "virtue,",
+            "s": 13.19,
+            "e": 13.45
+          },
+          {
+            "w": "and",
+            "s": 13.85,
+            "e": 13.9
+          },
+          {
+            "w": "conformity,",
+            "s": 13.89,
+            "e": 14.25
+          }
+        ],
+        "topic": "drama",
+        "turns": [
+          {
+            "speaker": "A",
+            "speakerName": "Keating",
+            "s": 0.15,
+            "e": 4.91,
+            "text": "Graduation, honor, discipline, excellence, matters of...",
+            "fa": "فارغ‌التحصیلی، افتخار، نظم، تعالی، مسائل مربوط به..."
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Todd",
+            "s": 4.91,
+            "e": 6.67,
+            "text": "Welton Academy for Boys,",
+            "fa": "آکادمی ولتون برای پسران،"
+          },
+          {
+            "speaker": "A",
+            "speakerName": "Keating",
+            "s": 7.29,
+            "e": 9.89,
+            "text": "a breeding ground for the future leaders of America,",
+            "fa": "محیطی مناسب برای پرورش رهبران آینده آمریکا،"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Todd",
+            "s": 10.67,
+            "e": 14.25,
+            "text": "an institution dedicated to achievement, virtue, and conformity,",
+            "fa": "مؤسسه‌ای که به موفقیت، فضیلت و انطباق اختصاص دارد،"
           }
         ]
       }
